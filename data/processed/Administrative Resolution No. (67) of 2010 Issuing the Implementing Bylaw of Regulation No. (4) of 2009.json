@@ -1,0 +1,5794 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 14271672060481660531,
+    "filename": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/tables/0"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/15"
+      },
+      {
+        "cref": "#/texts/16"
+      },
+      {
+        "cref": "#/texts/17"
+      },
+      {
+        "cref": "#/texts/18"
+      },
+      {
+        "cref": "#/texts/19"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/24"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/30"
+      },
+      {
+        "cref": "#/texts/31"
+      },
+      {
+        "cref": "#/groups/4"
+      },
+      {
+        "cref": "#/texts/35"
+      },
+      {
+        "cref": "#/groups/5"
+      },
+      {
+        "cref": "#/texts/38"
+      },
+      {
+        "cref": "#/texts/39"
+      },
+      {
+        "cref": "#/groups/6"
+      },
+      {
+        "cref": "#/texts/47"
+      },
+      {
+        "cref": "#/texts/48"
+      },
+      {
+        "cref": "#/texts/49"
+      },
+      {
+        "cref": "#/texts/50"
+      },
+      {
+        "cref": "#/texts/51"
+      },
+      {
+        "cref": "#/texts/52"
+      },
+      {
+        "cref": "#/groups/7"
+      },
+      {
+        "cref": "#/texts/59"
+      },
+      {
+        "cref": "#/texts/60"
+      },
+      {
+        "cref": "#/groups/8"
+      },
+      {
+        "cref": "#/texts/65"
+      },
+      {
+        "cref": "#/texts/66"
+      },
+      {
+        "cref": "#/groups/9"
+      },
+      {
+        "cref": "#/texts/69"
+      },
+      {
+        "cref": "#/groups/10"
+      },
+      {
+        "cref": "#/texts/73"
+      },
+      {
+        "cref": "#/texts/74"
+      },
+      {
+        "cref": "#/groups/11"
+      },
+      {
+        "cref": "#/texts/82"
+      },
+      {
+        "cref": "#/texts/83"
+      },
+      {
+        "cref": "#/groups/12"
+      },
+      {
+        "cref": "#/texts/86"
+      },
+      {
+        "cref": "#/groups/13"
+      },
+      {
+        "cref": "#/texts/102"
+      },
+      {
+        "cref": "#/texts/103"
+      },
+      {
+        "cref": "#/groups/14"
+      },
+      {
+        "cref": "#/texts/109"
+      },
+      {
+        "cref": "#/texts/110"
+      },
+      {
+        "cref": "#/groups/15"
+      },
+      {
+        "cref": "#/texts/115"
+      },
+      {
+        "cref": "#/texts/116"
+      },
+      {
+        "cref": "#/texts/117"
+      },
+      {
+        "cref": "#/groups/16"
+      },
+      {
+        "cref": "#/texts/119"
+      },
+      {
+        "cref": "#/texts/120"
+      },
+      {
+        "cref": "#/groups/17"
+      },
+      {
+        "cref": "#/texts/124"
+      },
+      {
+        "cref": "#/texts/125"
+      },
+      {
+        "cref": "#/groups/18"
+      },
+      {
+        "cref": "#/texts/135"
+      },
+      {
+        "cref": "#/texts/136"
+      },
+      {
+        "cref": "#/texts/137"
+      },
+      {
+        "cref": "#/texts/138"
+      },
+      {
+        "cref": "#/texts/139"
+      },
+      {
+        "cref": "#/texts/140"
+      },
+      {
+        "cref": "#/texts/141"
+      },
+      {
+        "cref": "#/texts/142"
+      },
+      {
+        "cref": "#/texts/143"
+      },
+      {
+        "cref": "#/texts/144"
+      },
+      {
+        "cref": "#/texts/145"
+      },
+      {
+        "cref": "#/texts/146"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/20"
+        },
+        {
+          "cref": "#/texts/21"
+        },
+        {
+          "cref": "#/texts/22"
+        },
+        {
+          "cref": "#/texts/23"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/25"
+        },
+        {
+          "cref": "#/texts/26"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/28"
+        },
+        {
+          "cref": "#/texts/29"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/32"
+        },
+        {
+          "cref": "#/texts/33"
+        },
+        {
+          "cref": "#/texts/34"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/36"
+        },
+        {
+          "cref": "#/texts/37"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/40"
+        },
+        {
+          "cref": "#/texts/41"
+        },
+        {
+          "cref": "#/texts/42"
+        },
+        {
+          "cref": "#/texts/43"
+        },
+        {
+          "cref": "#/texts/44"
+        },
+        {
+          "cref": "#/texts/45"
+        },
+        {
+          "cref": "#/texts/46"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/53"
+        },
+        {
+          "cref": "#/texts/54"
+        },
+        {
+          "cref": "#/texts/55"
+        },
+        {
+          "cref": "#/texts/56"
+        },
+        {
+          "cref": "#/texts/57"
+        },
+        {
+          "cref": "#/texts/58"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/61"
+        },
+        {
+          "cref": "#/texts/62"
+        },
+        {
+          "cref": "#/texts/63"
+        },
+        {
+          "cref": "#/texts/64"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/67"
+        },
+        {
+          "cref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/70"
+        },
+        {
+          "cref": "#/texts/71"
+        },
+        {
+          "cref": "#/texts/72"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/75"
+        },
+        {
+          "cref": "#/texts/76"
+        },
+        {
+          "cref": "#/texts/77"
+        },
+        {
+          "cref": "#/texts/78"
+        },
+        {
+          "cref": "#/texts/79"
+        },
+        {
+          "cref": "#/texts/80"
+        },
+        {
+          "cref": "#/texts/81"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/84"
+        },
+        {
+          "cref": "#/texts/85"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/87"
+        },
+        {
+          "cref": "#/texts/88"
+        },
+        {
+          "cref": "#/texts/89"
+        },
+        {
+          "cref": "#/texts/90"
+        },
+        {
+          "cref": "#/texts/91"
+        },
+        {
+          "cref": "#/texts/92"
+        },
+        {
+          "cref": "#/texts/93"
+        },
+        {
+          "cref": "#/texts/94"
+        },
+        {
+          "cref": "#/texts/95"
+        },
+        {
+          "cref": "#/texts/96"
+        },
+        {
+          "cref": "#/texts/97"
+        },
+        {
+          "cref": "#/texts/98"
+        },
+        {
+          "cref": "#/texts/99"
+        },
+        {
+          "cref": "#/texts/100"
+        },
+        {
+          "cref": "#/texts/101"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/104"
+        },
+        {
+          "cref": "#/texts/105"
+        },
+        {
+          "cref": "#/texts/106"
+        },
+        {
+          "cref": "#/texts/107"
+        },
+        {
+          "cref": "#/texts/108"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/15",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/111"
+        },
+        {
+          "cref": "#/texts/112"
+        },
+        {
+          "cref": "#/texts/113"
+        },
+        {
+          "cref": "#/texts/114"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/118"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/17",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/121"
+        },
+        {
+          "cref": "#/texts/122"
+        },
+        {
+          "cref": "#/texts/123"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/18",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/126"
+        },
+        {
+          "cref": "#/texts/127"
+        },
+        {
+          "cref": "#/texts/128"
+        },
+        {
+          "cref": "#/texts/129"
+        },
+        {
+          "cref": "#/texts/130"
+        },
+        {
+          "cref": "#/texts/131"
+        },
+        {
+          "cref": "#/texts/132"
+        },
+        {
+          "cref": "#/texts/133"
+        },
+        {
+          "cref": "#/texts/134"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 164.66,
+            "t": 768.35712,
+            "r": 430.86328,
+            "b": 689.255778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            166
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai 1",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai 1",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 192.05,
+            "t": 675.4571199999999,
+            "r": 215.92952000000002,
+            "b": 665.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "ـــــــــــــ",
+      "text": "ـــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 216.05,
+            "t": 675.4571199999999,
+            "r": 249.03752000000003,
+            "b": 665.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــــ",
+      "text": "ــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 249.05,
+            "t": 675.4571199999999,
+            "r": 289.3460000000004,
+            "b": 665.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــــــــ",
+      "text": "ــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 289.49,
+            "t": 675.4571199999999,
+            "r": 337.09448000000054,
+            "b": 665.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــــــــــــ",
+      "text": "ــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 337.27,
+            "t": 675.4571199999999,
+            "r": 366.5480800000003,
+            "b": 665.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــ",
+      "text": "ــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 366.67,
+            "t": 675.4571199999999,
+            "r": 403.25656000000043,
+            "b": 665.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــــــ",
+      "text": "ــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 634.65712,
+            "r": 505.4827199999996,
+            "b": 608.255778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "We, Chairman of the Board of Directors and Chief Executive Officer of the Roads and Transport Authority,",
+      "text": "We, Chairman of the Board of Directors and Chief Executive Officer of the Roads and Transport Authority,",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 588.9371199999999,
+            "r": 167.40479999999997,
+            "b": 579.335778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "After perusal of:",
+      "text": "After perusal of:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 566.10712,
+            "r": 505.4725600000002,
+            "b": 516.905778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            180
+          ]
+        }
+      ],
+      "orig": "Law No. (17) of 2005 Establishing the Roads and Transport Authority; and Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai (the \"Regulation\"),",
+      "text": "Law No. (17) of 2005 Establishing the Roads and Transport Authority; and Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai (the \"Regulation\"),",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 497.70712000000003,
+            "r": 255.07343999999995,
+            "b": 488.10577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Do hereby issue this Resolution.",
+      "text": "Do hereby issue this Resolution.",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 271.97,
+            "t": 462.78712,
+            "r": 323.42743999999993,
+            "b": 453.185778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (1)",
+      "text": "Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/tables/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 151.53200000000004,
+            "r": 357.4760000000001,
+            "b": 143.7048192771084,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2020 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2020 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/tables/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 134.34799999999996,
+            "r": 481.3049999999999,
+            "b": 101.82481927710842,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/tables/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 1 of 9",
+      "text": "Page 1 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 95.304,
+            "t": 743.25712,
+            "r": 239.86175999999998,
+            "b": 716.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Permanent Reinstatement for Cuttings:",
+      "text": "Permanent Reinstatement for Cuttings:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 250.61,
+            "t": 788.99712,
+            "r": 500.25255999999996,
+            "b": 762.4757783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "the Competent Entities and any related technical requirements.",
+      "text": "the Competent Entities and any related technical requirements.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 250.61,
+            "t": 743.25712,
+            "r": 500.2019200000001,
+            "b": 666.335778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            215
+          ]
+        }
+      ],
+      "orig": "Reinstatement of all asphalt cuttings, tiles, landscaping, or any other permanent reinstatement works conducted in accordance with the specifications of the Competent Entities and any related technical requirements.",
+      "text": "Reinstatement of all asphalt cuttings, tiles, landscaping, or any other permanent reinstatement works conducted in accordance with the specifications of the Competent Entities and any related technical requirements.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 271.97,
+            "t": 635.13712,
+            "r": 323.42743999999993,
+            "b": 625.535778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (2)",
+      "text": "Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 600.3371199999999,
+            "r": 505.5119200000001,
+            "b": 573.905778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            96
+          ]
+        }
+      ],
+      "orig": "a. The Agency will issue a No Objection Certificate upon the request of any entity intending to:",
+      "text": "The Agency will issue a No Objection Certificate upon the request of any entity intending to:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 107.78,
+            "t": 554.5871199999999,
+            "r": 505.60096,
+            "b": 528.185778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            160
+          ]
+        }
+      ],
+      "orig": "1. design or conduct infrastructure, landscaping, or Traffic Diversion works or any other works conducted in the Right of Way or affecting the Right of Way; and",
+      "text": "design or conduct infrastructure, landscaping, or Traffic Diversion works or any other works conducted in the Right of Way or affecting the Right of Way; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 107.78,
+            "t": 508.98712,
+            "r": 445.05568000000005,
+            "b": 499.385778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            67
+          ]
+        }
+      ],
+      "orig": "2. occupy the Right of Way by means of fixed or movable structures.",
+      "text": "occupy the Right of Way by means of fixed or movable structures.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 480.18712,
+            "r": 505.5834400000003,
+            "b": 420.065778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            304
+          ]
+        }
+      ],
+      "orig": "b. The Agency will issue a Clearance Certificate to an Authorised Entity one (1) month after the date of completion of the works, and after verifying that the Authorised Entity has completed the works in accordance with the conditions, requirements, and specifications approved by the Competent Entities.",
+      "text": "The Agency will issue a Clearance Certificate to an Authorised Entity one (1) month after the date of completion of the works, and after verifying that the Authorised Entity has completed the works in accordance with the conditions, requirements, and specifications approved by the Competent Entities.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 271.97,
+            "t": 394.84712,
+            "r": 323.42743999999993,
+            "b": 385.245778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (3)",
+      "text": "Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 360.04712,
+            "r": 505.60337999999996,
+            "b": 316.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            229
+          ]
+        }
+      ],
+      "orig": "a. A No Objection Certificate application will be submitted electronically through the electronic No Objection Certificate system on the RTA's website, accompanied by the drawings and documents required by the Competent Entities.",
+      "text": "A No Objection Certificate application will be submitted electronically through the electronic No Objection Certificate system on the RTA's website, accompanied by the drawings and documents required by the Competent Entities.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 297.5271200000001,
+            "r": 505.67872,
+            "b": 237.525778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "b. Notwithstanding paragraph (a) of this Article, a written application accompanied by the detailed works required to be performed within a period not exceeding twenty-four (24) hours may be submitted in emergency situations to obtain a No Objection Certificate.",
+      "text": "Notwithstanding paragraph (a) of this Article, a written application accompanied by the detailed works required to be performed within a period not exceeding twenty-four (24) hours may be submitted in emergency situations to obtain a No Objection Certificate.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 271.97,
+            "t": 212.17711999999995,
+            "r": 323.42743999999993,
+            "b": 202.57577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (4)",
+      "text": "Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 177.37712,
+            "r": 505.58648000000005,
+            "b": 150.97577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            100
+          ]
+        }
+      ],
+      "orig": "a. The Agency must determine No Objection Certificate applications within the following time frames:",
+      "text": "The Agency must determine No Objection Certificate applications within the following time frames:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 107.78,
+            "t": 131.77711999999997,
+            "r": 505.36640000000034,
+            "b": 105.25577831325302,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            120
+          ]
+        }
+      ],
+      "orig": "1. fourteen (14) working days commencing on the date of completing the application process for the initial design phase;",
+      "text": "fourteen (14) working days commencing on the date of completing the application process for the initial design phase;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 2 of 9",
+      "text": "Page 2 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 107.78,
+            "t": 788.99712,
+            "r": 505.55392,
+            "b": 762.4757783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "2. fourteen (14) working days commencing on the date of completing the application process for the execution phase; and",
+      "text": "fourteen (14) working days commencing on the date of completing the application process for the execution phase; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 107.78,
+            "t": 743.25712,
+            "r": 505.38560000000035,
+            "b": 716.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            120
+          ]
+        }
+      ],
+      "orig": "3. twenty-one (21) working days commencing on the date of completing the application process for the final design phase.",
+      "text": "twenty-one (21) working days commencing on the date of completing the application process for the final design phase.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 697.65712,
+            "r": 505.65568,
+            "b": 620.7357783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            367
+          ]
+        }
+      ],
+      "orig": "b. The Agency will issue the No Objection Certificate after verifying that all documents and information provided are valid and complete and that the designs, drawings, public safety requirements, and the methods of execution are consistent with the regulations and conditions applicable at the Competent Entities, and with any other related technical specifications.",
+      "text": "The Agency will issue the No Objection Certificate after verifying that all documents and information provided are valid and complete and that the designs, drawings, public safety requirements, and the methods of execution are consistent with the regulations and conditions applicable at the Competent Entities, and with any other related technical specifications.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 271.97,
+            "t": 595.53712,
+            "r": 323.42743999999993,
+            "b": 585.935778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (5)",
+      "text": "Article (5)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 560.5871199999999,
+            "r": 505.62376000000006,
+            "b": 500.585778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "1. If the Agency finds that a No Objection Certificate application is not fulfilling all the approved requirements and conditions, the Agency must notify the applicant to complete the application within ten (10) working days as of the date of notification in order to reconsider the application and issue the appropriate decision.",
+      "text": "If the Agency finds that a No Objection Certificate application is not fulfilling all the approved requirements and conditions, the Agency must notify the applicant to complete the application within ten (10) working days as of the date of notification in order to reconsider the application and issue the appropriate decision.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 481.38712000000004,
+            "r": 505.67584,
+            "b": 438.065778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "2. If the period mentioned in paragraph (1) of this Article expires and the applicant fails to complete the requirements and conditions of the No Objection Certificate, the application will be deemed rejected.",
+      "text": "If the period mentioned in paragraph (1) of this Article expires and the applicant fails to complete the requirements and conditions of the No Objection Certificate, the application will be deemed rejected.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 271.97,
+            "t": 412.86712,
+            "r": 323.42743999999993,
+            "b": 403.265778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (6)",
+      "text": "Article (6)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 378.04712,
+            "r": 505.4496000000003,
+            "b": 334.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            203
+          ]
+        }
+      ],
+      "orig": "No Person will occupy the Right of Way using fixed and removable, temporary or permanent structures without obtaining a No Objection Certificate from the Agency, and in particular in the following cases:",
+      "text": "No Person will occupy the Right of Way using fixed and removable, temporary or permanent structures without obtaining a No Objection Certificate from the Agency, and in particular in the following cases:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 321.5271200000001,
+            "r": 431.46680000000043,
+            "b": 311.9257783132531,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            73
+          ]
+        }
+      ],
+      "orig": "1. all types of plant beds, pots, columns, or any other solid structures;",
+      "text": "all types of plant beds, pots, columns, or any other solid structures;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 292.72712,
+            "r": 505.4403200000005,
+            "b": 266.32577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "2. tents and awnings, whether fixed in the Right of Way or on the building's outer sides;",
+      "text": "tents and awnings, whether fixed in the Right of Way or on the building's outer sides;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 247.12712,
+            "r": 253.62488000000002,
+            "b": 237.525778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "3. planting or laying paving tiles;",
+      "text": "planting or laying paving tiles;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 218.17711999999995,
+            "r": 480.69568000000004,
+            "b": 208.57577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "4. laying bumps and other structures which may make road users sustain injury;",
+      "text": "laying bumps and other structures which may make road users sustain injury;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 189.37712,
+            "r": 325.61384000000004,
+            "b": 179.775778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "5. parking boats and the like in car park spaces;",
+      "text": "parking boats and the like in car park spaces;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 160.57712000000004,
+            "r": 443.12056,
+            "b": 150.97577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "6. reserving car park spaces illegally by placing a \"No Parking\" sign; and",
+      "text": "reserving car park spaces illegally by placing a \"No Parking\" sign; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 131.77711999999997,
+            "r": 183.85568,
+            "b": 122.17577831325298,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "7. advertisements.",
+      "text": "advertisements.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 9",
+      "text": "Page 3 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 271.97,
+            "t": 788.99712,
+            "r": 323.42743999999993,
+            "b": 779.395778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (7)",
+      "text": "Article (7)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 754.0571199999999,
+            "r": 505.5959200000001,
+            "b": 694.055778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            312
+          ]
+        }
+      ],
+      "orig": "A No Objection Certificate will be valid for a maximum period of six (6) months renewable by the Agency for the same period with the same terms and conditions, provided that the renewal application is submitted at least fifteen (15) working days prior to the expiry date of the original No Objection Certificate.",
+      "text": "A No Objection Certificate will be valid for a maximum period of six (6) months renewable by the Agency for the same period with the same terms and conditions, provided that the renewal application is submitted at least fifteen (15) working days prior to the expiry date of the original No Objection Certificate.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 271.97,
+            "t": 668.85712,
+            "r": 323.42743999999993,
+            "b": 659.255778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (8)",
+      "text": "Article (8)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 633.9371199999999,
+            "r": 505.6880800000003,
+            "b": 590.7357783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "To obtain a Prequalification Certificate, a utility works contractor or consultant who is not approved by the Agency must conduct his business through a company registered in the Emirate, and must enclose the following in his application:",
+      "text": "To obtain a Prequalification Certificate, a utility works contractor or consultant who is not approved by the Agency must conduct his business through a company registered in the Emirate, and must enclose the following in his application:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 577.50712,
+            "r": 300.51560000000006,
+            "b": 567.905778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "1. the commercial licence of the company;",
+      "text": "the commercial licence of the company;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 548.5871199999999,
+            "r": 405.3080800000001,
+            "b": 538.9857783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "2. the profile of the company and the résumés of its employees;",
+      "text": "the profile of the company and the résumés of its employees;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 519.78712,
+            "r": 323.1951200000001,
+            "b": 510.185778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "3. the organisational structure of the company;",
+      "text": "the organisational structure of the company;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 490.98712,
+            "r": 371.23304000000013,
+            "b": 481.385778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "4. a list of the company's plans, projects, and equipment;",
+      "text": "a list of the company's plans, projects, and equipment;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 462.18712,
+            "r": 505.5778400000003,
+            "b": 435.78577831325305,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "5. the contact details of the company, including telephone number, fax number, and email address; and",
+      "text": "the contact details of the company, including telephone number, fax number, and email address; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 416.46712,
+            "r": 505.6093600000001,
+            "b": 390.04577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "6. the approvals and licences of the Competent Entities overseeing the company's business.",
+      "text": "the approvals and licences of the Competent Entities overseeing the company's business.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 271.97,
+            "t": 364.84712,
+            "r": 323.42743999999993,
+            "b": 355.245778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (9)",
+      "text": "Article (9)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 330.04712,
+            "r": 505.62040000000013,
+            "b": 286.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            170
+          ]
+        }
+      ],
+      "orig": "An Authorised Entity permitted to operate in the Right of Way must comply with the following conditions when performing Temporary or Permanent Reinstatement for Cuttings:",
+      "text": "An Authorised Entity permitted to operate in the Right of Way must comply with the following conditions when performing Temporary or Permanent Reinstatement for Cuttings:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 273.5271200000001,
+            "r": 371.9060000000001,
+            "b": 263.9257783132531,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "1. obtain the prior approval from the Competent Entities;",
+      "text": "obtain the prior approval from the Competent Entities;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 244.72712,
+            "r": 505.49792000000036,
+            "b": 218.29577831325298,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            95
+          ]
+        }
+      ],
+      "orig": "2. conduct the reinstatement operation through a contractor approved by the Competent Entities;",
+      "text": "conduct the reinstatement operation through a contractor approved by the Competent Entities;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 199.09712000000002,
+            "r": 505.5176000000005,
+            "b": 172.57577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "3. appoint a qualified technical entity approved by the Authority to supervise the work;",
+      "text": "appoint a qualified technical entity approved by the Authority to supervise the work;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 153.37712,
+            "r": 505.64896000000005,
+            "b": 126.97577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            97
+          ]
+        }
+      ],
+      "orig": "4. comply with the reinstatement of cuttings time frames as determined by the Competent Entities;",
+      "text": "comply with the reinstatement of cuttings time frames as determined by the Competent Entities;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 4 of 9",
+      "text": "Page 4 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 788.99712,
+            "r": 505.4595200000006,
+            "b": 762.4757783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            121
+          ]
+        }
+      ],
+      "orig": "5. ensure the good implementation of the works according to the conditions and regulations of the Competent Entities; and",
+      "text": "ensure the good implementation of the works according to the conditions and regulations of the Competent Entities; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 743.25712,
+            "r": 480.57568000000003,
+            "b": 733.655778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "6. comply with the conditions, standards, and regulations approved by the RTA.",
+      "text": "comply with the conditions, standards, and regulations approved by the RTA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 268.85,
+            "t": 708.4571199999999,
+            "r": 326.65543999999994,
+            "b": 698.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (10)",
+      "text": "Article (10)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 673.65712,
+            "r": 505.6830400000001,
+            "b": 630.335778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "1. While performing the asphalt pavement layer cuttings, the Authorised Entity must not leave the site before completing at least the Temporary Reinstatement for Cuttings.",
+      "text": "While performing the asphalt pavement layer cuttings, the Authorised Entity must not leave the site before completing at least the Temporary Reinstatement for Cuttings.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 611.13712,
+            "r": 505.6744,
+            "b": 517.385778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            477
+          ]
+        }
+      ],
+      "orig": "2. When the Authorised Entity completes the Temporary Reinstatement for Cuttings, it must notify the Agency within one (1) working day of the work completion date to allow the Agency to inspect the completed work and ensure the good execution of the work and in order to perform the Permanent Reinstatement for Cuttings. The Authorised Entity must conduct maintenance of the Temporary Reinstatement for Cuttings pending the Permanent Reinstatement for Cuttings to be performed.",
+      "text": "When the Authorised Entity completes the Temporary Reinstatement for Cuttings, it must notify the Agency within one (1) working day of the work completion date to allow the Agency to inspect the completed work and ensure the good execution of the work and in order to perform the Permanent Reinstatement for Cuttings. The Authorised Entity must conduct maintenance of the Temporary Reinstatement for Cuttings pending the Permanent Reinstatement for Cuttings to be performed.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 498.18712,
+            "r": 505.59256000000016,
+            "b": 471.78577831325305,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            158
+          ]
+        }
+      ],
+      "orig": "3. The Permanent Reinstatement for Cuttings must be executed within a maximum of thirty (30) days from completion of the Temporary Reinstatement for Cuttings.",
+      "text": "The Permanent Reinstatement for Cuttings must be executed within a maximum of thirty (30) days from completion of the Temporary Reinstatement for Cuttings.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 268.85,
+            "t": 446.46712,
+            "r": 326.65543999999994,
+            "b": 436.86577831325303,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (11)",
+      "text": "Article (11)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 411.66712,
+            "r": 505.60336,
+            "b": 351.645778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            318
+          ]
+        }
+      ],
+      "orig": "After completing all works, an Authorised Entity must, within a maximum of thirty (30) days from the completion date of these works, apply to the Agency to obtain a Clearance Certificate. The Clearance Certificate will be issued to the Authorised Entity subject to enclosing the following documents to the application:",
+      "text": "After completing all works, an Authorised Entity must, within a maximum of thirty (30) days from the completion date of these works, apply to the Agency to obtain a Clearance Certificate. The Clearance Certificate will be issued to the Authorised Entity subject to enclosing the following documents to the application:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 338.32712000000004,
+            "r": 505.5803200000001,
+            "b": 311.9257783132531,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            98
+          ]
+        }
+      ],
+      "orig": "1. a copy of the No Objection Certificate issued by the Competent Entities to execute these works;",
+      "text": "a copy of the No Objection Certificate issued by the Competent Entities to execute these works;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 292.72712,
+            "r": 357.10976,
+            "b": 283.125778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "2. the snag list form issued by the Competent Entities;",
+      "text": "the snag list form issued by the Competent Entities;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 263.92711999999995,
+            "r": 505.39616000000035,
+            "b": 237.525778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "3. the as-built drawings approved by the Competent Entities, subject to providing a softcopy thereof if the Service Line exceeds five hundred (500) linear metres;",
+      "text": "the as-built drawings approved by the Competent Entities, subject to providing a softcopy thereof if the Service Line exceeds five hundred (500) linear metres;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 218.17711999999995,
+            "r": 342.63080000000014,
+            "b": 208.57577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "4. the approved cross sections of the Right of Way;",
+      "text": "the approved cross sections of the Right of Way;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 189.37712,
+            "r": 233.05759999999995,
+            "b": 179.775778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "5. a copy of soil test reports;",
+      "text": "a copy of soil test reports;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 160.57712000000004,
+            "r": 454.0352800000001,
+            "b": 150.97577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "6. the Clearance Certificate issued by the Competent Entities, if requested;",
+      "text": "the Clearance Certificate issued by the Competent Entities, if requested;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 131.77711999999997,
+            "r": 396.78568,
+            "b": 122.17577831325298,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "7. the clearance issued by the Finance Department of the RTA;",
+      "text": "the clearance issued by the Finance Department of the RTA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 5 of 9",
+      "text": "Page 5 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 788.99712,
+            "r": 505.67056,
+            "b": 779.395778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "8. the control points network before and after the non-destructive road crossing; and",
+      "text": "the control points network before and after the non-destructive road crossing; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 760.0571199999999,
+            "r": 363.0149600000001,
+            "b": 750.455778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "9. the approvals required for paving and asphalt works.",
+      "text": "the approvals required for paving and asphalt works.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 268.85,
+            "t": 725.25712,
+            "r": 326.65543999999994,
+            "b": 715.655778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (12)",
+      "text": "Article (12)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 690.4571199999999,
+            "r": 505.34120000000047,
+            "b": 664.055778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "a. An Authorised Entity will pay a cash deposit when executing any of the following works:",
+      "text": "An Authorised Entity will pay a cash deposit when executing any of the following works:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 644.85712,
+            "r": 505.5152800000001,
+            "b": 618.335778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "1. occupation of the Right of Way (asphalt, pavement, or other Public Way components);",
+      "text": "occupation of the Right of Way (asphalt, pavement, or other Public Way components);",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 599.13712,
+            "r": 421.1878400000001,
+            "b": 589.535778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "2. temporary removal of certain components of the Public Way;",
+      "text": "temporary removal of certain components of the Public Way;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 570.3071199999999,
+            "r": 277.59824000000003,
+            "b": 560.705778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "3. asphalt and pavement cuttings;",
+      "text": "asphalt and pavement cuttings;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 541.50712,
+            "r": 382.79792000000026,
+            "b": 531.905778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "4. use of the Public Way for unusual transport activities;",
+      "text": "use of the Public Way for unusual transport activities;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 512.58712,
+            "r": 210.96463999999997,
+            "b": 502.98577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "5. Traffic Diversions;",
+      "text": "Traffic Diversions;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 483.78712,
+            "r": 505.5848800000003,
+            "b": 457.385778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            110
+          ]
+        }
+      ],
+      "orig": "6. executing alterations to the Public Way and its components through a contractor not approved by the Agency;",
+      "text": "executing alterations to the Public Way and its components through a contractor not approved by the Agency;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 438.18712,
+            "r": 319.02056,
+            "b": 428.585778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "7. excavation beneath the Public Way; and",
+      "text": "excavation beneath the Public Way; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 409.36712,
+            "r": 505.4880800000004,
+            "b": 382.84577831325305,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            146
+          ]
+        }
+      ],
+      "orig": "8. any other event that requires undertaking works or activities in the Right of Way which makes the Public Way and its components sustain damage.",
+      "text": "any other event that requires undertaking works or activities in the Right of Way which makes the Public Way and its components sustain damage.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 363.64712000000003,
+            "r": 505.6213600000001,
+            "b": 320.4457783132531,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            215
+          ]
+        }
+      ],
+      "orig": "b. The Agency will assess the deposit amount referred to in paragraph (a) of this Article according to the potential damages at the worst-case scenario and as per the prices of maintenance or construction contracts.",
+      "text": "The Agency will assess the deposit amount referred to in paragraph (a) of this Article according to the potential damages at the worst-case scenario and as per the prices of maintenance or construction contracts.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 301.24712,
+            "r": 505.55393999999995,
+            "b": 274.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            131
+          ]
+        }
+      ],
+      "orig": "c. All or part of the deposit amount referred to in paragraph (a) of this Article will be forfeited in any of the following events:",
+      "text": "All or part of the deposit amount referred to in paragraph (a) of this Article will be forfeited in any of the following events:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 255.52711999999997,
+            "r": 505.58120000000036,
+            "b": 229.12577831325302,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "a. failure to complete the authorised works according to the approved specifications and time frames;",
+      "text": "failure to complete the authorised works according to the approved specifications and time frames;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 209.89711999999997,
+            "r": 358.62568000000005,
+            "b": 200.29577831325298,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "b. causing any damage to the property of the RTA;",
+      "text": "causing any damage to the property of the RTA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 107.78,
+            "t": 181.09712000000002,
+            "r": 501.07720000000006,
+            "b": 171.49577831325303,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "c. causing any damage to third parties when the RTA is liable for such damages.",
+      "text": "causing any damage to third parties when the RTA is liable for such damages.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 152.17711999999995,
+            "r": 505.67248,
+            "b": 125.775778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "d. The deposit amount referred to in paragraph (a) of this Article will be refunded upon fulfilling the following conditions:",
+      "text": "The deposit amount referred to in paragraph (a) of this Article will be refunded upon fulfilling the following conditions:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 6 of 9",
+      "text": "Page 6 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.78,
+            "t": 788.99712,
+            "r": 433.15047999999996,
+            "b": 779.395778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "1. expiry of the defects liability period in relation to the work area;",
+      "text": "expiry of the defects liability period in relation to the work area;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.78,
+            "t": 760.0571199999999,
+            "r": 505.52480000000014,
+            "b": 733.655778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            121
+          ]
+        }
+      ],
+      "orig": "2. handing over the works and obtaining the Clearance Certificate from the Agency after expiry of the maintenance period;",
+      "text": "handing over the works and obtaining the Clearance Certificate from the Agency after expiry of the maintenance period;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.78,
+            "t": 714.4571199999999,
+            "r": 408.08056,
+            "b": 704.8557783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "3. fulfilling all conditions of the No Objection Certificate; and",
+      "text": "fulfilling all conditions of the No Objection Certificate; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.78,
+            "t": 685.65712,
+            "r": 412.3659200000005,
+            "b": 676.055778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "4. submitting a written request to refund the deposit amount.",
+      "text": "submitting a written request to refund the deposit amount.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 656.85712,
+            "r": 505.46024000000045,
+            "b": 613.535778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            193
+          ]
+        }
+      ],
+      "orig": "e. Upon failure to pay the cash deposit or if the cash deposit is insufficient, the Authorised Entity will not be exempt from paying the costs of the damage resulting from the authorised works.",
+      "text": "Upon failure to pay the cash deposit or if the cash deposit is insufficient, the Authorised Entity will not be exempt from paying the costs of the damage resulting from the authorised works.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "e."
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 268.85,
+            "t": 588.3071199999999,
+            "r": 326.65543999999994,
+            "b": 578.705778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (13)",
+      "text": "Article (13)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 553.50712,
+            "r": 505.68447999999995,
+            "b": 510.185778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            180
+          ]
+        }
+      ],
+      "orig": "The method whereby Authorised Entities will earn gold and black points according to number of committed violations using electronic inspection management system will be as follows:",
+      "text": "The method whereby Authorised Entities will earn gold and black points according to number of committed violations using electronic inspection management system will be as follows:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 496.98712,
+            "r": 168.63248,
+            "b": 487.385778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "a. Black points:",
+      "text": "Black points:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.78,
+            "t": 468.18712,
+            "r": 505.6271200000003,
+            "b": 408.065778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "1. A black point will be earned for each fine not exceeding ten thousand Dirhams (AED 10,000.00) and a black point for each ten thousand Dirhams (AED 10,000.00) if the fine for the violation exceeds ten thousand Dirhams (AED 10,000.00).",
+      "text": "A black point will be earned for each fine not exceeding ten thousand Dirhams (AED 10,000.00) and a black point for each ten thousand Dirhams (AED 10,000.00) if the fine for the violation exceeds ten thousand Dirhams (AED 10,000.00).",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.78,
+            "t": 388.84712,
+            "r": 505.47032000000024,
+            "b": 362.445778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "2. An Authorised Entity will be blacklisted when its balance of black points reaches or exceeds thirty (30).",
+      "text": "An Authorised Entity will be blacklisted when its balance of black points reaches or exceeds thirty (30).",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 343.24712,
+            "r": 166.60111999999998,
+            "b": 333.645778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "b. Gold points:",
+      "text": "Gold points:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 107.9,
+            "t": 313.24712,
+            "r": 505.55296,
+            "b": 271.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "An Authorised Entity will be awarded a gold point and three (3) black points will be deducted every three (3) months as of the date of the last violation. If one year has passed from the last violation, all black points will be written off.",
+      "text": "An Authorised Entity will be awarded a gold point and three (3) black points will be deducted every three (3) months as of the date of the last violation. If one year has passed from the last violation, all black points will be written off.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 268.85,
+            "t": 248.32712000000004,
+            "r": 326.65543999999994,
+            "b": 238.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (14)",
+      "text": "Article (14)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 213.49712,
+            "r": 505.63791999999995,
+            "b": 187.09577831325305,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "When an Authorised Entity earns black points, the following actions will be taken against it:",
+      "text": "When an Authorised Entity earns black points, the following actions will be taken against it:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "cref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 151.81712000000005,
+            "r": 505.47896000000026,
+            "b": 125.41577831325299,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            110
+          ]
+        }
+      ],
+      "orig": "1. An initial warning will be sent to the Authorised Entity when its balance reaches twenty (20) black points.",
+      "text": "An initial warning will be sent to the Authorised Entity when its balance reaches twenty (20) black points.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 7 of 9",
+      "text": "Page 7 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "cref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 788.99712,
+            "r": 505.5480800000004,
+            "b": 745.655778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "2. No Objection Certificates will be suspended if the balance of the Authorised Entity reaches thirty (30) black points for the first time and will be granted a three (3) months grace period to adjust its position.",
+      "text": "No Objection Certificates will be suspended if the balance of the Authorised Entity reaches thirty (30) black points for the first time and will be granted a three (3) months grace period to adjust its position.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "cref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 726.4571199999999,
+            "r": 505.6696000000001,
+            "b": 666.335778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            273
+          ]
+        }
+      ],
+      "orig": "3. No Objection Certificates will be suspended for six (6) months if the balance of the Authorised Entity reaches thirty (30) black points for the second time. The Contracts and Procurement Department will be advised to effect the re-qualification of the Authorised Entity.",
+      "text": "No Objection Certificates will be suspended for six (6) months if the balance of the Authorised Entity reaches thirty (30) black points for the second time. The Contracts and Procurement Department will be advised to effect the re-qualification of the Authorised Entity.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "cref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 647.13712,
+            "r": 505.70176000000004,
+            "b": 553.385778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            452
+          ]
+        }
+      ],
+      "orig": "4. Works of the Authorised Entity will be definitively terminated if its balance reaches thirty (30) black points for the third time or if the Authorised Entity fails to comply with the requirements mentioned in paragraphs (2) and (3) of this Article. The Contracts and Procurement Department will be notified of this termination, and the Department of Economic Development in the Emirate will be advised to revoke the licence of the Authorised Entity.",
+      "text": "Works of the Authorised Entity will be definitively terminated if its balance reaches thirty (30) black points for the third time or if the Authorised Entity fails to comply with the requirements mentioned in paragraphs (2) and (3) of this Article. The Contracts and Procurement Department will be notified of this termination, and the Department of Economic Development in the Emirate will be advised to revoke the licence of the Authorised Entity.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 268.85,
+            "t": 528.1871199999999,
+            "r": 326.65543999999994,
+            "b": 518.585778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (15)",
+      "text": "Article (15)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 493.38712000000004,
+            "r": 505.6002400000002,
+            "b": 466.86577831325303,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            95
+          ]
+        }
+      ],
+      "orig": "The violation notice issued by the inspector of the RTA will include the following information:",
+      "text": "The violation notice issued by the inspector of the RTA will include the following information:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 453.66712,
+            "r": 391.83080000000024,
+            "b": 444.065778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "1. date of issuing the violation report including day and time;",
+      "text": "date of issuing the violation report including day and time;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 424.86712,
+            "r": 208.60568,
+            "b": 415.265778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "2. name of the violator;",
+      "text": "name of the violator;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 396.04712,
+            "r": 314.94568000000004,
+            "b": 386.445778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "3. commercial licence number of the violator;",
+      "text": "commercial licence number of the violator;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 367.24712,
+            "r": 193.48568,
+            "b": 357.645778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "4. place of violation;",
+      "text": "place of violation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 338.32712000000004,
+            "r": 407.9415200000003,
+            "b": 328.72577831325304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "5. name and signature of the person issuing the violation report;",
+      "text": "name and signature of the person issuing the violation report;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 309.5271200000001,
+            "r": 261.8384,
+            "b": 299.9257783132531,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "6. nature of violation or violations;",
+      "text": "nature of violation or violations;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/132",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 280.72712,
+            "r": 505.6643200000001,
+            "b": 254.32577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "7. deadline for the violator to report to the Agency to adjust its position and to remedy the violation;",
+      "text": "deadline for the violator to report to the Agency to adjust its position and to remedy the violation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/133",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 235.12712,
+            "r": 286.50056,
+            "b": 225.525778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "8. penalty imposed on the violator; and",
+      "text": "penalty imposed on the violator; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/134",
+      "parent": {
+        "cref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 206.17711999999995,
+            "r": 421.25239999999997,
+            "b": 196.57577831325295,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "9. name and signature of the violator's representative, if applicable.",
+      "text": "name and signature of the violator's representative, if applicable.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/135",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 268.85,
+            "t": 171.37712,
+            "r": 326.65543999999994,
+            "b": 161.775778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (16)",
+      "text": "Article (16)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/136",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 136.57712000000004,
+            "r": 505.65544000000017,
+            "b": 110.17577831325298,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            121
+          ]
+        }
+      ],
+      "orig": "The Chief Executive Officer of the Agency will issue the instructions required for the implementation of this Resolution.",
+      "text": "The Chief Executive Officer of the Agency will issue the instructions required for the implementation of this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/137",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/138",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 8 of 9",
+      "text": "Page 8 of 9",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/139",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 268.85,
+            "t": 788.99712,
+            "r": 326.65543999999994,
+            "b": 779.395778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (17)",
+      "text": "Article (17)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/140",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 89.904,
+            "t": 754.0571199999999,
+            "r": 505.44543999999996,
+            "b": 727.655778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            116
+          ]
+        }
+      ],
+      "orig": "This Resolution will come into force on the day on which it is issued and will be published in the Official Gazette.",
+      "text": "This Resolution will come into force on the day on which it is issued and will be published in the Official Gazette.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/141",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 89.904,
+            "t": 696.4571199999999,
+            "r": 294.27647999999994,
+            "b": 662.9757783132529,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Mattar Mohammed Al Tayer Chairman of the Board of Directors and",
+      "text": "Mattar Mohammed Al Tayer Chairman of the Board of Directors and",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/142",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 89.904,
+            "t": 656.49712,
+            "r": 207.64559999999997,
+            "b": 646.895778313253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Chief Executive Officer",
+      "text": "Chief Executive Officer",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/143",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 349.75,
+            "t": 617.91088,
+            "r": 505.50856000000016,
+            "b": 609.2488,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Issued in Dubai on 31 January 2010",
+      "text": "Issued in Dubai on 31 January 2010",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/144",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 346.63,
+            "t": 596.67088,
+            "r": 505.35256000000015,
+            "b": 588.0088,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Corresponding to 16 Safar 1431 AH.",
+      "text": "Corresponding to 16 Safar 1431 AH.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/145",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 89.904,
+            "t": 92.03711999999996,
+            "r": 498.5611599999999,
+            "b": 74.36483855421682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (67) of 2010 Issuing the Implementing Bylaw of Regulation No. (4) of 2009 Regulating Works in the Right of Way in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/146",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 277.73,
+            "t": 64.79712000000006,
+            "r": 317.60355999999996,
+            "b": 57.80483855421687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 9 of 9",
+      "text": "Page 9 of 9",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        },
+        {
+          "cref": "#/texts/14"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 90.28163444621453,
+            "t": 429.6059374884019,
+            "r": 505.027719450061,
+            "b": 195.2713621307156,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        },
+        {
+          "cref": "#/texts/14"
+        }
+      ],
+      "image": null,
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 89.904,
+              "t": 413.93287999999995,
+              "r": 505.66864000000015,
+              "b": 457.15422168674695,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 2,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 2,
+            "text": "The words and expressions in this Resolution will have the same meaning assigned to them in the Article (2) of the Regulation. The following words and expressions will have the meaning indicated opposite each of them, unless the context implies otherwise:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 95.304,
+              "t": 476.35287999999997,
+              "r": 220.32095999999996,
+              "b": 485.95422168674696,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Longitudinal Road Profile:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 250.61,
+              "t": 476.35287999999997,
+              "r": 500.26480000000004,
+              "b": 519.6742216867469,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A diagram of both sides of the road showing the proposed levels compared to natural levels of land in the same area.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 95.304,
+              "t": 538.8728799999999,
+              "r": 239.8175999999999,
+              "b": 565.274221686747,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Right of Way Standard Cross Section:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 250.61,
+              "t": 538.8728799999999,
+              "r": 500.17792000000003,
+              "b": 598.9942216867469,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A diagram of all cross section elements of the Right of Way and infrastructure utilities corridors that aim at determining and presenting these as well as their distribution within the Right of Way.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 95.304,
+              "t": 618.22288,
+              "r": 239.86175999999992,
+              "b": 644.624221686747,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Temporary Reinstatement for Cuttings:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 250.61,
+              "t": 618.22288,
+              "r": 500.15816000000024,
+              "b": 644.624221686747,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Reinstatement of the asphalt pavement layers conducted in accordance with the specifications of",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 4,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 89.904,
+                "t": 413.93287999999995,
+                "r": 505.66864000000015,
+                "b": 457.15422168674695,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 2,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 2,
+              "text": "The words and expressions in this Resolution will have the same meaning assigned to them in the Article (2) of the Regulation. The following words and expressions will have the meaning indicated opposite each of them, unless the context implies otherwise:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 89.904,
+                "t": 413.93287999999995,
+                "r": 505.66864000000015,
+                "b": 457.15422168674695,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 2,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 2,
+              "text": "The words and expressions in this Resolution will have the same meaning assigned to them in the Article (2) of the Regulation. The following words and expressions will have the meaning indicated opposite each of them, unless the context implies otherwise:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 95.304,
+                "t": 476.35287999999997,
+                "r": 220.32095999999996,
+                "b": 485.95422168674696,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Longitudinal Road Profile:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 250.61,
+                "t": 476.35287999999997,
+                "r": 500.26480000000004,
+                "b": 519.6742216867469,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A diagram of both sides of the road showing the proposed levels compared to natural levels of land in the same area.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 95.304,
+                "t": 538.8728799999999,
+                "r": 239.8175999999999,
+                "b": 565.274221686747,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Right of Way Standard Cross Section:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 250.61,
+                "t": 538.8728799999999,
+                "r": 500.17792000000003,
+                "b": 598.9942216867469,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A diagram of all cross section elements of the Right of Way and infrastructure utilities corridors that aim at determining and presenting these as well as their distribution within the Right of Way.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 95.304,
+                "t": 618.22288,
+                "r": 239.86175999999992,
+                "b": 644.624221686747,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Temporary Reinstatement for Cuttings:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 250.61,
+                "t": 618.22288,
+                "r": 500.15816000000024,
+                "b": 644.624221686747,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Reinstatement of the asphalt pavement layers conducted in accordance with the specifications of",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 7
+    },
+    "8": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 8
+    },
+    "9": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 9
+    }
+  }
+}

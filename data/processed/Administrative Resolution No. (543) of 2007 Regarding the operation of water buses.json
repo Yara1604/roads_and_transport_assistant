@@ -1,0 +1,4479 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (543) of 2007 Regarding the operation of water buses",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 17493320866612670198,
+    "filename": "Administrative Resolution No. (543) of 2007 Regarding the operation of water buses.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      },
+      {
+        "cref": "#/texts/13"
+      },
+      {
+        "cref": "#/texts/14"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/20"
+      },
+      {
+        "cref": "#/texts/21"
+      },
+      {
+        "cref": "#/texts/22"
+      },
+      {
+        "cref": "#/texts/23"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/26"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/33"
+      },
+      {
+        "cref": "#/texts/34"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/40"
+      },
+      {
+        "cref": "#/texts/41"
+      },
+      {
+        "cref": "#/groups/4"
+      },
+      {
+        "cref": "#/texts/60"
+      },
+      {
+        "cref": "#/texts/61"
+      },
+      {
+        "cref": "#/groups/5"
+      },
+      {
+        "cref": "#/texts/64"
+      },
+      {
+        "cref": "#/groups/6"
+      },
+      {
+        "cref": "#/texts/68"
+      },
+      {
+        "cref": "#/texts/69"
+      },
+      {
+        "cref": "#/groups/7"
+      },
+      {
+        "cref": "#/texts/77"
+      },
+      {
+        "cref": "#/texts/78"
+      },
+      {
+        "cref": "#/texts/79"
+      },
+      {
+        "cref": "#/texts/80"
+      },
+      {
+        "cref": "#/texts/81"
+      },
+      {
+        "cref": "#/texts/82"
+      },
+      {
+        "cref": "#/groups/8"
+      },
+      {
+        "cref": "#/texts/86"
+      },
+      {
+        "cref": "#/texts/87"
+      },
+      {
+        "cref": "#/groups/9"
+      },
+      {
+        "cref": "#/texts/91"
+      },
+      {
+        "cref": "#/groups/10"
+      },
+      {
+        "cref": "#/texts/95"
+      },
+      {
+        "cref": "#/texts/96"
+      },
+      {
+        "cref": "#/groups/11"
+      },
+      {
+        "cref": "#/texts/98"
+      },
+      {
+        "cref": "#/texts/99"
+      },
+      {
+        "cref": "#/groups/12"
+      },
+      {
+        "cref": "#/texts/106"
+      },
+      {
+        "cref": "#/texts/107"
+      },
+      {
+        "cref": "#/texts/108"
+      },
+      {
+        "cref": "#/texts/109"
+      },
+      {
+        "cref": "#/texts/110"
+      },
+      {
+        "cref": "#/texts/111"
+      },
+      {
+        "cref": "#/texts/112"
+      },
+      {
+        "cref": "#/texts/113"
+      },
+      {
+        "cref": "#/texts/114"
+      },
+      {
+        "cref": "#/texts/115"
+      },
+      {
+        "cref": "#/groups/13"
+      },
+      {
+        "cref": "#/texts/117"
+      },
+      {
+        "cref": "#/texts/118"
+      },
+      {
+        "cref": "#/texts/119"
+      },
+      {
+        "cref": "#/texts/120"
+      },
+      {
+        "cref": "#/texts/121"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/15"
+        },
+        {
+          "cref": "#/texts/16"
+        },
+        {
+          "cref": "#/texts/17"
+        },
+        {
+          "cref": "#/texts/18"
+        },
+        {
+          "cref": "#/texts/19"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/24"
+        },
+        {
+          "cref": "#/texts/25"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/28"
+        },
+        {
+          "cref": "#/texts/29"
+        },
+        {
+          "cref": "#/texts/30"
+        },
+        {
+          "cref": "#/texts/31"
+        },
+        {
+          "cref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/35"
+        },
+        {
+          "cref": "#/texts/36"
+        },
+        {
+          "cref": "#/texts/37"
+        },
+        {
+          "cref": "#/texts/38"
+        },
+        {
+          "cref": "#/texts/39"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/42"
+        },
+        {
+          "cref": "#/texts/43"
+        },
+        {
+          "cref": "#/texts/44"
+        },
+        {
+          "cref": "#/texts/45"
+        },
+        {
+          "cref": "#/texts/46"
+        },
+        {
+          "cref": "#/texts/47"
+        },
+        {
+          "cref": "#/texts/48"
+        },
+        {
+          "cref": "#/texts/49"
+        },
+        {
+          "cref": "#/texts/50"
+        },
+        {
+          "cref": "#/texts/51"
+        },
+        {
+          "cref": "#/texts/52"
+        },
+        {
+          "cref": "#/texts/53"
+        },
+        {
+          "cref": "#/texts/54"
+        },
+        {
+          "cref": "#/texts/55"
+        },
+        {
+          "cref": "#/texts/56"
+        },
+        {
+          "cref": "#/texts/57"
+        },
+        {
+          "cref": "#/texts/58"
+        },
+        {
+          "cref": "#/texts/59"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/62"
+        },
+        {
+          "cref": "#/texts/63"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/65"
+        },
+        {
+          "cref": "#/texts/66"
+        },
+        {
+          "cref": "#/texts/67"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/70"
+        },
+        {
+          "cref": "#/texts/71"
+        },
+        {
+          "cref": "#/texts/72"
+        },
+        {
+          "cref": "#/texts/73"
+        },
+        {
+          "cref": "#/texts/74"
+        },
+        {
+          "cref": "#/texts/75"
+        },
+        {
+          "cref": "#/texts/76"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/83"
+        },
+        {
+          "cref": "#/texts/84"
+        },
+        {
+          "cref": "#/texts/85"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/88"
+        },
+        {
+          "cref": "#/texts/89"
+        },
+        {
+          "cref": "#/texts/90"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/92"
+        },
+        {
+          "cref": "#/texts/93"
+        },
+        {
+          "cref": "#/texts/94"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/97"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/100"
+        },
+        {
+          "cref": "#/texts/101"
+        },
+        {
+          "cref": "#/texts/102"
+        },
+        {
+          "cref": "#/texts/103"
+        },
+        {
+          "cref": "#/texts/104"
+        },
+        {
+          "cref": "#/texts/105"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/116"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 183.62,
+            "t": 697.1056,
+            "r": 428.4209600000001,
+            "b": 686.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007",
+      "text": "Administrative Resolution No. (543) of 2007",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 208.49,
+            "t": 675.8656,
+            "r": 403.5557599999998,
+            "b": 665.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Issuing the Implementing Bylaw of",
+      "text": "Issuing the Implementing Bylaw of",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 232.25,
+            "t": 654.6256,
+            "r": 379.8548000000001,
+            "b": 644.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Regulation No. (2) of 2007",
+      "text": "Regulation No. (2) of 2007",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 146.66,
+            "t": 634.1043999999999,
+            "r": 465.33351999999996,
+            "b": 623.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Regulating the Operation of Water Buses on Dubai Creek 1",
+      "text": "Regulating the Operation of Water Buses on Dubai Creek 1",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 170.78,
+            "t": 614.0656,
+            "r": 457.2128000000008,
+            "b": 603.8717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+      "text": "ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 104.54,
+            "t": 614.0656,
+            "r": 170.7800000000001,
+            "b": 603.8717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "ـــــــــــــــــــــ",
+      "text": "ـــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 457.3,
+            "t": 614.0656,
+            "r": 507.62032000000016,
+            "b": 603.8717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــ",
+      "text": "ــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 574.7056,
+            "r": 525.67248,
+            "b": 549.2717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            99
+          ]
+        }
+      ],
+      "orig": "The Chairman of the Board of Directors and Executive Director of the Roads and Transport Authority,",
+      "text": "The Chairman of the Board of Directors and Executive Director of the Roads and Transport Authority,",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 532.1956,
+            "r": 165.45936,
+            "b": 522.0017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "After perusal of:",
+      "text": "After perusal of:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 510.9556,
+            "r": 525.6029599999998,
+            "b": 485.4017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "The powers vested in him pursuant to Law No. (17) of 2005 Establishing the Roads and Transport Authority;",
+      "text": "The powers vested in him pursuant to Law No. (17) of 2005 Establishing the Roads and Transport Authority;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 474.35560000000004,
+            "r": 521.8857599999999,
+            "b": 464.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek; and",
+      "text": "Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek; and",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 453.11560000000003,
+            "r": 525.6614399999999,
+            "b": 412.3217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            179
+          ]
+        }
+      ],
+      "orig": "Executive Council Resolution No. (8) of 2006 Establishing the Agencies Affiliated to the Roads and Transport Authority and Approving their Corporate and Organisational Structures,",
+      "text": "Executive Council Resolution No. (8) of 2006 Establishing the Agencies Affiliated to the Roads and Transport Authority and Approving their Corporate and Organisational Structures,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 395.2756,
+            "r": 276.20159999999987,
+            "b": 385.0817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Does hereby issue this Resolution.",
+      "text": "Does hereby issue this Resolution.",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.97,
+            "t": 362.0156,
+            "r": 334.09736,
+            "b": 351.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (1)",
+      "text": "Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 328.7756,
+            "r": 525.7343199999999,
+            "b": 287.9817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            261
+          ]
+        }
+      ],
+      "orig": "The words and expressions set out in this Bylaw will have the meaning indicated in Article (2) of the above-mentioned Regulation No. (2) of 2007, and the following words will have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "text": "The words and expressions set out in this Bylaw will have the meaning indicated in Article (2) of the above-mentioned Regulation No. (2) of 2007, and the following words will have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 264.9356,
+            "r": 120.29615999999999,
+            "b": 254.74176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Public",
+      "text": "Public",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 249.5756,
+            "r": 129.10608,
+            "b": 239.38176079999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Routes:",
+      "text": "Routes:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 222.3356,
+            "r": 161.24352000000005,
+            "b": 212.14176079999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Tourist Route:",
+      "text": "Tourist Route:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 162.22607999999997,
+            "t": 264.9356,
+            "r": 209.2344,
+            "b": 254.74176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 219.89,
+            "t": 264.9356,
+            "r": 464.81239999999974,
+            "b": 254.74176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            10,
+            57
+          ]
+        }
+      ],
+      "orig": "Transport The Water Bus routes between approved Stations.",
+      "text": "Transport The Water Bus routes between approved Stations.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 219.89,
+            "t": 222.3356,
+            "r": 520.32008,
+            "b": 196.87176079999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "A tourist route for transporting passengers between Stations across Dubai Creek.",
+      "text": "A tourist route for transporting passengers between Stations across Dubai Creek.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 146.10500000000002,
+            "r": 355.76900000000006,
+            "b": 137.794805,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2020 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2020 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.9489825065,
+            "t": 128.32999999999993,
+            "r": 527.8907704999996,
+            "b": 94.35880499999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 1 of 7",
+      "text": "Page 1 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 91.824,
+            "t": 697.1056,
+            "r": 155.37024000000002,
+            "b": 686.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Smart Cards:",
+      "text": "Smart Cards:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 219.89,
+            "t": 697.1056,
+            "r": 340.3531999999999,
+            "b": 686.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Season or prepaid cards.",
+      "text": "Season or prepaid cards.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 162.02,
+            "t": 651.7456,
+            "r": 450.13087999999993,
+            "b": 626.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "Water Bus Registration and Licensing Requirements Article (2)",
+      "text": "Water Bus Registration and Licensing Requirements Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 603.2656000000001,
+            "r": 525.50024,
+            "b": 577.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            160
+          ]
+        }
+      ],
+      "orig": "A Water Bus operator must comply with the registration and licensing requirements prescribed by the Registration and Licensing Department of the Agency, namely:",
+      "text": "A Water Bus operator must comply with the registration and licensing requirements prescribed by the Registration and Licensing Department of the Agency, namely:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 566.6656,
+            "r": 525.6607999999998,
+            "b": 556.4717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "1. The Water Bus purchase invoice attested by the competent entities must be presented.",
+      "text": "The Water Bus purchase invoice attested by the competent entities must be presented.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 539.3956000000001,
+            "r": 525.74456,
+            "b": 513.9617608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            97
+          ]
+        }
+      ],
+      "orig": "2. The Water Bus certificate of manufacture approved by the competent entities must be presented.",
+      "text": "The Water Bus certificate of manufacture approved by the competent entities must be presented.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 496.91560000000004,
+            "r": 525.5974399999999,
+            "b": 471.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "3. The Water Bus ballast water management certificate approved by the competent entities must be presented.",
+      "text": "The Water Bus ballast water management certificate approved by the competent entities must be presented.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 454.3156,
+            "r": 525.8773599999998,
+            "b": 428.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            122
+          ]
+        }
+      ],
+      "orig": "4. The customs clearance certificate of the Water Bus must be presented if the Water Bus is imported from outside the UAE.",
+      "text": "The customs clearance certificate of the Water Bus must be presented if the Water Bus is imported from outside the UAE.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 411.8356,
+            "r": 525.87472,
+            "b": 371.0217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "5. The Water Bus must pass the prescribed technical inspection to verify that it meets the technical specifications adopted by the Registration and Licensing Department of the Agency.",
+      "text": "The Water Bus must pass the prescribed technical inspection to verify that it meets the technical specifications adopted by the Registration and Licensing Department of the Agency.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 277.97,
+            "t": 347.9756,
+            "r": 334.09736,
+            "b": 337.7817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (3)",
+      "text": "Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 314.73560000000003,
+            "r": 525.84208,
+            "b": 273.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            243
+          ]
+        }
+      ],
+      "orig": "In addition to meeting any other technical specifications or any other equipment requirements prescribed by the Registration and Licensing Department of the Agency, a Water Bus must meet the following specifications and equipment requirements:",
+      "text": "In addition to meeting any other technical specifications or any other equipment requirements prescribed by the Registration and Licensing Department of the Agency, a Water Bus must meet the following specifications and equipment requirements:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 262.89560000000006,
+            "r": 525.7405599999998,
+            "b": 237.46176079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            161
+          ]
+        }
+      ],
+      "orig": "1. The Water Bus must be designed to operate properly in the United Arab Emirates, and must conform to the international passenger transportation specifications.",
+      "text": "The Water Bus must be designed to operate properly in the United Arab Emirates, and must conform to the international passenger transportation specifications.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 220.41560000000004,
+            "r": 406.9169599999998,
+            "b": 210.22176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "2. The Water Bus crew must comprise at least two (2) members.",
+      "text": "The Water Bus crew must comprise at least two (2) members.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 193.02559999999994,
+            "r": 525.8632,
+            "b": 167.59176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "3. The engine room must be equipped with an automatic CO2 fire-fighting suppression system.",
+      "text": "The engine room must be equipped with an automatic CO2 fire-fighting suppression system.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 150.54559999999992,
+            "r": 525.7794400000001,
+            "b": 125.11176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            110
+          ]
+        }
+      ],
+      "orig": "4. Smoke detectors must be provided and must be linked to lights and a speaker installed on the control panel.",
+      "text": "Smoke detectors must be provided and must be linked to lights and a speaker installed on the control panel.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 107.94960000000003,
+            "r": 481.96816,
+            "b": 97.75576079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            82
+          ]
+        }
+      ],
+      "orig": "5. Four (4) fire extinguishers with the following specifications must be on board:",
+      "text": "Four (4) fire extinguishers with the following specifications must be on board:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 2 of 7",
+      "text": "Page 2 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.3,
+            "t": 703.1056,
+            "r": 414.98296000000005,
+            "b": 692.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "a. two (2) foam extinguishers with a capacity of nine (9) litres;",
+      "text": "two (2) foam extinguishers with a capacity of nine (9) litres;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.3,
+            "t": 675.8656,
+            "r": 447.36176,
+            "b": 665.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "b. one (1) CO2 extinguisher with a capacity of five (5) kilograms; and",
+      "text": "one (1) CO2 extinguisher with a capacity of five (5) kilograms; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.3,
+            "t": 648.6256,
+            "r": 502.78256000000005,
+            "b": 638.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "c. one (1) powder extinguisher with a capacity of two and a half (2.5) kilograms.",
+      "text": "one (1) powder extinguisher with a capacity of two and a half (2.5) kilograms.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 621.2656000000001,
+            "r": 525.8387200000001,
+            "b": 595.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "6. A first aid kit, in a size commensurate with the total number of passengers, must be available on board.",
+      "text": "A first aid kit, in a size commensurate with the total number of passengers, must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 578.7856,
+            "r": 416.77816,
+            "b": 568.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "7. A 3,000,000 lumens handheld torch must be available on board;",
+      "text": "A 3,000,000 lumens handheld torch must be available on board;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 551.5156000000001,
+            "r": 525.9008799999998,
+            "b": 495.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "8. Two (2) two-and-a-half kilogram lifebuoys that meet SOLAS requirements, and their accessories, must be available on board. The internal diameter of each lifebuoy must not be less than 400 millimetres and the external diameter must not be less than 800 millimetres;",
+      "text": "Two (2) two-and-a-half kilogram lifebuoys that meet SOLAS requirements, and their accessories, must be available on board. The internal diameter of each lifebuoy must not be less than 400 millimetres and the external diameter must not be less than 800 millimetres;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 478.4356,
+            "r": 525.80512,
+            "b": 452.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "9. Lifejackets, in a number equal to 120% of the number of the Water Bus's passengers, must be available on board.",
+      "text": "Lifejackets, in a number equal to 120% of the number of the Water Bus's passengers, must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 435.8356,
+            "r": 432.85816,
+            "b": 424.63,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "10. The following distress signal equipment must be available on board:",
+      "text": "The following distress signal equipment must be available on board:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.3,
+            "t": 407.8756,
+            "r": 236.02688,
+            "b": 397.6817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "a. one (1) hand flare; and",
+      "text": "one (1) hand flare; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.3,
+            "t": 380.61560000000003,
+            "r": 292.4374400000001,
+            "b": 370.4217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "b. one (1) orange life smoke canister.",
+      "text": "one (1) orange life smoke canister.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 353.2556,
+            "r": 490.86591999999996,
+            "b": 343.0617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "11. At least one (1) bilge pump (to pump waste water) must be available on board.",
+      "text": "At least one (1) bilge pump (to pump waste water) must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 326.0156,
+            "r": 525.73504,
+            "b": 300.5817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            96
+          ]
+        }
+      ],
+      "orig": "12. A suitable alarm device, which can send an alert when necessary, must be available on board.",
+      "text": "A suitable alarm device, which can send an alert when necessary, must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "12."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 283.5356,
+            "r": 443.33512,
+            "b": 273.3417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "13. A Global Positioning System (GPS) device must be available on board.",
+      "text": "A Global Positioning System (GPS) device must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "13."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 256.2955999999999,
+            "r": 525.64544,
+            "b": 230.74176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            102
+          ]
+        }
+      ],
+      "orig": "14. A VHF radio communication device that can send a GMDSS distress signal must be available on board.",
+      "text": "A VHF radio communication device that can send a GMDSS distress signal must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "14."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 213.66560000000004,
+            "r": 294.99512,
+            "b": 203.47176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "15. A compass must be available on board.",
+      "text": "A compass must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "15."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 186.42560000000003,
+            "r": 357.7011200000002,
+            "b": 176.23176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "16. The Water Bus must be fitted with navigation lights.",
+      "text": "The Water Bus must be fitted with navigation lights.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "16."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 159.18560000000002,
+            "r": 442.13512000000003,
+            "b": 148.99176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "17. An Automatic Identification System (AIS) must be available on board.",
+      "text": "An Automatic Identification System (AIS) must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "17."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 131.8256,
+            "r": 339.05512,
+            "b": 121.63176079999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "18. An intercom system must be available on board.",
+      "text": "An intercom system must be available on board.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "18."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 7",
+      "text": "Page 3 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 703.1056,
+            "r": 525.8435200000001,
+            "b": 661.42,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            198
+          ]
+        }
+      ],
+      "orig": "19. Signs prohibiting smoking, alcoholic drinks, and pets on board, together with a safety plan indicating the location of on-board security and safety equipment, must be displayed in the Water Bus.",
+      "text": "Signs prohibiting smoking, alcoholic drinks, and pets on board, together with a safety plan indicating the location of on-board security and safety equipment, must be displayed in the Water Bus.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "19."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 644.5456,
+            "r": 525.8548,
+            "b": 619.1117608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            139
+          ]
+        }
+      ],
+      "orig": "20. Waste storage facilities must be available on board, and the interior and exterior of the Water Bus must be cleaned on a regular basis.",
+      "text": "Waste storage facilities must be available on board, and the interior and exterior of the Water Bus must be cleaned on a regular basis.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "20."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 193.73,
+            "t": 596.0656,
+            "r": 418.4823199999999,
+            "b": 570.6317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "Water Bus Crew Licensing Requirements Article (4)",
+      "text": "Water Bus Crew Licensing Requirements Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 547.4356,
+            "r": 388.82359999999994,
+            "b": 537.2417608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "1. The crew members must complete STCW training courses.",
+      "text": "The crew members must complete STCW training courses.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 520.1956,
+            "r": 525.78928,
+            "b": 494.7617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            169
+          ]
+        }
+      ],
+      "orig": "2. The captain must hold a navigation licence, for Vessels of less than 50 feet in length, which is certified by the Registration and Licensing Department of the Agency.",
+      "text": "The captain must hold a navigation licence, for Vessels of less than 50 feet in length, which is certified by the Registration and Licensing Department of the Agency.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 477.7156,
+            "r": 489.17223999999993,
+            "b": 467.5217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "3. The crew members must have valid residence visas sponsored by the operator.",
+      "text": "The crew members must have valid residence visas sponsored by the operator.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 277.97,
+            "t": 444.35560000000004,
+            "r": 334.09736,
+            "b": 434.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (5)",
+      "text": "Article (5)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 411.11560000000003,
+            "r": 525.8843199999999,
+            "b": 385.6817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            99
+          ]
+        }
+      ],
+      "orig": "Water Bus routes designated for the transportation of passengers across Dubai Creek are as follows:",
+      "text": "Water Bus routes designated for the transportation of passengers across Dubai Creek are as follows:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 374.61560000000003,
+            "r": 223.79168000000007,
+            "b": 364.4217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "1. Public Transport Routes:",
+      "text": "Public Transport Routes:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 347.2556,
+            "r": 472.07223999999997,
+            "b": 337.0617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "a. Route (B1) from Al Sabkha Station to Bur Dubai Station, and vice versa;",
+      "text": "Route (B1) from Al Sabkha Station to Bur Dubai Station, and vice versa;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 320.0156,
+            "r": 492.37288000000007,
+            "b": 309.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "b. Route (B2) from Bani Yas Station to Dubai Old Souk Station, and vice versa;",
+      "text": "Route (B2) from Bani Yas Station to Dubai Old Souk Station, and vice versa;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 292.7756,
+            "r": 479.32024,
+            "b": 282.5817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "c. Route (B3) from Al Sabkha Station to Al Seef Station, and vice versa; and",
+      "text": "Route (B3) from Al Sabkha Station to Al Seef Station, and vice versa; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 265.53559999999993,
+            "r": 450.76024,
+            "b": 255.34176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "d. Route (B4) from Bani Yas Station to Al Seef Station, and vice versa.",
+      "text": "Route (B4) from Bani Yas Station to Al Seef Station, and vice versa.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 238.29559999999992,
+            "r": 525.8593599999998,
+            "b": 212.74176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "2. Tourist Route: This route is designated for the transportation of tourists from one Station to another across Dubai Creek.",
+      "text": "Tourist Route: This route is designated for the transportation of tourists from one Station to another across Dubai Creek.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 195.66560000000004,
+            "r": 525.7573599999998,
+            "b": 154.99176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            216
+          ]
+        }
+      ],
+      "orig": "3. The chief executive officer of the Agency may, where required, modify, add, or cancel any of the Public Transport Routes or the Tourist Route to improve the flow of transportation of passengers across Dubai Creek.",
+      "text": "The chief executive officer of the Agency may, where required, modify, add, or cancel any of the Public Transport Routes or the Tourist Route to improve the flow of transportation of passengers across Dubai Creek.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 4 of 7",
+      "text": "Page 4 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 277.97,
+            "t": 703.1056,
+            "r": 334.09736,
+            "b": 692.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (6)",
+      "text": "Article (6)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 669.8656,
+            "r": 525.7176799999999,
+            "b": 644.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            170
+          ]
+        }
+      ],
+      "orig": "Women and children will have priority in sitting on the front seats of the Water Bus. In addition, appropriate seating will be provided for passengers with special needs.",
+      "text": "Women and children will have priority in sitting on the front seats of the Water Bus. In addition, appropriate seating will be provided for passengers with special needs.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 277.97,
+            "t": 621.2656000000001,
+            "r": 334.09736,
+            "b": 611.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (7)",
+      "text": "Article (7)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 588.0256,
+            "r": 364.22056000000003,
+            "b": 577.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Water Bus operating times in Dubai Creek are as follows:",
+      "text": "Water Bus operating times in Dubai Creek are as follows:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 566.7856,
+            "r": 374.01944000000015,
+            "b": 556.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "1. Public Transport Routes: from 6:00 a.m. to 11:00 p.m.;",
+      "text": "Public Transport Routes: from 6:00 a.m. to 11:00 p.m.;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 539.5156000000001,
+            "r": 365.81944,
+            "b": 529.3217608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "2. Tourist Route: from 8:00 a.m. to 12:00 midnight; and",
+      "text": "Tourist Route: from 8:00 a.m. to 12:00 midnight; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 512.1555999999999,
+            "r": 525.6999999999999,
+            "b": 486.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            167
+          ]
+        }
+      ],
+      "orig": "3. The chief executive officer of the Agency may amend the timings as required based on offer and demand and on the traffic flow of passenger transport in Dubai Creek.",
+      "text": "The chief executive officer of the Agency may amend the timings as required based on offer and demand and on the traffic flow of passenger transport in Dubai Creek.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 277.97,
+            "t": 463.67560000000003,
+            "r": 334.09736,
+            "b": 453.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (8)",
+      "text": "Article (8)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 430.4356,
+            "r": 507.71223999999995,
+            "b": 420.2417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "The fees for using a Water Bus will be collected through any of the following methods:",
+      "text": "The fees for using a Water Bus will be collected through any of the following methods:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 409.0756,
+            "r": 473.16999999999996,
+            "b": 398.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "1. direct payment through the machines provided by the RTA for this purpose;",
+      "text": "direct payment through the machines provided by the RTA for this purpose;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 381.8156,
+            "r": 248.79514,
+            "b": 371.6217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "2. prepaid Water Bus cards; and",
+      "text": "prepaid Water Bus cards; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 354.5756,
+            "r": 400.1772799999999,
+            "b": 344.3817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "3. payment using any other modern methods and technologies.",
+      "text": "payment using any other modern methods and technologies.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 277.97,
+            "t": 321.3356,
+            "r": 334.09736,
+            "b": 311.1417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (9)",
+      "text": "Article (9)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 287.9756,
+            "r": 525.86752,
+            "b": 261.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            147
+          ]
+        }
+      ],
+      "orig": "1. The chief executive officer of the Marine Agency will be authorised to grant up to twentyfive percent (25%) discount on Water Bus prepaid cards.",
+      "text": "The chief executive officer of the Marine Agency will be authorised to grant up to twentyfive percent (25%) discount on Water Bus prepaid cards.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 244.77559999999994,
+            "r": 481.16512,
+            "b": 234.58176079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "2. The Roads and Transport Authority will bear the cost of printing Smart Cards.",
+      "text": "The Roads and Transport Authority will bear the cost of printing Smart Cards.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 217.50559999999996,
+            "r": 525.6747199999999,
+            "b": 192.0717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "3. The Marine Agency will be authorised to invest in advertisements on prepaid cards and on the tickets issued by the Water Bus ticket machines in consideration of fixed fees.",
+      "text": "The Marine Agency will be authorised to invest in advertisements on prepaid cards and on the tickets issued by the Water Bus ticket machines in consideration of fixed fees.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 274.49,
+            "t": 168.90560000000005,
+            "r": 337.68824000000006,
+            "b": 158.71176079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (10)",
+      "text": "Article (10)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 135.66560000000004,
+            "r": 525.90784,
+            "b": 110.23176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            110
+          ]
+        }
+      ],
+      "orig": "When navigating, a Water Bus captain must comply with the rules of navigation and must abide by the following:",
+      "text": "When navigating, a Water Bus captain must comply with the rules of navigation and must abide by the following:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 99.18960000000004,
+            "r": 371.52200000000005,
+            "b": 88.99576079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "1. the routes designated for navigation between Stations;",
+      "text": "the routes designated for navigation between Stations;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 5 of 7",
+      "text": "Page 5 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 703.1056,
+            "r": 310.71488000000005,
+            "b": 692.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "2. the trip schedule approved by the Agency;",
+      "text": "the trip schedule approved by the Agency;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 675.8656,
+            "r": 405.31784,
+            "b": 665.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "3. the speed limits prescribed for navigation across Dubai Creek;",
+      "text": "the speed limits prescribed for navigation across Dubai Creek;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 648.6256,
+            "r": 471.5554400000001,
+            "b": 638.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "4. using the utmost caution, care, and skill upon navigation and manoeuvring;",
+      "text": "using the utmost caution, care, and skill upon navigation and manoeuvring;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 621.2656000000001,
+            "r": 417.9192800000001,
+            "b": 611.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "5. not approaching any other watercraft navigating in Dubai Creek;",
+      "text": "not approaching any other watercraft navigating in Dubai Creek;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 594.0256,
+            "r": 453.00776000000013,
+            "b": 583.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "6. avoiding wrongful overtaking of other watercraft during navigation; and",
+      "text": "avoiding wrongful overtaking of other watercraft during navigation; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 566.7856,
+            "r": 414.39272000000005,
+            "b": 556.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "7. reducing the speed upon departure from and arrival in Stations.",
+      "text": "reducing the speed upon departure from and arrival in Stations.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 274.49,
+            "t": 533.5156000000001,
+            "r": 337.68296,
+            "b": 523.3217608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (11)",
+      "text": "Article (11)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 500.1556,
+            "r": 525.7578399999999,
+            "b": 459.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            212
+          ]
+        }
+      ],
+      "orig": "A Water Bus captain is prohibited from navigating while under the influence of alcohol, any intoxicating substance, narcotics, or the like; and from staying overnight in the Water Bus or allowing others to do so.",
+      "text": "A Water Bus captain is prohibited from navigating while under the influence of alcohol, any intoxicating substance, narcotics, or the like; and from staying overnight in the Water Bus or allowing others to do so.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 274.49,
+            "t": 436.4356,
+            "r": 337.68296,
+            "b": 426.2417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (12)",
+      "text": "Article (12)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 403.0756,
+            "r": 525.8454399999999,
+            "b": 362.3817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            206
+          ]
+        }
+      ],
+      "orig": "The interior and exterior of the Water Bus must be cleaned and maintained regularly. In any event, the cleaning, maintenance, or repair works must be carried out only in the locations determined by the RTA.",
+      "text": "The interior and exterior of the Water Bus must be cleaned and maintained regularly. In any event, the cleaning, maintenance, or repair works must be carried out only in the locations determined by the RTA.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 274.49,
+            "t": 339.3356,
+            "r": 337.68296000000004,
+            "b": 329.1417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (13)",
+      "text": "Article (13)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 305.9756,
+            "r": 525.74792,
+            "b": 280.5417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "The chief executive officer of the Agency will issue the instructions required for the implementation of the provisions of this Bylaw.",
+      "text": "The chief executive officer of the Agency will issue the instructions required for the implementation of the provisions of this Bylaw.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 274.49,
+            "t": 257.49559999999997,
+            "r": 337.68296,
+            "b": 247.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (14)",
+      "text": "Article (14)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 224.25559999999996,
+            "r": 525.7276800000004,
+            "b": 198.67176080000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            116
+          ]
+        }
+      ],
+      "orig": "This Resolution will be published in the Official Gazette and will come into force on the day on which it is issued.",
+      "text": "This Resolution will be published in the Official Gazette and will come into force on the day on which it is issued.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 169.62560000000008,
+            "r": 239.61504,
+            "b": 159.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Mattar Mohammed Al Tayer",
+      "text": "Mattar Mohammed Al Tayer",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 148.26559999999995,
+            "r": 407.738,
+            "b": 124.87176079999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "Chairman of the Board of Directors and Executive Director Roads and Transport Authority",
+      "text": "Chairman of the Board of Directors and Executive Director Roads and Transport Authority",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 361.15,
+            "t": 97.88339999999994,
+            "r": 525.47008,
+            "b": 88.68678420000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Issued in Dubai on 5 November 2007",
+      "text": "Issued in Dubai on 5 November 2007",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 6 of 7",
+      "text": "Page 6 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 347.11,
+            "t": 703.1194,
+            "r": 525.4139199999997,
+            "b": 693.9227842,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Corresponding to 25 Shawwal 1428 A.H.",
+      "text": "Corresponding to 25 Shawwal 1428 A.H.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 86.424,
+            "t": 63.05460000000005,
+            "r": 525.2873999999996,
+            "b": 46.0308258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "text": "Administrative Resolution No. (543) of 2007 Issuing the Implementing Bylaw of Regulation No. (2) of 2007 Regulating the Operation of Water Buses on Dubai Creek",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 285.89,
+            "t": 43.7106,
+            "r": 326.29984,
+            "b": 36.286825799999974,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 7 of 7",
+      "text": "Page 7 of 7",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 7
+    }
+  }
+}

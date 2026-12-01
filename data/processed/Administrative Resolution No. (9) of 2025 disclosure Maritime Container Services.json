@@ -1,0 +1,4358 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (9) of 2025 disclosure Maritime Container Services",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 9039553632175125264,
+    "filename": "Administrative Resolution No. (9) of 2025 disclosure Maritime Container Services.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/21"
+      },
+      {
+        "cref": "#/texts/22"
+      },
+      {
+        "cref": "#/texts/23"
+      },
+      {
+        "cref": "#/texts/24"
+      },
+      {
+        "cref": "#/tables/0"
+      },
+      {
+        "cref": "#/texts/25"
+      },
+      {
+        "cref": "#/texts/26"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/texts/28"
+      },
+      {
+        "cref": "#/texts/29"
+      },
+      {
+        "cref": "#/texts/30"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/34"
+      },
+      {
+        "cref": "#/texts/35"
+      },
+      {
+        "cref": "#/texts/36"
+      },
+      {
+        "cref": "#/texts/37"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/42"
+      },
+      {
+        "cref": "#/texts/43"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/48"
+      },
+      {
+        "cref": "#/groups/4"
+      },
+      {
+        "cref": "#/texts/56"
+      },
+      {
+        "cref": "#/texts/57"
+      },
+      {
+        "cref": "#/groups/5"
+      },
+      {
+        "cref": "#/texts/71"
+      },
+      {
+        "cref": "#/texts/72"
+      },
+      {
+        "cref": "#/texts/73"
+      },
+      {
+        "cref": "#/texts/74"
+      },
+      {
+        "cref": "#/groups/6"
+      },
+      {
+        "cref": "#/texts/78"
+      },
+      {
+        "cref": "#/groups/7"
+      },
+      {
+        "cref": "#/texts/81"
+      },
+      {
+        "cref": "#/texts/82"
+      },
+      {
+        "cref": "#/texts/83"
+      },
+      {
+        "cref": "#/texts/84"
+      },
+      {
+        "cref": "#/texts/85"
+      },
+      {
+        "cref": "#/texts/86"
+      },
+      {
+        "cref": "#/texts/87"
+      },
+      {
+        "cref": "#/texts/88"
+      },
+      {
+        "cref": "#/texts/89"
+      },
+      {
+        "cref": "#/texts/90"
+      },
+      {
+        "cref": "#/texts/91"
+      },
+      {
+        "cref": "#/texts/92"
+      },
+      {
+        "cref": "#/texts/93"
+      },
+      {
+        "cref": "#/texts/94"
+      },
+      {
+        "cref": "#/texts/95"
+      },
+      {
+        "cref": "#/texts/96"
+      },
+      {
+        "cref": "#/texts/97"
+      },
+      {
+        "cref": "#/texts/98"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        },
+        {
+          "cref": "#/texts/14"
+        },
+        {
+          "cref": "#/texts/15"
+        },
+        {
+          "cref": "#/texts/16"
+        },
+        {
+          "cref": "#/texts/17"
+        },
+        {
+          "cref": "#/texts/18"
+        },
+        {
+          "cref": "#/texts/19"
+        },
+        {
+          "cref": "#/texts/20"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/31"
+        },
+        {
+          "cref": "#/texts/32"
+        },
+        {
+          "cref": "#/texts/33"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/38"
+        },
+        {
+          "cref": "#/texts/39"
+        },
+        {
+          "cref": "#/texts/40"
+        },
+        {
+          "cref": "#/texts/41"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/44"
+        },
+        {
+          "cref": "#/texts/45"
+        },
+        {
+          "cref": "#/texts/46"
+        },
+        {
+          "cref": "#/texts/47"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/49"
+        },
+        {
+          "cref": "#/texts/50"
+        },
+        {
+          "cref": "#/texts/51"
+        },
+        {
+          "cref": "#/texts/52"
+        },
+        {
+          "cref": "#/texts/53"
+        },
+        {
+          "cref": "#/texts/54"
+        },
+        {
+          "cref": "#/texts/55"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/58"
+        },
+        {
+          "cref": "#/texts/59"
+        },
+        {
+          "cref": "#/texts/60"
+        },
+        {
+          "cref": "#/texts/61"
+        },
+        {
+          "cref": "#/texts/62"
+        },
+        {
+          "cref": "#/texts/63"
+        },
+        {
+          "cref": "#/texts/64"
+        },
+        {
+          "cref": "#/texts/65"
+        },
+        {
+          "cref": "#/texts/66"
+        },
+        {
+          "cref": "#/texts/67"
+        },
+        {
+          "cref": "#/texts/68"
+        },
+        {
+          "cref": "#/texts/69"
+        },
+        {
+          "cref": "#/texts/70"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/75"
+        },
+        {
+          "cref": "#/texts/76"
+        },
+        {
+          "cref": "#/texts/77"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/79"
+        },
+        {
+          "cref": "#/texts/80"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 190.61,
+            "t": 711.5056,
+            "r": 421.4895200000001,
+            "b": 701.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025",
+      "text": "Administrative Resolution No. (9) of 2025",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 189.74,
+            "t": 690.2656000000001,
+            "r": 422.22031999999996,
+            "b": 680.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Regulating the Approval and Disclosure of",
+      "text": "Regulating the Approval and Disclosure of",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 136.82,
+            "t": 669.8643999999999,
+            "r": 475.29352,
+            "b": 637.4717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "Fees for Maritime Container Services in the Emirate of Dubai 1 ــــــــــــــــــــــــــــــــــــــــــــ",
+      "text": "Fees for Maritime Container Services in the Emirate of Dubai 1 ــــــــــــــــــــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 608.4256,
+            "r": 428.1743999999999,
+            "b": 598.2317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "The Chairman of the Ports, Customs, and Free Zone Corporation,",
+      "text": "The Chairman of the Ports, Customs, and Free Zone Corporation,",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 581.1856,
+            "r": 151.05936000000003,
+            "b": 570.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "After perusal of:",
+      "text": "After perusal of:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 559.9456,
+            "r": 539.8991999999996,
+            "b": 534.3617608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            98
+          ]
+        }
+      ],
+      "orig": "Law No. (1) of 2001 Establishing the Ports, Customs, and Free Zone Corporation and its amendments;",
+      "text": "Law No. (1) of 2001 Establishing the Ports, Customs, and Free Zone Corporation and its amendments;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 523.3156,
+            "r": 375.0005600000002,
+            "b": 513.1217608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "Law No. (3) of 2023 Concerning the Dubai Maritime Authority;",
+      "text": "Law No. (3) of 2023 Concerning the Dubai Maritime Authority;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 502.0756,
+            "r": 379.06847999999997,
+            "b": 491.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "Law No. (4) of 2023 Concerning the Dubai Ports Authority; and",
+      "text": "Law No. (4) of 2023 Concerning the Dubai Ports Authority; and",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 480.8356,
+            "r": 460.7976000000001,
+            "b": 470.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "Law No. (26) of 2023 Concerning the Executive Council of the Emirate of Dubai,",
+      "text": "Law No. (26) of 2023 Concerning the Executive Council of the Emirate of Dubai,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 453.4756,
+            "r": 261.8015999999999,
+            "b": 443.2817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Does hereby issue this Resolution.",
+      "text": "Does hereby issue this Resolution.",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 275.93,
+            "t": 420.23560000000003,
+            "r": 336.18631999999997,
+            "b": 394.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Definitions Article (1)",
+      "text": "Definitions Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 371.73560000000003,
+            "r": 539.9654399999998,
+            "b": 346.1817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "The following words and expressions, wherever mentioned in this Resolution, have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "text": "The following words and expressions, wherever mentioned in this Resolution, have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 329.1356,
+            "r": 113.13696,
+            "b": 318.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Emirate:",
+      "text": "Emirate:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 301.8956,
+            "r": 98.50895999999999,
+            "b": 291.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "DMA:",
+      "text": "DMA:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 274.65560000000005,
+            "r": 118.23743999999996,
+            "b": 264.4617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Executive",
+      "text": "Executive",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 259.2955999999999,
+            "r": 114.34031999999999,
+            "b": 249.10176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Director:",
+      "text": "Director:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 232.05560000000003,
+            "r": 152.0088,
+            "b": 221.86176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Maritime Sector:",
+      "text": "Maritime Sector:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 169.94,
+            "t": 329.1356,
+            "r": 276.6195200000001,
+            "b": 318.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "The Emirate of Dubai.",
+      "text": "The Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 169.94,
+            "t": 301.8956,
+            "r": 316.05440000000016,
+            "b": 291.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "The Dubai Maritime Authority.",
+      "text": "The Dubai Maritime Authority.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 169.94,
+            "t": 274.65560000000005,
+            "r": 341.078,
+            "b": 264.4617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "The Executive Director of the DMA.",
+      "text": "The Executive Director of the DMA.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 169.94,
+            "t": 232.05560000000003,
+            "r": 540.08896,
+            "b": 175.99176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "This includes, but is not limited to, Ports, harbours, all types of public and private marinas, Dry Docks, Al Jaddaf, all types of islands, maritime logistics services and operations, Vessel building and maintenance facilities, maritime projects, and all establishments conducting Maritime Activities.",
+      "text": "This includes, but is not limited to, Ports, harbours, all types of public and private marinas, Dry Docks, Al Jaddaf, all types of islands, maritime logistics services and operations, Vessel building and maintenance facilities, maritime projects, and all establishments conducting Maritime Activities.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 133.385,
+            "r": 341.3580000000001,
+            "b": 125.07480499999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2026 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2026 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 71.5489825065,
+            "t": 115.61000000000001,
+            "r": 541.9137705,
+            "b": 81.63880500000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 1 of 7",
+      "text": "Page 1 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 2 of 7",
+      "text": "Page 2 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 249.77,
+            "t": 717.5056,
+            "r": 362.3669600000002,
+            "b": 692.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Scope of Application Article (2)",
+      "text": "Scope of Application Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 669.0256,
+            "r": 540.1177599999999,
+            "b": 643.4717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            133
+          ]
+        }
+      ],
+      "orig": "The provisions of this Resolution apply to all Establishments providing Maritime Container Services within Ports and Port Facilities.",
+      "text": "The provisions of this Resolution apply to all Establishments providing Maritime Container Services within Ports and Port Facilities.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 227.93,
+            "t": 620.4256,
+            "r": 384.0908,
+            "b": 594.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Objectives of the Resolution Article (3)",
+      "text": "Objectives of the Resolution Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 571.9456,
+            "r": 188.84928000000005,
+            "b": 561.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "This Resolution aims to:",
+      "text": "This Resolution aims to:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 550.5556,
+            "r": 540.23632,
+            "b": 525.1217608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "1. create an investment-friendly environment, grounded in the principle of fair competition, for stimulating the Maritime Sector in the Emirate;",
+      "text": "create an investment-friendly environment, grounded in the principle of fair competition, for stimulating the Maritime Sector in the Emirate;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 508.0756,
+            "r": 526.1039199999999,
+            "b": 497.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "2. curb the harmful practices that are detrimental to the Maritime Sector in the Emirate; and",
+      "text": "curb the harmful practices that are detrimental to the Maritime Sector in the Emirate; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 480.8356,
+            "r": 540.0358400000002,
+            "b": 455.2817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "3. establish an integrated system for charging and collecting Fees from the customers of Establishments, ensuring fairness and transparency.",
+      "text": "establish an integrated system for charging and collecting Fees from the customers of Establishments, ensuring fairness and transparency.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 144.98,
+            "t": 432.23560000000003,
+            "r": 467.0669599999998,
+            "b": 406.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            69
+          ]
+        }
+      ],
+      "orig": "Providing Maritime Container Services and Collecting Fees Article (4)",
+      "text": "Providing Maritime Container Services and Collecting Fees Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 383.73560000000003,
+            "r": 540.2377599999999,
+            "b": 342.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            223
+          ]
+        }
+      ],
+      "orig": "No Establishment may collect Fees from its customers in return for providing Maritime Container Services without first having such Fees approved by the DMA and disclosed in accordance with the provisions of this Resolution.",
+      "text": "No Establishment may collect Fees from its customers in return for providing Maritime Container Services without first having such Fees approved by the DMA and disclosed in accordance with the provisions of this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 169.22,
+            "t": 319.8956,
+            "r": 442.91264000000007,
+            "b": 294.4617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Requirements and Procedures for Approving Fees Article (5)",
+      "text": "Requirements and Procedures for Approving Fees Article (5)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 271.29560000000004,
+            "r": 504.55688000000004,
+            "b": 261.10176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "Fees will be approved by the DMA subject to the following requirements and procedures:",
+      "text": "Fees will be approved by the DMA subject to the following requirements and procedures:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 250.05560000000003,
+            "r": 540.11888,
+            "b": 209.35176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "1. An application for the approval of Fees must be submitted by an Establishment to the DMA through the Electronic System, using the form prescribed by the DMA for this purpose, and must be accompanied by the following supporting documents:",
+      "text": "An application for the approval of Fees must be submitted by an Establishment to the DMA through the Electronic System, using the form prescribed by the DMA for this purpose, and must be accompanied by the following supporting documents:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 192.18560000000002,
+            "r": 399.13472000000013,
+            "b": 181.99176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "a. a copy of the valid commercial licence of the Establishment;",
+      "text": "a copy of the valid commercial licence of the Establishment;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 164.9456,
+            "r": 540.1253599999999,
+            "b": 139.51176080000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            97
+          ]
+        }
+      ],
+      "orig": "b. a detailed description of the Maritime Container Services to be provided by the Establishment;",
+      "text": "a detailed description of the Maritime Container Services to be provided by the Establishment;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 89.904,
+            "t": 122.4656,
+            "r": 540.1587999999999,
+            "b": 96.91576080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            117
+          ]
+        }
+      ],
+      "orig": "c. a list of the Fees to be approved by the DMA, specifying the reasons and justifications for charging each Fee; and",
+      "text": "a list of the Fees to be approved by the DMA, specifying the reasons and justifications for charging each Fee; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 7",
+      "text": "Page 3 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 717.5056,
+            "r": 366.01255999999995,
+            "b": 707.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "d. any other details or documents required by the DMA.",
+      "text": "any other details or documents required by the DMA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 690.2656000000001,
+            "r": 540.1659999999999,
+            "b": 664.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            111
+          ]
+        }
+      ],
+      "orig": "2. The DMA will consider the Fee approval application in accordance with the relevant rules adopted by the DMA.",
+      "text": "The DMA will consider the Fee approval application in accordance with the relevant rules adopted by the DMA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 85.584,
+            "t": 581.0656,
+            "r": 513.2377600000001,
+            "b": 531.0017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            199
+          ]
+        }
+      ],
+      "orig": "3. The DMA will issue a decision approving the Fees within thirty (30) days from the date on which the application is submitted, unless the DMA has valid justifications for extending this time frame.",
+      "text": "The DMA will issue a decision approving the Fees within thirty (30) days from the date on which the application is submitted, unless the DMA has valid justifications for extending this time frame.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 85.584,
+            "t": 521.2756,
+            "r": 513.18952,
+            "b": 471.2417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            202
+          ]
+        }
+      ],
+      "orig": "4. The DMA's decision approving the Fees must specify the amount of each Fee to be collected from the Establishment's customers in return for each Maritime Container Service it is authorised to provide.",
+      "text": "The DMA's decision approving the Fees must specify the amount of each Fee to be collected from the Establishment's customers in return for each Maritime Container Service it is authorised to provide.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 156.98,
+            "t": 443.6356,
+            "r": 455.11768000000006,
+            "b": 418.2017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Rejection of Fee Approval or Amendment Applications Article (6)",
+      "text": "Rejection of Fee Approval or Amendment Applications Article (6)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 395.1556,
+            "r": 540.0761599999997,
+            "b": 369.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            135
+          ]
+        }
+      ],
+      "orig": "a. The DMA may reject an application for approval of the Fees, or for amending any of the existing Fees, in any of the following cases:",
+      "text": "The DMA may reject an application for approval of the Fees, or for amending any of the existing Fees, in any of the following cases:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 352.5356,
+            "r": 540.2377599999999,
+            "b": 327.1017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            152
+          ]
+        }
+      ],
+      "orig": "1. where the Establishment uses acronyms, codes, or service names for Maritime Container Services that are inconsistent with those submitted to the DMA;",
+      "text": "where the Establishment uses acronyms, codes, or service names for Maritime Container Services that are inconsistent with those submitted to the DMA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 310.0556,
+            "r": 540.0166400000002,
+            "b": 284.6217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            148
+          ]
+        }
+      ],
+      "orig": "2. where the Establishment breaches any of its obligations under this Resolution, including by charging Fees in excess of those approved by the DMA;",
+      "text": "where the Establishment breaches any of its obligations under this Resolution, including by charging Fees in excess of those approved by the DMA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 267.4556,
+            "r": 540.23248,
+            "b": 242.02176080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            131
+          ]
+        }
+      ],
+      "orig": "3. where the Establishment breaches the rules prescribed by the DMA for the provision of any of the Maritime Container Services; or",
+      "text": "where the Establishment breaches the rules prescribed by the DMA for the provision of any of the Maritime Container Services; or",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 224.9756,
+            "r": 526.47064,
+            "b": 214.78176080000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "4. where the application lacks sufficient justifications for charging or increasing the Fees.",
+      "text": "where the application lacks sufficient justifications for charging or increasing the Fees.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 197.7056,
+            "r": 540.1064800000001,
+            "b": 172.27176080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            143
+          ]
+        }
+      ],
+      "orig": "b. The DMA must notify the Establishment of the decision rejecting its application within three (3) working days from the date of its issuance.",
+      "text": "The DMA must notify the Establishment of the decision rejecting its application within three (3) working days from the date of its issuance.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 155.10559999999998,
+            "r": 540.2454400000001,
+            "b": 114.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            200
+          ]
+        }
+      ],
+      "orig": "c. An Establishment may reapply for the approval or amendment of Fees upon taking the corrective action in accordance with the conditions and requirements stipulated in Article (5) of this Resolution.",
+      "text": "An Establishment may reapply for the approval or amendment of Fees upon taking the corrective action in accordance with the conditions and requirements stipulated in Article (5) of this Resolution.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 4 of 7",
+      "text": "Page 4 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 669.0256,
+            "r": 204.92768,
+            "b": 658.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "a. An Establishment must:",
+      "text": "An Establishment must:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 641.6656,
+            "r": 540.13256,
+            "b": 616.2317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            117
+          ]
+        }
+      ],
+      "orig": "1. notify the DMA before providing Maritime Container Services to its customers or before amending any such services;",
+      "text": "notify the DMA before providing Maritime Container Services to its customers or before amending any such services;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 599.1856,
+            "r": 430.13552000000004,
+            "b": 588.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "2. obtain the DMA's approval before charging or amending any Fees;",
+      "text": "obtain the DMA's approval before charging or amending any Fees;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 571.9456,
+            "r": 540.27472,
+            "b": 546.3917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            115
+          ]
+        }
+      ],
+      "orig": "3. disclose the Fees approved by the DMA on the Electronic System and through the Establishment's digital channels;",
+      "text": "disclose the Fees approved by the DMA on the Electronic System and through the Establishment's digital channels;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 529.3156,
+            "r": 529.9371200000002,
+            "b": 519.1217608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "4. provide its customers, upon their request, with the DMA's decision approving the Fees;",
+      "text": "provide its customers, upon their request, with the DMA's decision approving the Fees;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 502.0756,
+            "r": 540.13336,
+            "b": 446.0417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "5. inform its customers of any amounts payable to third parties and of the grounds for such payments, including any government charges, if any, collected under the legislation in force in the Emirate in respect of any of the Maritime Container Services provided by the Establishment;",
+      "text": "inform its customers of any amounts payable to third parties and of the grounds for such payments, including any government charges, if any, collected under the legislation in force in the Emirate in respect of any of the Maritime Container Services provided by the Establishment;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 428.9956,
+            "r": 540.2823999999999,
+            "b": 403.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            102
+          ]
+        }
+      ],
+      "orig": "6. use only the acronyms, codes, or service names approved by the DMA for Maritime Container Services;",
+      "text": "use only the acronyms, codes, or service names approved by the DMA for Maritime Container Services;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 386.3756,
+            "r": 530.6050399999998,
+            "b": 376.1817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "7. refrain from any act which may result in an increase in the Fees approved by the DMA;",
+      "text": "refrain from any act which may result in an increase in the Fees approved by the DMA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 359.1356,
+            "r": 540.0497599999999,
+            "b": 333.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            143
+          ]
+        }
+      ],
+      "orig": "8. not conclude any agreements, make any decisions, or engage in any negotiations intended to circumvent or alter the Fees approved by the DMA;",
+      "text": "not conclude any agreements, make any decisions, or engage in any negotiations intended to circumvent or alter the Fees approved by the DMA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 316.6556,
+            "r": 540.1266400000001,
+            "b": 291.1017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            98
+          ]
+        }
+      ],
+      "orig": "9. provide the DMA with the information and data it requires within the time frames it prescribes;",
+      "text": "provide the DMA with the information and data it requires within the time frames it prescribes;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 274.0556,
+            "r": 540.0607999999996,
+            "b": 248.62176079999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            129
+          ]
+        }
+      ],
+      "orig": "10. fully cooperate with the employees or authorised representatives of the DMA and ensure that their work is not obstructed; and",
+      "text": "fully cooperate with the employees or authorised representatives of the DMA and ensure that their work is not obstructed; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 89.904,
+            "t": 231.5756,
+            "r": 540.1635999999999,
+            "b": 205.99176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "11. fulfil any other obligations prescribed under the relevant resolution issued by the Executive Director.",
+      "text": "fulfil any other obligations prescribed under the relevant resolution issued by the Executive Director.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 188.9456,
+            "r": 540.0780800000003,
+            "b": 163.51176080000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "b. An Establishment may, under the contracts it concludes with certain customers, grant them preferential rates or discounts on the Fees approved by the DMA.",
+      "text": "An Establishment may, under the contracts it concludes with certain customers, grant them preferential rates or discounts on the Fees approved by the DMA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 223.73,
+            "t": 717.5056,
+            "r": 388.4136800000002,
+            "b": 692.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Obligations of Establishments Article (7)",
+      "text": "Obligations of Establishments Article (7)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 5 of 7",
+      "text": "Page 5 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 84.144,
+            "t": 717.5056,
+            "r": 527.93624,
+            "b": 692.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "Collection of Container Handling Fees and Truck Loading and Unloading Charges Article (8)",
+      "text": "Collection of Container Handling Fees and Truck Loading and Unloading Charges Article (8)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 669.0256,
+            "r": 540.0740000000002,
+            "b": 628.2317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            218
+          ]
+        }
+      ],
+      "orig": "a. An Operator will undertake collection of the container handling Fees and truck loading and unloading charges approved by the Dubai Ports Authority, and will issue invoices for such Fees and charges to its customers.",
+      "text": "An Operator will undertake collection of the container handling Fees and truck loading and unloading charges approved by the Dubai Ports Authority, and will issue invoices for such Fees and charges to its customers.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 611.1856,
+            "r": 540.2075199999999,
+            "b": 585.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            147
+          ]
+        }
+      ],
+      "orig": "b. The Fees and charges referred to in paragraph (a) of this Article will be paid to the Operator either directly or through the Electronic System.",
+      "text": "The Fees and charges referred to in paragraph (a) of this Article will be paid to the Operator either directly or through the Electronic System.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 568.5856,
+            "r": 540.0319999999999,
+            "b": 512.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "c. The provisions of paragraph (a) of this Article will not prejudice the Operator's right to recover from any Establishment or its customers any other Fees or tariffs, including the costs associated with containers abandoned within Ports, Port Facilities, or Handling Terminals.",
+      "text": "The provisions of paragraph (a) of this Article will not prejudice the Operator's right to recover from any Establishment or its customers any other Fees or tariffs, including the costs associated with containers abandoned within Ports, Port Facilities, or Handling Terminals.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 263.09,
+            "t": 489.4756,
+            "r": 349.0143199999998,
+            "b": 464.0417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Delivery Orders Article (9)",
+      "text": "Delivery Orders Article (9)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 440.9956,
+            "r": 540.2305600000001,
+            "b": 400.2017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            256
+          ]
+        }
+      ],
+      "orig": "a. An Operator may not carry out any maritime container delivery operations unless an Establishment or its customers have obtained a Delivery Order and settled the charges incurred in its issuance, in accordance with the relevant rules approved by the DMA.",
+      "text": "An Operator may not carry out any maritime container delivery operations unless an Establishment or its customers have obtained a Delivery Order and settled the charges incurred in its issuance, in accordance with the relevant rules approved by the DMA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 383.1356,
+            "r": 540.1364000000001,
+            "b": 342.4617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            263
+          ]
+        }
+      ],
+      "orig": "b. An Establishment must issue all invoices related to a Delivery Order and collect the payable amounts through the Electronic System. The Establishment may not charge its customers any additional Fees, tariffs, or amounts once the Delivery Order has been issued.",
+      "text": "An Establishment must issue all invoices related to a Delivery Order and collect the payable amounts through the Electronic System. The Establishment may not charge its customers any additional Fees, tariffs, or amounts once the Delivery Order has been issued.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 228.89,
+            "t": 319.29560000000004,
+            "r": 383.1850399999999,
+            "b": 293.8617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Using Data and Information Article (10)",
+      "text": "Using Data and Information Article (10)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 270.8156,
+            "r": 540.1784799999999,
+            "b": 184.27176080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            479
+          ]
+        }
+      ],
+      "orig": "The DMA may use any data or information, relating to the implementation of the provisions of this Resolution, that is obtained from Establishments or their customers for research or statistical purposes, or for the preparation of studies and benchmarking, provided that the DMA takes all necessary measures to protect the trade secrets of such Establishments and to maintain the confidentiality of any data that is legally protected under the legislation in force in the Emirate.",
+      "text": "The DMA may use any data or information, relating to the implementation of the provisions of this Resolution, that is obtained from Establishments or their customers for research or statistical purposes, or for the preparation of studies and benchmarking, provided that the DMA takes all necessary measures to protect the trade secrets of such Establishments and to maintain the confidentiality of any data that is legally protected under the legislation in force in the Emirate.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 6 of 7",
+      "text": "Page 6 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 197.57,
+            "t": 717.5056,
+            "r": 414.51704,
+            "b": 692.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "Violations and Administrative Penalties Article (11)",
+      "text": "Violations and Administrative Penalties Article (11)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 669.0256,
+            "r": 540.0739999999998,
+            "b": 628.2317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "An Establishment that violates the provisions of this Resolution will be subject to the administrative penalties prescribed by the relevant resolution issued by the Chairman of the Executive Council of the Emirate.",
+      "text": "An Establishment that violates the provisions of this Resolution will be subject to the administrative penalties prescribed by the relevant resolution issued by the Chairman of the Executive Council of the Emirate.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 210.77,
+            "t": 605.1856,
+            "r": 401.45287999999994,
+            "b": 579.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "Issuing Implementing Resolutions Article (12)",
+      "text": "Issuing Implementing Resolutions Article (12)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 556.5856,
+            "r": 540.0095999999998,
+            "b": 531.1217608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "The Executive Director will issue the resolutions required for the implementation of the provisions of this Resolution.",
+      "text": "The Executive Director will issue the resolutions required for the implementation of the provisions of this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 284.21,
+            "t": 508.0756,
+            "r": 327.90631999999994,
+            "b": 497.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Repeals",
+      "text": "Repeals",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 274.49,
+            "t": 492.8356,
+            "r": 337.68296,
+            "b": 482.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (13)",
+      "text": "Article (13)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 459.4756,
+            "r": 539.8991999999998,
+            "b": 434.0417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            143
+          ]
+        }
+      ],
+      "orig": "Any provision in any other administrative resolution is hereby repealed to the extent that it conflicts with the provisions of this Resolution.",
+      "text": "Any provision in any other administrative resolution is hereby repealed to the extent that it conflicts with the provisions of this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 216.65,
+            "t": 410.9956,
+            "r": 395.4207199999999,
+            "b": 385.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Publication and Commencement Article (14)",
+      "text": "Publication and Commencement Article (14)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 362.3756,
+            "r": 539.9825600000001,
+            "b": 336.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "This Resolution will be published in the Official Gazette and will come into force on the day on which it is published.",
+      "text": "This Resolution will be published in the Official Gazette and will come into force on the day on which it is published.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 307.8956,
+            "r": 220.37952,
+            "b": 297.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Sultan Ahmed bin Sulayem",
+      "text": "Sultan Ahmed bin Sulayem",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 286.6556,
+            "r": 401.1867200000001,
+            "b": 276.4617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "Chairman of the Ports, Customs, and Free Zone Corporation",
+      "text": "Chairman of the Ports, Customs, and Free Zone Corporation",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 370.51,
+            "t": 247.30939999999998,
+            "r": 539.8598800000002,
+            "b": 218.3127842,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Issued in Dubai on 22 December 2025 Corresponding to 2 Rajab 1447 A.H.",
+      "text": "Issued in Dubai on 22 December 2025 Corresponding to 2 Rajab 1447 A.H.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 71.69460000000004,
+            "r": 523.0878399999999,
+            "b": 54.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (9) of 2025 Regulating the Approval and Disclosure of Fees for Maritime Container Services in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 285.89,
+            "t": 52.37459999999999,
+            "r": 326.29984,
+            "b": 44.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 7 of 7",
+      "text": "Page 7 of 7",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 69.9626235961914,
+            "t": 714.7348480224609,
+            "r": 544.7127685546875,
+            "b": 84.91766357421875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": null,
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 172.42784321308136,
+              "t": 81.71384286880493,
+              "r": 539.7572588920593,
+              "b": 215.4385396540165,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A natural or man-made Vessel anchorage and berthing facility where necessary services are provided to Vessels to prepare for or end their voyages. This includes the wharves, buildings, harbours, and structures located in, on, or adjacent to water, as well as the land required for the use of that facility. It also includes all commercial Ports and other Ports used for loading and unloading goods and transporting passengers in the Emirate, such as dry Ports, Port Facilities, and container Handling Terminals, as well as the services and operations related thereto. Ports include Port Rashid, Al Hamriya Port, and Jebel Ali Port.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 70.4459694493562,
+              "t": 78.11001593992114,
+              "r": 93.92399832606316,
+              "b": 91.162872787565,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Port:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 168.70178699493408,
+              "t": 224.14054435491562,
+              "r": 539.8405534029007,
+              "b": 270.7868306040764,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "The locations designated by the DMA for providing services related to Vessels, goods, and persons within Ports or on the navigational passages leading thereto.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.88789074122906,
+              "t": 226.7605100274086,
+              "r": 138.18643100559711,
+              "b": 239.6344132423401,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Port Facilities:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 168.76397475600243,
+              "t": 284.7119156718254,
+              "r": 539.0567582845688,
+              "b": 313.1226835846901,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Any public or private entity contracted by the Dubai Ports Authority for the management and operation of Ports.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.96597580611706,
+              "t": 286.32964712381363,
+              "r": 114.8562953621149,
+              "b": 299.1207317709923,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Operator:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 167.81926721334457,
+              "t": 327.45536518096924,
+              "r": 539.063638150692,
+              "b": 371.29794907569885,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "An inland site in the Emirate, other than Ports, designated by the Government for the handling of commercial and industrial goods and containers, and for performing all Operations and related activities.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.74954491481185,
+              "t": 328.46394550800323,
+              "r": 113.73213797807693,
+              "b": 355.3413964509964,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Handling Terminal:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 168.1945738196373,
+              "t": 384.85203099250793,
+              "r": 539.4196358323097,
+              "b": 413.53079986572266,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A company or any other body corporate licensed under the legislation in force in the Emirate to provide Maritime Container Services in the Emirate.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.95254874229431,
+              "t": 386.4015699625015,
+              "r": 145.7218237966299,
+              "b": 399.3178118467331,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Establishment:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 167.46819585561752,
+              "t": 428.13337874412537,
+              "r": 540.7652017474174,
+              "b": 518.7149996757507,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "This includes, but is not limited to, the services provided in connection with containers, including the loading, unloading, weighing, handling, carriage, packing, storage, lashing, stowage, delivery, maintenance, and sealing of containers; and any other services related to the issuance of bills of lading, customs clearance, and the issuance of any other document connected with the delivery or exchange of containers.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.66920726001263,
+              "t": 430.9569455385208,
+              "r": 118.5712107270956,
+              "b": 462.3682202100754,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Maritime Container Services:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 168.25402945280075,
+              "t": 529.8574109077454,
+              "r": 539.3700328469276,
+              "b": 593.2182152271271,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Any tariffs, charges, or other amounts collected by an Establishment for the provision of Maritime Container Services to its customers, excluding any tariffs, charges, or other amounts collected by a Government Entity pursuant to the legislation in force in the Emirate.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 70.14658202417195,
+              "t": 532.4050534963608,
+              "r": 96.12124849110842,
+              "b": 544.9738742113113,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Fees:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 167.1733808517456,
+              "t": 602.7201015949249,
+              "r": 538.3525204658508,
+              "b": 646.9660575389862,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A digital platform designated by the DMA for accessing the Maritime Container Services, approving the relevant Fees, and issuing Delivery Orders.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.56574030220509,
+              "t": 605.6084812879562,
+              "r": 118.93774408847094,
+              "b": 631.0674835443497,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Electronic System:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 170.13592764735222,
+              "t": 663.3777273893356,
+              "r": 538.3613538742065,
+              "b": 704.1461671590805,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 8,
+            "end_row_offset_idx": 9,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "An electronic document issued by an Establishment based on which the Operator releases containers to the owner or the owner's legal representative at Ports or at any other location designated by the DMA.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 69.63236600160599,
+              "t": 663.6704744100571,
+              "r": 147.47812196612358,
+              "b": 676.4432717561722,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 8,
+            "end_row_offset_idx": 9,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Delivery Order:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 9,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 70.4459694493562,
+                "t": 78.11001593992114,
+                "r": 93.92399832606316,
+                "b": 91.162872787565,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Port:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 172.42784321308136,
+                "t": 81.71384286880493,
+                "r": 539.7572588920593,
+                "b": 215.4385396540165,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A natural or man-made Vessel anchorage and berthing facility where necessary services are provided to Vessels to prepare for or end their voyages. This includes the wharves, buildings, harbours, and structures located in, on, or adjacent to water, as well as the land required for the use of that facility. It also includes all commercial Ports and other Ports used for loading and unloading goods and transporting passengers in the Emirate, such as dry Ports, Port Facilities, and container Handling Terminals, as well as the services and operations related thereto. Ports include Port Rashid, Al Hamriya Port, and Jebel Ali Port.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.88789074122906,
+                "t": 226.7605100274086,
+                "r": 138.18643100559711,
+                "b": 239.6344132423401,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Port Facilities:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 168.70178699493408,
+                "t": 224.14054435491562,
+                "r": 539.8405534029007,
+                "b": 270.7868306040764,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "The locations designated by the DMA for providing services related to Vessels, goods, and persons within Ports or on the navigational passages leading thereto.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.96597580611706,
+                "t": 286.32964712381363,
+                "r": 114.8562953621149,
+                "b": 299.1207317709923,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Operator:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 168.76397475600243,
+                "t": 284.7119156718254,
+                "r": 539.0567582845688,
+                "b": 313.1226835846901,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Any public or private entity contracted by the Dubai Ports Authority for the management and operation of Ports.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.74954491481185,
+                "t": 328.46394550800323,
+                "r": 113.73213797807693,
+                "b": 355.3413964509964,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Handling Terminal:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 167.81926721334457,
+                "t": 327.45536518096924,
+                "r": 539.063638150692,
+                "b": 371.29794907569885,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "An inland site in the Emirate, other than Ports, designated by the Government for the handling of commercial and industrial goods and containers, and for performing all Operations and related activities.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.95254874229431,
+                "t": 386.4015699625015,
+                "r": 145.7218237966299,
+                "b": 399.3178118467331,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Establishment:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 168.1945738196373,
+                "t": 384.85203099250793,
+                "r": 539.4196358323097,
+                "b": 413.53079986572266,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A company or any other body corporate licensed under the legislation in force in the Emirate to provide Maritime Container Services in the Emirate.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.66920726001263,
+                "t": 430.9569455385208,
+                "r": 118.5712107270956,
+                "b": 462.3682202100754,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Maritime Container Services:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 167.46819585561752,
+                "t": 428.13337874412537,
+                "r": 540.7652017474174,
+                "b": 518.7149996757507,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "This includes, but is not limited to, the services provided in connection with containers, including the loading, unloading, weighing, handling, carriage, packing, storage, lashing, stowage, delivery, maintenance, and sealing of containers; and any other services related to the issuance of bills of lading, customs clearance, and the issuance of any other document connected with the delivery or exchange of containers.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 70.14658202417195,
+                "t": 532.4050534963608,
+                "r": 96.12124849110842,
+                "b": 544.9738742113113,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Fees:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 168.25402945280075,
+                "t": 529.8574109077454,
+                "r": 539.3700328469276,
+                "b": 593.2182152271271,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Any tariffs, charges, or other amounts collected by an Establishment for the provision of Maritime Container Services to its customers, excluding any tariffs, charges, or other amounts collected by a Government Entity pursuant to the legislation in force in the Emirate.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.56574030220509,
+                "t": 605.6084812879562,
+                "r": 118.93774408847094,
+                "b": 631.0674835443497,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Electronic System:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 167.1733808517456,
+                "t": 602.7201015949249,
+                "r": 538.3525204658508,
+                "b": 646.9660575389862,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A digital platform designated by the DMA for accessing the Maritime Container Services, approving the relevant Fees, and issuing Delivery Orders.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 69.63236600160599,
+                "t": 663.6704744100571,
+                "r": 147.47812196612358,
+                "b": 676.4432717561722,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 8,
+              "end_row_offset_idx": 9,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Delivery Order:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 170.13592764735222,
+                "t": 663.3777273893356,
+                "r": 538.3613538742065,
+                "b": 704.1461671590805,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 8,
+              "end_row_offset_idx": 9,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "An electronic document issued by an Establishment based on which the Operator releases containers to the owner or the owner's legal representative at Ports or at any other location designated by the DMA.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 7
+    }
+  }
+}

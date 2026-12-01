@@ -1,0 +1,1391 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (8) of 2025 Manuals Civil Aviation Authority",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 805237171206530728,
+    "filename": "Administrative Resolution No. (8) of 2025 Manuals Civil Aviation Authority.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      },
+      {
+        "cref": "#/texts/13"
+      },
+      {
+        "cref": "#/texts/14"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/28"
+      },
+      {
+        "cref": "#/texts/29"
+      },
+      {
+        "cref": "#/texts/30"
+      },
+      {
+        "cref": "#/texts/31"
+      },
+      {
+        "cref": "#/texts/32"
+      },
+      {
+        "cref": "#/texts/33"
+      },
+      {
+        "cref": "#/texts/34"
+      },
+      {
+        "cref": "#/texts/35"
+      },
+      {
+        "cref": "#/texts/36"
+      },
+      {
+        "cref": "#/texts/37"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        },
+        {
+          "cref": "#/texts/9"
+        },
+        {
+          "cref": "#/texts/10"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/15"
+        },
+        {
+          "cref": "#/texts/16"
+        },
+        {
+          "cref": "#/texts/17"
+        },
+        {
+          "cref": "#/texts/18"
+        },
+        {
+          "cref": "#/texts/19"
+        },
+        {
+          "cref": "#/texts/20"
+        },
+        {
+          "cref": "#/texts/21"
+        },
+        {
+          "cref": "#/texts/22"
+        },
+        {
+          "cref": "#/texts/23"
+        },
+        {
+          "cref": "#/texts/24"
+        },
+        {
+          "cref": "#/texts/25"
+        },
+        {
+          "cref": "#/texts/26"
+        },
+        {
+          "cref": "#/texts/27"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 197.45,
+            "t": 729.5256,
+            "r": 428.32952000000006,
+            "b": 698.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (8) of 2025 Approving the",
+      "text": "Administrative Resolution No. (8) of 2025 Approving the",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 158.9,
+            "t": 687.8643999999999,
+            "r": 466.77351999999996,
+            "b": 655.3517608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "Technical Manuals of the Dubai Civil Aviation Authority 1 ـــــــــــــــــــــــــ ــــــــــــــــــــــــــــ ــــــ",
+      "text": "Technical Manuals of the Dubai Civil Aviation Authority 1 ـــــــــــــــــــــــــ ــــــــــــــــــــــــــــ ــــــ",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 621.7456,
+            "r": 414.5647999999999,
+            "b": 611.5517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "The Director General of the Dubai Civil Aviation Authority,",
+      "text": "The Director General of the Dubai Civil Aviation Authority,",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 594.5056,
+            "r": 531.2084799999999,
+            "b": 410.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            584
+          ]
+        }
+      ],
+      "orig": "After perusal of: Law No. (7) of 2015 Concerning Airspace Safety and Security in the Emirate of Dubai; Law No. (4) of 2020 Regulating Unmanned Aircraft in the Emirate of Dubai and its amendments; Law No. (11) of 2020 Concerning the Dubai Civil Aviation Authority (the \"DCAA\"); Decree No. (6) of 2024 Promoting and Appointing the Director General of the Dubai Civil Aviation Authority; Executive Council Resolution No. (4) of 2017 Approving Fees and Fines of the Dubai Civil Aviation Authority; and Administrative Resolution No. (20) of 2023 Approving the Conditions and Procedures for",
+      "text": "After perusal of: Law No. (7) of 2015 Concerning Airspace Safety and Security in the Emirate of Dubai; Law No. (4) of 2020 Regulating Unmanned Aircraft in the Emirate of Dubai and its amendments; Law No. (11) of 2020 Concerning the Dubai Civil Aviation Authority (the \"DCAA\"); Decree No. (6) of 2024 Promoting and Appointing the Director General of the Dubai Civil Aviation Authority; Executive Council Resolution No. (4) of 2017 Approving Fees and Fines of the Dubai Civil Aviation Authority; and Administrative Resolution No. (20) of 2023 Approving the Conditions and Procedures for",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 405.8356,
+            "r": 394.00280000000004,
+            "b": 395.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Issuing Civil Aviation-Related Permits in the Emirate of Dubai,",
+      "text": "Issuing Civil Aviation-Related Permits in the Emirate of Dubai,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 378.4556,
+            "r": 284.3615999999999,
+            "b": 368.2617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Does hereby issue this Resolution.",
+      "text": "Does hereby issue this Resolution.",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 228.77,
+            "t": 345.2156,
+            "r": 397.06552,
+            "b": 319.7817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Approval of Technical Manuals Article (1)",
+      "text": "Approval of Technical Manuals Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 296.73560000000003,
+            "r": 475.69864,
+            "b": 286.5417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "a. Pursuant to this Resolution, the following Technical Manuals are approved:",
+      "text": "Pursuant to this Resolution, the following Technical Manuals are approved:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 112.46,
+            "t": 269.3756000000001,
+            "r": 395.77816,
+            "b": 259.1817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "1. Unmanned Aircraft Accident Investigations Regulation;",
+      "text": "Unmanned Aircraft Accident Investigations Regulation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 112.46,
+            "t": 242.13560000000007,
+            "r": 531.0946399999999,
+            "b": 216.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "2. Oversight and Compliance Standards for Aircraft and Associated Components Regulation;",
+      "text": "Oversight and Compliance Standards for Aircraft and Associated Components Regulation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 112.46,
+            "t": 199.62560000000008,
+            "r": 285.5612000000001,
+            "b": 189.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "3. Aviation Security Requirements;",
+      "text": "Aviation Security Requirements;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 131.70499999999993,
+            "r": 364.039,
+            "b": 123.39480500000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2025 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2025 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.1089825065,
+            "t": 113.93000000000006,
+            "r": 533.0277704999994,
+            "b": 79.95880499999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.584,
+            "t": 68.09460000000001,
+            "r": 487.75791999999973,
+            "b": 60.67082579999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            111
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (8) of 2025 Approving the Technical Manuals of the Dubai Civil Aviation Authority",
+      "text": "Administrative Resolution No. (8) of 2025 Approving the Technical Manuals of the Dubai Civil Aviation Authority",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 292.73,
+            "t": 58.37459999999999,
+            "r": 333.13984,
+            "b": 50.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 1 of 3",
+      "text": "Page 1 of 3",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 735.5256,
+            "r": 345.49816,
+            "b": 725.3317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "4. Drone Countermeasures System Regulation;",
+      "text": "Drone Countermeasures System Regulation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 708.2656000000001,
+            "r": 390.49816,
+            "b": 698.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "5. Recreational Unmanned Aircraft Operations Directive;",
+      "text": "Recreational Unmanned Aircraft Operations Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 681.0256,
+            "r": 482.20816,
+            "b": 670.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            69
+          ]
+        }
+      ],
+      "orig": "6. Autonomous Unmanned Aircraft System (UAS) Landing Area Regulation;",
+      "text": "Autonomous Unmanned Aircraft System (UAS) Landing Area Regulation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 653.6656,
+            "r": 362.41816,
+            "b": 643.4717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "7. Aviation Specialist - Certification Requirements;",
+      "text": "Aviation Specialist - Certification Requirements;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 626.4256,
+            "r": 317.75816000000003,
+            "b": 616.2317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "8. Noise Abatement Monitoring Directive;",
+      "text": "Noise Abatement Monitoring Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 599.1856,
+            "r": 260.51816,
+            "b": 588.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "9. Flight Inspection Directive;",
+      "text": "Flight Inspection Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 571.9456,
+            "r": 327.13816,
+            "b": 561.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "10. Airspace Change Management Directive;",
+      "text": "Airspace Change Management Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 544.5556,
+            "r": 385.81816000000003,
+            "b": 534.3617608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "11. Managing Change in Aviation Environment Directive;",
+      "text": "Managing Change in Aviation Environment Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 517.3156,
+            "r": 531.37216,
+            "b": 491.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "12. Management of Unmanned Aircraft System (UAS) Notice to Airmen (NOTAM) Directive;",
+      "text": "Management of Unmanned Aircraft System (UAS) Notice to Airmen (NOTAM) Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "12."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 474.8356,
+            "r": 390.37816000000004,
+            "b": 464.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "13. Falcon Training Utilising Unmanned Aircraft Directive;",
+      "text": "Falcon Training Utilising Unmanned Aircraft Directive;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "13."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 447.4756,
+            "r": 513.08368,
+            "b": 437.2817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "14. Unmanned Traffic Management (UTM) System Certification Requirements; and",
+      "text": "Unmanned Traffic Management (UTM) System Certification Requirements; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "14."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 112.46,
+            "t": 420.23560000000003,
+            "r": 357.83816,
+            "b": 410.0417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "15. Approved Training Organisation Requirements.",
+      "text": "Approved Training Organisation Requirements.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "15."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 94.584,
+            "t": 392.9956,
+            "r": 531.18776,
+            "b": 367.5417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            153
+          ]
+        }
+      ],
+      "orig": "b. The Technical Manuals set out in paragraph (a) of this Article, and any updates or amendments thereto, will be published on the DCAA official website.",
+      "text": "The Technical Manuals set out in paragraph (a) of this Article, and any updates or amendments thereto, will be published on the DCAA official website.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 203.81,
+            "t": 344.3756,
+            "r": 422.01448000000005,
+            "b": 318.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "Compliance with the Technical Manuals Article (2)",
+      "text": "Compliance with the Technical Manuals Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 94.584,
+            "t": 295.8956,
+            "r": 531.3776799999999,
+            "b": 209.35176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            429
+          ]
+        }
+      ],
+      "orig": "All Government Entities, non-government entities, Operators, Practitioners, and establishments authorised by the DCAA to conduct civil aviation-related activities and professions in the Emirate of Dubai must comply with the Technical Manuals approved hereunder and published on the DCAA official website, and with any updates or amendments made thereto from time to time; and must take the necessary action to implement the same.",
+      "text": "All Government Entities, non-government entities, Operators, Practitioners, and establishments authorised by the DCAA to conduct civil aviation-related activities and professions in the Emirate of Dubai must comply with the Technical Manuals approved hereunder and published on the DCAA official website, and with any updates or amendments made thereto from time to time; and must take the necessary action to implement the same.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 284.81,
+            "t": 186.18560000000002,
+            "r": 340.93735999999996,
+            "b": 160.75176080000006,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Repeals Article (3)",
+      "text": "Repeals Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 94.584,
+            "t": 137.7056,
+            "r": 531.2495200000001,
+            "b": 96.91576080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            216
+          ]
+        }
+      ],
+      "orig": "Any provision in any other administrative resolution, technical manual, or directive is hereby repealed to the extent that it contradicts the provisions of this Resolution or the Technical Manuals approved hereunder.",
+      "text": "Any provision in any other administrative resolution, technical manual, or directive is hereby repealed to the extent that it contradicts the provisions of this Resolution or the Technical Manuals approved hereunder.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 94.584,
+            "t": 68.09460000000001,
+            "r": 487.75791999999973,
+            "b": 50.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            123
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (8) of 2025 Approving the Technical Manuals of the Dubai Civil Aviation Authority Page 2 of 3",
+      "text": "Administrative Resolution No. (8) of 2025 Approving the Technical Manuals of the Dubai Civil Aviation Authority Page 2 of 3",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 223.61,
+            "t": 735.5256,
+            "r": 402.29560000000004,
+            "b": 710.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Commencement and Publication Article (4)",
+      "text": "Commencement and Publication Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 94.584,
+            "t": 687.0256,
+            "r": 531.2159999999998,
+            "b": 661.4717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            113
+          ]
+        }
+      ],
+      "orig": "This Resolution comes into force on the day on which it is issued, and will be published in the Official Gazette.",
+      "text": "This Resolution comes into force on the day on which it is issued, and will be published in the Official Gazette.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 94.584,
+            "t": 632.4256,
+            "r": 257.6558399999999,
+            "b": 580.9517608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "Mohammed Abdulla Lengawi Director General Dubai Civil Aviation Authority",
+      "text": "Mohammed Abdulla Lengawi Director General Dubai Civil Aviation Authority",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 329.47,
+            "t": 547.3294000000001,
+            "r": 531.1381600000001,
+            "b": 518.2127842,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "Issued in Dubai on 4 September 2025 Corresponding to 11 Rabi al-Awwal 1447 A.H.",
+      "text": "Issued in Dubai on 4 September 2025 Corresponding to 11 Rabi al-Awwal 1447 A.H.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 94.584,
+            "t": 68.09460000000001,
+            "r": 487.75791999999973,
+            "b": 50.95082579999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            123
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (8) of 2025 Approving the Technical Manuals of the Dubai Civil Aviation Authority Page 3 of 3",
+      "text": "Administrative Resolution No. (8) of 2025 Approving the Technical Manuals of the Dubai Civil Aviation Authority Page 3 of 3",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "image": null,
+      "page_no": 3
+    }
+  }
+}

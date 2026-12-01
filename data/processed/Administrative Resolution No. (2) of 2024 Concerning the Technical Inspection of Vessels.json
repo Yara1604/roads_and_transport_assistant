@@ -1,0 +1,4962 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 14441009626828528643,
+    "filename": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/20"
+      },
+      {
+        "cref": "#/texts/21"
+      },
+      {
+        "cref": "#/texts/22"
+      },
+      {
+        "cref": "#/texts/23"
+      },
+      {
+        "cref": "#/texts/24"
+      },
+      {
+        "cref": "#/tables/0"
+      },
+      {
+        "cref": "#/texts/25"
+      },
+      {
+        "cref": "#/texts/26"
+      },
+      {
+        "cref": "#/tables/1"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/36"
+      },
+      {
+        "cref": "#/texts/37"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/46"
+      },
+      {
+        "cref": "#/texts/47"
+      },
+      {
+        "cref": "#/texts/48"
+      },
+      {
+        "cref": "#/texts/49"
+      },
+      {
+        "cref": "#/texts/50"
+      },
+      {
+        "cref": "#/texts/51"
+      },
+      {
+        "cref": "#/texts/52"
+      },
+      {
+        "cref": "#/texts/53"
+      },
+      {
+        "cref": "#/texts/54"
+      },
+      {
+        "cref": "#/texts/55"
+      },
+      {
+        "cref": "#/texts/56"
+      },
+      {
+        "cref": "#/texts/57"
+      },
+      {
+        "cref": "#/texts/58"
+      },
+      {
+        "cref": "#/texts/59"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/64"
+      },
+      {
+        "cref": "#/groups/4"
+      },
+      {
+        "cref": "#/texts/66"
+      },
+      {
+        "cref": "#/texts/67"
+      },
+      {
+        "cref": "#/groups/5"
+      },
+      {
+        "cref": "#/texts/69"
+      },
+      {
+        "cref": "#/texts/70"
+      },
+      {
+        "cref": "#/groups/6"
+      },
+      {
+        "cref": "#/texts/81"
+      },
+      {
+        "cref": "#/texts/82"
+      },
+      {
+        "cref": "#/groups/7"
+      },
+      {
+        "cref": "#/texts/85"
+      },
+      {
+        "cref": "#/texts/86"
+      },
+      {
+        "cref": "#/groups/8"
+      },
+      {
+        "cref": "#/texts/95"
+      },
+      {
+        "cref": "#/texts/96"
+      },
+      {
+        "cref": "#/texts/97"
+      },
+      {
+        "cref": "#/texts/98"
+      },
+      {
+        "cref": "#/texts/99"
+      },
+      {
+        "cref": "#/texts/100"
+      },
+      {
+        "cref": "#/texts/101"
+      },
+      {
+        "cref": "#/texts/102"
+      },
+      {
+        "cref": "#/texts/103"
+      },
+      {
+        "cref": "#/texts/104"
+      },
+      {
+        "cref": "#/texts/105"
+      },
+      {
+        "cref": "#/texts/106"
+      },
+      {
+        "cref": "#/texts/107"
+      },
+      {
+        "cref": "#/texts/108"
+      },
+      {
+        "cref": "#/texts/109"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        },
+        {
+          "cref": "#/texts/14"
+        },
+        {
+          "cref": "#/texts/15"
+        },
+        {
+          "cref": "#/texts/16"
+        },
+        {
+          "cref": "#/texts/17"
+        },
+        {
+          "cref": "#/texts/18"
+        },
+        {
+          "cref": "#/texts/19"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/28"
+        },
+        {
+          "cref": "#/texts/29"
+        },
+        {
+          "cref": "#/texts/30"
+        },
+        {
+          "cref": "#/texts/31"
+        },
+        {
+          "cref": "#/texts/32"
+        },
+        {
+          "cref": "#/texts/33"
+        },
+        {
+          "cref": "#/texts/34"
+        },
+        {
+          "cref": "#/texts/35"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/38"
+        },
+        {
+          "cref": "#/texts/39"
+        },
+        {
+          "cref": "#/texts/40"
+        },
+        {
+          "cref": "#/texts/41"
+        },
+        {
+          "cref": "#/texts/42"
+        },
+        {
+          "cref": "#/texts/43"
+        },
+        {
+          "cref": "#/texts/44"
+        },
+        {
+          "cref": "#/texts/45"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/60"
+        },
+        {
+          "cref": "#/texts/61"
+        },
+        {
+          "cref": "#/texts/62"
+        },
+        {
+          "cref": "#/texts/63"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/65"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/71"
+        },
+        {
+          "cref": "#/texts/72"
+        },
+        {
+          "cref": "#/texts/73"
+        },
+        {
+          "cref": "#/texts/74"
+        },
+        {
+          "cref": "#/texts/75"
+        },
+        {
+          "cref": "#/texts/76"
+        },
+        {
+          "cref": "#/texts/77"
+        },
+        {
+          "cref": "#/texts/78"
+        },
+        {
+          "cref": "#/texts/79"
+        },
+        {
+          "cref": "#/texts/80"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/83"
+        },
+        {
+          "cref": "#/texts/84"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/87"
+        },
+        {
+          "cref": "#/texts/88"
+        },
+        {
+          "cref": "#/texts/89"
+        },
+        {
+          "cref": "#/texts/90"
+        },
+        {
+          "cref": "#/texts/91"
+        },
+        {
+          "cref": "#/texts/92"
+        },
+        {
+          "cref": "#/texts/93"
+        },
+        {
+          "cref": "#/texts/94"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 182.18,
+            "t": 747.0256,
+            "r": 413.0595200000001,
+            "b": 694.3517608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai 1",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai 1",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 135.5,
+            "t": 683.1856,
+            "r": 217.36160000000024,
+            "b": 672.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــــــــــــ",
+      "text": "ــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 217.49,
+            "t": 683.1856,
+            "r": 415.7463200000006,
+            "b": 672.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+      "text": "ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 643.9456,
+            "r": 394.0204799999999,
+            "b": 633.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "The Executive Director of the Dubai Maritime Authority,",
+      "text": "The Executive Director of the Dubai Maritime Authority,",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 616.7056,
+            "r": 165.45936,
+            "b": 606.5117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "After perusal of:",
+      "text": "After perusal of:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 595.4656,
+            "r": 486.6791999999997,
+            "b": 585.2717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "Law No. (11) of 2010 Concerning the Licensing of Vessels in the Emirate of Dubai;",
+      "text": "Law No. (11) of 2010 Concerning the Licensing of Vessels in the Emirate of Dubai;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 574.0756,
+            "r": 389.3836800000001,
+            "b": 563.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "Law No. (3) of 2023 Concerning the Dubai Maritime Authority;",
+      "text": "Law No. (3) of 2023 Concerning the Dubai Maritime Authority;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 552.8356,
+            "r": 509.09040000000016,
+            "b": 512.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "Executive Council Resolution No. (11) of 2013 Issuing the Implementing Bylaw of Law No. (11) of 2010 Concerning the Licensing of Vessels in the Emirate of Dubai and its amendments; and",
+      "text": "Executive Council Resolution No. (11) of 2013 Issuing the Implementing Bylaw of Law No. (11) of 2010 Concerning the Licensing of Vessels in the Emirate of Dubai and its amendments; and",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 500.9956,
+            "r": 508.93519999999995,
+            "b": 475.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            161
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (3) of 2023 Concerning the Rules, Conditions, and Procedures Regulating the Navigation of Visiting Vessels in the Emirate of Dubai,",
+      "text": "Administrative Resolution No. (3) of 2023 Concerning the Rules, Conditions, and Procedures Regulating the Navigation of Visiting Vessels in the Emirate of Dubai,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 464.3956,
+            "r": 276.20159999999987,
+            "b": 454.2017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Does hereby issue this Resolution.",
+      "text": "Does hereby issue this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 267.65,
+            "t": 433.1956,
+            "r": 327.90631999999994,
+            "b": 407.7617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Definitions Article (1)",
+      "text": "Definitions Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 384.6956,
+            "r": 508.91144,
+            "b": 359.1417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            167
+          ]
+        }
+      ],
+      "orig": "The following words and expressions, wherever mentioned in this Resolution, will have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "text": "The following words and expressions, wherever mentioned in this Resolution, will have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 342.0956,
+            "r": 132.93696,
+            "b": 331.9017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Emirate:",
+      "text": "Emirate:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 314.8556,
+            "r": 118.30895999999997,
+            "b": 304.6617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "DMA:",
+      "text": "DMA:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 195.05,
+            "t": 342.0956,
+            "r": 301.72952000000004,
+            "b": 331.9017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "The Emirate of Dubai.",
+      "text": "The Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 195.05,
+            "t": 314.8556,
+            "r": 341.16440000000017,
+            "b": 304.6617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "The Dubai Maritime Authority.",
+      "text": "The Dubai Maritime Authority.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 287.6156,
+            "r": 364.31528000000003,
+            "b": 277.4217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "Executive Director: The executive director of the DMA.",
+      "text": "Executive Director: The executive director of the DMA.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 260.37559999999996,
+            "r": 157.97360000000003,
+            "b": 250.1817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Waters of the",
+      "text": "Waters of the",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 91.824,
+            "t": 245.01560000000006,
+            "r": 132.93696,
+            "b": 234.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Emirate:",
+      "text": "Emirate:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 195.05,
+            "t": 260.37559999999996,
+            "r": 502.51400000000007,
+            "b": 204.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            233
+          ]
+        }
+      ],
+      "orig": "The waters of the Emirate lying between the Dubai-Sharjah border and the Dubai-Abu Dhabi border and extending to the exclusive economic zone, including the internal waters of the Emirate and all ports, marinas, canals, and waterways.",
+      "text": "The waters of the Emirate lying between the Dubai-Sharjah border and the Dubai-Abu Dhabi border and extending to the exclusive economic zone, including the internal waters of the Emirate and all ports, marinas, canals, and waterways.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 146.22500000000002,
+            "r": 355.76900000000006,
+            "b": 137.914805,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2024 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2024 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.9489825065,
+            "t": 128.33000000000004,
+            "r": 511.2667704999999,
+            "b": 94.35880499999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 415.87,
+            "t": 683.1856,
+            "r": 459.84232000000014,
+            "b": 672.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــ",
+      "text": "ــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 1 of 8",
+      "text": "Page 1 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 2 of 8",
+      "text": "Page 2 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 182.78,
+            "t": 578.8756,
+            "r": 412.50032000000016,
+            "b": 538.0817608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "Requirements and Procedures for Issuing Technical Inspection Certificates Article (2)",
+      "text": "Requirements and Procedures for Issuing Technical Inspection Certificates Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 515.0355999999999,
+            "r": 508.8692000000002,
+            "b": 474.2417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "a. No application for a new Vessel Permit, or for the renewal or amendment of an existing Vessel Permit, may be submitted without first obtaining the Technical Inspection Certificate.",
+      "text": "No application for a new Vessel Permit, or for the renewal or amendment of an existing Vessel Permit, may be submitted without first obtaining the Technical Inspection Certificate.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 457.1956,
+            "r": 509.17168,
+            "b": 416.5217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            194
+          ]
+        }
+      ],
+      "orig": "b. For the purpose of obtaining the Technical Inspection Certificate, and depending on the category, type, and size of the Vessel, an Owner must fulfil the following requirements and procedures:",
+      "text": "For the purpose of obtaining the Technical Inspection Certificate, and depending on the category, type, and size of the Vessel, an Owner must fulfil the following requirements and procedures:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.3,
+            "t": 399.3356,
+            "r": 508.99807999999973,
+            "b": 358.6617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            213
+          ]
+        }
+      ],
+      "orig": "1. A Technical Inspection Certificate application must be submitted, through the Electronic System, on the form prescribed by the DMA for this purpose. The application must be supported by the following documents:",
+      "text": "A Technical Inspection Certificate application must be submitted, through the Electronic System, on the form prescribed by the DMA for this purpose. The application must be supported by the following documents:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 122.42,
+            "t": 341.61560000000003,
+            "r": 508.97936000000004,
+            "b": 300.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            158
+          ]
+        }
+      ],
+      "orig": "a. for the Vessels to which the GCC Safety Regulations apply, a copy of the certificates stipulated in these regulations attested by a Classification Society;",
+      "text": "for the Vessels to which the GCC Safety Regulations apply, a copy of the certificates stipulated in these regulations attested by a Classification Society;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 122.42,
+            "t": 283.77560000000005,
+            "r": 509.1601600000001,
+            "b": 243.10176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "b. for the Vessels to which the UAE Yacht Regulations apply, a copy of the certificates stipulated in these regulations attested by a Classification Society;",
+      "text": "for the Vessels to which the UAE Yacht Regulations apply, a copy of the certificates stipulated in these regulations attested by a Classification Society;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 122.42,
+            "t": 225.90559999999994,
+            "r": 509.07687999999996,
+            "b": 185.23176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "c. a copy of the relevant certificates confirming that the crew of the Vessel meets the Minimum Safe Manning conditions and requirements prescribed by the DMA;",
+      "text": "a copy of the relevant certificates confirming that the crew of the Vessel meets the Minimum Safe Manning conditions and requirements prescribed by the DMA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 122.42,
+            "t": 168.18560000000002,
+            "r": 509.11072,
+            "b": 127.39176080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            181
+          ]
+        }
+      ],
+      "orig": "d. a copy of the certificates and data sheets, attested by a Classification Society, confirming that the tools and equipment on board the Vessel are in a good working condition; and",
+      "text": "a copy of the certificates and data sheets, attested by a Classification Society, confirming that the tools and equipment on board the Vessel are in a good working condition; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 122.42,
+            "t": 110.34559999999999,
+            "r": 489.03927999999996,
+            "b": 100.15176080000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "e. any other requested documents, as published on the Electronic System.",
+      "text": "any other requested documents, as published on the Electronic System.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "e."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 8",
+      "text": "Page 3 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 753.0256,
+            "r": 509.0311999999999,
+            "b": 727.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "2. Where the number of Passengers permitted on board the Vessel exceeds twelve (12), a stability booklet attested by a Classification Society must be provided.",
+      "text": "Where the number of Passengers permitted on board the Vessel exceeds twelve (12), a stability booklet attested by a Classification Society must be provided.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 710.5456,
+            "r": 508.94343999999995,
+            "b": 669.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "3. Marine navigation equipment; communication tools; Maritime Safety and rescue equipment; and fire detection and fire-fighting equipment must be available on board the Vessel, as prescribed by the Manual.",
+      "text": "Marine navigation equipment; communication tools; Maritime Safety and rescue equipment; and fire detection and fire-fighting equipment must be available on board the Vessel, as prescribed by the Manual.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 652.7056,
+            "r": 508.95392000000015,
+            "b": 627.2717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "4. Marine pollution control equipment must be available on board any Vessel transporting petroleum by-products, as prescribed by the Manual.",
+      "text": "Marine pollution control equipment must be available on board any Vessel transporting petroleum by-products, as prescribed by the Manual.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 610.1056,
+            "r": 508.9911199999999,
+            "b": 584.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            126
+          ]
+        }
+      ],
+      "orig": "5. The Vessel and its on-board equipment and tools must pass the operating and Maritime Safety tests stipulated in the Manual.",
+      "text": "The Vessel and its on-board equipment and tools must pass the operating and Maritime Safety tests stipulated in the Manual.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 567.5956,
+            "r": 508.85456000000016,
+            "b": 542.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            96
+          ]
+        }
+      ],
+      "orig": "6. The fees prescribed by the DMA for issuing the Technical Inspection Certificate must be paid.",
+      "text": "The fees prescribed by the DMA for issuing the Technical Inspection Certificate must be paid.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 524.9956,
+            "r": 509.14672,
+            "b": 453.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            328
+          ]
+        }
+      ],
+      "orig": "7. The DMA will consider the Technical Inspection Certificate application and all mandatory documents; will verify that all required equipment is on board the Vessel; and will conduct Technical Inspection to verify that the Vessel meets all relevant standards and requirements for obtaining the Technical Inspection Certificate.",
+      "text": "The DMA will consider the Technical Inspection Certificate application and all mandatory documents; will verify that all required equipment is on board the Vessel; and will conduct Technical Inspection to verify that the Vessel meets all relevant standards and requirements for obtaining the Technical Inspection Certificate.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 436.67560000000003,
+            "r": 508.9208000000003,
+            "b": 411.2417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "8. The DMA will issue the Technical Inspection Certificate within one (1) working day after verifying that all requirements are met.",
+      "text": "The DMA will issue the Technical Inspection Certificate within one (1) working day after verifying that all requirements are met.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 394.17560000000003,
+            "r": 509.02816000000007,
+            "b": 322.90176080000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            338
+          ]
+        }
+      ],
+      "orig": "9. Where the Vessel fails to meet the requirements for issuing the Technical Inspection Certificate, the DMA will grant the applicant a grace period not exceeding sixty (60) days to address any observations made by the DMA and have the Technical Inspection re-conducted. In that case, no additional fees will be charged for re-inspection.",
+      "text": "Where the Vessel fails to meet the requirements for issuing the Technical Inspection Certificate, the DMA will grant the applicant a grace period not exceeding sixty (60) days to address any observations made by the DMA and have the Technical Inspection re-conducted. In that case, no additional fees will be charged for re-inspection.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 215.21,
+            "t": 299.7356000000001,
+            "r": 380.2316000000001,
+            "b": 274.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Technical Inspection Methods Article (3)",
+      "text": "Technical Inspection Methods Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 251.25560000000007,
+            "r": 508.89167999999995,
+            "b": 225.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "The Technical Inspection of a Vessel will be conducted using any of the following methods:",
+      "text": "The Technical Inspection of a Vessel will be conducted using any of the following methods:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 214.62559999999996,
+            "r": 285.56576000000007,
+            "b": 204.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "1. Technical Inspection Declaration",
+      "text": "1. Technical Inspection Declaration",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 187.38559999999995,
+            "r": 509.0836000000001,
+            "b": 161.9517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "This method will be used for brand-new Vessels. In that case, the commercial agency will",
+      "text": "This method will be used for brand-new Vessels. In that case, the commercial agency will",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 104.3,
+            "t": 144.90559999999994,
+            "r": 509.0439199999999,
+            "b": 119.35176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "provide a Technical Inspection declaration on the electronic form prescribed by the DMA for this purpose.",
+      "text": "provide a Technical Inspection declaration on the electronic form prescribed by the DMA for this purpose.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 102.30960000000005,
+            "r": 294.66272,
+            "b": 92.11576079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "2. Conventional Technical Inspection",
+      "text": "2. Conventional Technical Inspection",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 4 of 8",
+      "text": "Page 4 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 104.3,
+            "t": 753.0256,
+            "r": 508.9719199999999,
+            "b": 727.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "This method will be used for non-brand-new Vessels of any type, size, or category. In that case, a Marine Inspector will conduct a field inspection of the Vessel.",
+      "text": "This method will be used for non-brand-new Vessels of any type, size, or category. In that case, a Marine Inspector will conduct a field inspection of the Vessel.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 710.5456,
+            "r": 242.64679999999998,
+            "b": 700.3517608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "3. Technical Self-inspection",
+      "text": "3. Technical Self-inspection",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 104.3,
+            "t": 683.1856,
+            "r": 509.18607999999995,
+            "b": 627.2717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            325
+          ]
+        }
+      ],
+      "orig": "This method will be used for Vessels that are intended for recreational and sports purposes and whose length does not exceed twelve (12) metres. In that case, the Owner will take photos or make videos of the Vessel and submit the same to the DMA through the Electronic System, as per the relevant rules prescribed by the DMA.",
+      "text": "This method will be used for Vessels that are intended for recreational and sports purposes and whose length does not exceed twelve (12) metres. In that case, the Owner will take photos or make videos of the Vessel and submit the same to the DMA through the Electronic System, as per the relevant rules prescribed by the DMA.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 610.1056,
+            "r": 264.7995200000001,
+            "b": 599.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "4. Remote Technical Inspection",
+      "text": "4. Remote Technical Inspection",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 104.3,
+            "t": 582.8356,
+            "r": 509.17168,
+            "b": 542.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            207
+          ]
+        }
+      ],
+      "orig": "This method will be used for the Vessels determined by the DMA. In that case, the inspection is conducted through live videoconferencing with the Marine Inspector, and using unmanned aircraft where possible.",
+      "text": "This method will be used for the Vessels determined by the DMA. In that case, the inspection is conducted through live videoconferencing with the Marine Inspector, and using unmanned aircraft where possible.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 188.93,
+            "t": 518.9956,
+            "r": 406.4511200000002,
+            "b": 493.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "Technical Inspection of Visiting Vessels Article (4)",
+      "text": "Technical Inspection of Visiting Vessels Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 470.5156,
+            "r": 509.1832,
+            "b": 399.2217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            329
+          ]
+        }
+      ],
+      "orig": "a. Prior to issuing a Navigation Permit or an Operation Permit to a Visiting Vessel under the above-mentioned Administrative Resolution No. (3) of 2023, a Technical Inspection Certificate must be issued by the DMA to that Vessel based on an inspection using the Technical Inspection method determined by the DMA for this purpose.",
+      "text": "Prior to issuing a Navigation Permit or an Operation Permit to a Visiting Vessel under the above-mentioned Administrative Resolution No. (3) of 2023, a Technical Inspection Certificate must be issued by the DMA to that Vessel based on an inspection using the Technical Inspection method determined by the DMA for this purpose.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 382.17560000000003,
+            "r": 508.98223999999993,
+            "b": 341.3817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "b. Notwithstanding the provisions of paragraph (a) of this Article, the DMA may deem any of the following documents sufficient for the purposes of issuing a Technical Inspection Certificate to a Visiting Vessel:",
+      "text": "Notwithstanding the provisions of paragraph (a) of this Article, the DMA may deem any of the following documents sufficient for the purposes of issuing a Technical Inspection Certificate to a Visiting Vessel:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 104.3,
+            "t": 324.3356,
+            "r": 509.03120000000007,
+            "b": 268.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "1. a certificate issued by the country of registration of the Visiting Vessel stating that it is seaworthy and free from any defects that may compromise Maritime Safety, in accordance with the technical specifications and requirements adopted by that country; or",
+      "text": "a certificate issued by the country of registration of the Visiting Vessel stating that it is seaworthy and free from any defects that may compromise Maritime Safety, in accordance with the technical specifications and requirements adopted by that country; or",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 104.3,
+            "t": 251.25560000000007,
+            "r": 508.87664,
+            "b": 225.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "2. a certificate issued from a Classification Society stating that the Visiting Vessel is seaworthy and free from any defects that may compromise Maritime Safety.",
+      "text": "a certificate issued from a Classification Society stating that the Visiting Vessel is seaworthy and free from any defects that may compromise Maritime Safety.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 177.62,
+            "t": 202.62559999999996,
+            "r": 417.86143999999996,
+            "b": 177.1917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "Validity of Technical Inspection Certificates Article (5)",
+      "text": "Validity of Technical Inspection Certificates Article (5)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 154.14559999999994,
+            "r": 508.99328000000025,
+            "b": 113.35176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            196
+          ]
+        }
+      ],
+      "orig": "a. A Technical Inspection Certificate will be valid for a period of thirty (30) days from the date on which the Vessel passes the Technical Inspection, and will be renewable by the issuing entity.",
+      "text": "A Technical Inspection Certificate will be valid for a period of thirty (30) days from the date on which the Vessel passes the Technical Inspection, and will be renewable by the issuing entity.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 5 of 8",
+      "text": "Page 5 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 753.0256,
+            "r": 509.15488000000005,
+            "b": 727.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "b. Where the term of a Vessel licence exceeds one (1) year, the Technical Inspection Certificate must be renewed at the end of each year of the term of the licence.",
+      "text": "Where the term of a Vessel licence exceeds one (1) year, the Technical Inspection Certificate must be renewed at the end of each year of the term of the licence.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 197.69,
+            "t": 704.5456,
+            "r": 397.84520000000015,
+            "b": 678.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "Requirements for Marine Inspectors Article (6)",
+      "text": "Requirements for Marine Inspectors Article (6)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 655.9456,
+            "r": 209.60832000000005,
+            "b": 645.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "A Marine Inspector must:",
+      "text": "A Marine Inspector must:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 634.7056,
+            "r": 509.12576,
+            "b": 593.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "1. be of full capacity and of good character and repute, and not have been convicted of any felony or other crime affecting honour or trustworthiness, unless he has been rehabilitated;",
+      "text": "be of full capacity and of good character and repute, and not have been convicted of any felony or other crime affecting honour or trustworthiness, unless he has been rehabilitated;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 576.8356,
+            "r": 269.44736,
+            "b": 566.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "2. pass the prescribed medical tests;",
+      "text": "pass the prescribed medical tests;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 549.5956,
+            "r": 508.83079999999995,
+            "b": 524.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            100
+          ]
+        }
+      ],
+      "orig": "3. be fully acquainted with maritime treaties, codes, and bylaws; and with all relevant legislation;",
+      "text": "be fully acquainted with maritime treaties, codes, and bylaws; and with all relevant legislation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 506.9956,
+            "r": 295.03808,
+            "b": 496.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "4. hold any of the following qualifications:",
+      "text": "hold any of the following qualifications:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 104.3,
+            "t": 479.7556,
+            "r": 422.87504000000024,
+            "b": 469.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "a. a ship master's certificate or chief marine engineer certificate;",
+      "text": "a ship master's certificate or chief marine engineer certificate;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 104.3,
+            "t": 452.5156,
+            "r": 508.8324800000002,
+            "b": 427.0817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            127
+          ]
+        }
+      ],
+      "orig": "b. a first marine officer certificate or second marine engineer certificate, with no less than one (1) year of work experience;",
+      "text": "a first marine officer certificate or second marine engineer certificate, with no less than one (1) year of work experience;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 104.3,
+            "t": 409.8956,
+            "r": 508.9760000000001,
+            "b": 384.4617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            128
+          ]
+        }
+      ],
+      "orig": "c. a second marine officer certificate or third marine engineer certificate, with no less than two (2) years of work experience;",
+      "text": "a second marine officer certificate or third marine engineer certificate, with no less than two (2) years of work experience;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 104.3,
+            "t": 367.41560000000004,
+            "r": 509.1750399999999,
+            "b": 341.9817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            97
+          ]
+        }
+      ],
+      "orig": "d. a bachelor's degree in marine engineering, with no less than two (2) years of work experience;",
+      "text": "a bachelor's degree in marine engineering, with no less than two (2) years of work experience;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 104.3,
+            "t": 324.8156,
+            "r": 508.83248000000015,
+            "b": 299.38176080000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "e. a bachelor's degree in mechanical engineering, with no less than two (2) years of work experience; or",
+      "text": "a bachelor's degree in mechanical engineering, with no less than two (2) years of work experience; or",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "e."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 104.3,
+            "t": 282.3356,
+            "r": 508.94288000000006,
+            "b": 256.90176080000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            123
+          ]
+        }
+      ],
+      "orig": "f. an accredited certificate in marine inspection or Maritime Safety, with no less than three (3) years of work experience.",
+      "text": "an accredited certificate in marine inspection or Maritime Safety, with no less than three (3) years of work experience.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "f."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 207.29,
+            "t": 233.73559999999998,
+            "r": 388.16440000000006,
+            "b": 208.27176080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Obligations of Marine Inspectors Article (7)",
+      "text": "Obligations of Marine Inspectors Article (7)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 185.2256,
+            "r": 209.60832000000005,
+            "b": 175.03176080000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "A Marine Inspector must:",
+      "text": "A Marine Inspector must:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 163.98559999999998,
+            "r": 508.95304,
+            "b": 138.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            122
+          ]
+        }
+      ],
+      "orig": "1. comply with the bylaws and regulations applicable to the DMA and with the relevant legislation in force in the Emirate;",
+      "text": "comply with the bylaws and regulations applicable to the DMA and with the relevant legislation in force in the Emirate;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 121.38559999999995,
+            "r": 508.8497600000002,
+            "b": 95.95576080000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "2. conduct or supervise the Technical Inspection of Vessels using the Technical Inspection methods prescribed by Article (3) hereof;",
+      "text": "conduct or supervise the Technical Inspection of Vessels using the Technical Inspection methods prescribed by Article (3) hereof;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 6 of 8",
+      "text": "Page 6 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 86.424,
+            "t": 753.0256,
+            "r": 509.03744000000034,
+            "b": 727.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            161
+          ]
+        }
+      ],
+      "orig": "3. verify that Vessels meet the technical requirements and conditions prescribed by this Resolution and the Manual for issuing Technical Inspection Certificates;",
+      "text": "verify that Vessels meet the technical requirements and conditions prescribed by this Resolution and the Manual for issuing Technical Inspection Certificates;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 86.424,
+            "t": 710.5456,
+            "r": 508.93960000000004,
+            "b": 684.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            142
+          ]
+        }
+      ],
+      "orig": "4. prepare detailed reports on the condition of the Vessels subject to Technical Inspection. These reports must contain the following details:",
+      "text": "prepare detailed reports on the condition of the Vessels subject to Technical Inspection. These reports must contain the following details:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 104.3,
+            "t": 667.9456,
+            "r": 508.8656,
+            "b": 627.2717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            166
+          ]
+        }
+      ],
+      "orig": "a. the name of the Vessel or the number assigned to it by the DMA, the competent entity in the United Arab Emirates, or the International Maritime Organisation (IMO);",
+      "text": "the name of the Vessel or the number assigned to it by the DMA, the competent entity in the United Arab Emirates, or the International Maritime Organisation (IMO);",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 104.3,
+            "t": 610.1056,
+            "r": 250.05248000000006,
+            "b": 599.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "b. the call sign of the Vessel;",
+      "text": "the call sign of the Vessel;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 104.3,
+            "t": 582.8356,
+            "r": 482.7007999999997,
+            "b": 572.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "c. the number of crew members of the Vessel, and their professional details;",
+      "text": "the number of crew members of the Vessel, and their professional details;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 104.3,
+            "t": 555.5956,
+            "r": 416.21792000000005,
+            "b": 545.4017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "d. the technical condition of the hull and engines of the Vessel;",
+      "text": "the technical condition of the hull and engines of the Vessel;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 104.3,
+            "t": 528.3556,
+            "r": 508.98704000000015,
+            "b": 502.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "e. the technical condition of the marine navigation equipment; communication tools; and safety and rescue equipment on board the Vessel; and",
+      "text": "the technical condition of the marine navigation equipment; communication tools; and safety and rescue equipment on board the Vessel; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "e."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 104.3,
+            "t": 485.7556,
+            "r": 509.12200000000007,
+            "b": 460.3217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "f. the technical condition of the fire detection and fire-fighting equipment on board the Vessel, if any.",
+      "text": "the technical condition of the fire detection and fire-fighting equipment on board the Vessel, if any.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "f."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 191.33,
+            "t": 437.2756,
+            "r": 403.99351999999993,
+            "b": 411.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "Exemption from Certain Requirements Article (8)",
+      "text": "Exemption from Certain Requirements Article (8)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 86.424,
+            "t": 363.3356,
+            "r": 509.21704000000005,
+            "b": 292.1817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            387
+          ]
+        }
+      ],
+      "orig": "In special and justifiable cases as dictated by the public interest, the DMA may, in accordance with the rules established by the Executive Director in this respect, exempt a Vessel from any of the Technical Inspection requirements stipulated in this Resolution, provided that this exemption does not compromise Maritime Safety or the marine environment within the Waters of the Emirate.",
+      "text": "In special and justifiable cases as dictated by the public interest, the DMA may, in accordance with the rules established by the Executive Director in this respect, exempt a Vessel from any of the Technical Inspection requirements stipulated in this Resolution, provided that this exemption does not compromise Maritime Safety or the marine environment within the Waters of the Emirate.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 189.77,
+            "t": 269.01560000000006,
+            "r": 405.6682399999999,
+            "b": 243.58176079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "Sanctions and Administrative Penalties Article (9)",
+      "text": "Sanctions and Administrative Penalties Article (9)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 86.424,
+            "t": 220.50560000000007,
+            "r": 509.08072000000016,
+            "b": 179.71176079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "The penalties and measures stipulated in the above-mentioned Executive Council Resolution No. (11) of 2013 will be imposed on any person who violates the provisions of this Resolution.",
+      "text": "The penalties and measures stipulated in the above-mentioned Executive Council Resolution No. (11) of 2013 will be imposed on any person who violates the provisions of this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 7 of 8",
+      "text": "Page 7 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 266.09,
+            "t": 753.0256,
+            "r": 329.28295999999995,
+            "b": 727.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Repeals Article (10)",
+      "text": "Repeals Article (10)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 86.424,
+            "t": 704.5456,
+            "r": 508.88063999999997,
+            "b": 678.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "Any provision in any other administrative resolution is hereby repealed to the extent that it contradicts the provisions of this Resolution.",
+      "text": "Any provision in any other administrative resolution is hereby repealed to the extent that it contradicts the provisions of this Resolution.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 208.37,
+            "t": 655.9456,
+            "r": 386.98616,
+            "b": 630.5117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Commencement and Publication Article (11)",
+      "text": "Commencement and Publication Article (11)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 86.424,
+            "t": 607.4656,
+            "r": 508.91376000000037,
+            "b": 581.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            139
+          ]
+        }
+      ],
+      "orig": "This Resolution will be published in the Official Gazette and will come into force thirty (30) days after the day on which it is published.",
+      "text": "This Resolution will be published in the Official Gazette and will come into force thirty (30) days after the day on which it is published.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 86.424,
+            "t": 552.8356,
+            "r": 333.67583999999994,
+            "b": 500.1617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "Dr. Saeed bin Ahmed bin Khalifa Al Maktoum Executive Director Dubai Maritime Authority",
+      "text": "Dr. Saeed bin Ahmed bin Khalifa Al Maktoum Executive Director Dubai Maritime Authority",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 349.87,
+            "t": 471.00939999999997,
+            "r": 508.90131999999994,
+            "b": 461.8127842,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Issued in Dubai on 30 January 2024",
+      "text": "Issued in Dubai on 30 January 2024",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 344.11,
+            "t": 447.2494,
+            "r": 508.7587599999998,
+            "b": 438.0527842,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "Corresponding to 18 Rajab 1445 A.H.",
+      "text": "Corresponding to 18 Rajab 1445 A.H.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 86.424,
+            "t": 64.6146,
+            "r": 485.0873999999997,
+            "b": 57.19082579999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (2) of 2024 Concerning the Technical Inspection of Vessels in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 277.49,
+            "t": 48.75059999999996,
+            "r": 317.89984,
+            "b": 41.32682580000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 8 of 8",
+      "text": "Page 8 of 8",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.59372239388077,
+            "t": 749.3204309748924,
+            "r": 506.07906982217065,
+            "b": 101.00700378562942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": null,
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 90.40264844894409,
+              "t": 93.83699364960194,
+              "r": 124.91142439842224,
+              "b": 105.80323773622513,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Vessel:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 195.69946098327637,
+              "t": 93.85483422875404,
+              "r": 504.83617210388184,
+              "b": 132.9282058775425,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A vessel of any type or structure operated on the Waters of the Emirate to transport persons or Goods for personal, commercial, sports, or tourism purposes.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.58544111251831,
+              "t": 150.78898286819458,
+              "r": 164.72058010101318,
+              "b": 163.68240237236023,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Visiting Vessel:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 195.23510265350342,
+              "t": 151.69513607025146,
+              "r": 503.3848648071289,
+              "b": 208.70318412780762,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Any of the foreign Vessels, of all types and sizes, that navigate the Waters of the Emirate for the purpose of tourism, maintenance, bunkering, obtaining supplies, or participation in maritime exhibitions; or for any other purpose.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.39459300041199,
+              "t": 223.4655808210373,
+              "r": 170.8315258026123,
+              "b": 236.52734220027924,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Maritime Safety:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 194.07500648498535,
+              "t": 221.53067278862,
+              "r": 503.6261501312256,
+              "b": 315.1527020931244,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A set of rules, measures, procedures, and methods that ensures the safety of lives and property within the Waters of the Emirate by regulating navigation routes and their safe operation; and ensuring that Vessels are provided with personal, professional, and first aid equipment; rescue and survival equipment; and fire detection and fire-fighting equipment.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 89.94200944900513,
+              "t": 328.7375843524933,
+              "r": 153.73999643325806,
+              "b": 357.3975713253021,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Classification Society:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 193.36343669891357,
+              "t": 328.59506249427795,
+              "r": 502.6480407714844,
+              "b": 447.4444069862366,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Any local or international entity authorised and accredited by the competent entities to establish the technical specifications and standards required for the inspection and classification of Vessels; and to issue certificates confirming that Vessels are designed, built, and maintained as per the relevant mandatory conditions and requirements, and that they have passed their operational and efficiency tests in line with maritime navigation rules with a view to ensuring Maritime Safety.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.18673050403595,
+              "t": 460.95308446884155,
+              "r": 124.90509223937988,
+              "b": 473.60021924972534,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Permit:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 193.47514057159424,
+              "t": 461.19123888015747,
+              "r": 501.7709732055664,
+              "b": 488.2802023887634,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A document issued by the DMA authorising a Vessel to navigate within the Waters of the Emirate.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.02855515480042,
+              "t": 505.34621000289917,
+              "r": 147.53340816497803,
+              "b": 531.6948323249817,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Technical Inspection:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 194.94472217559814,
+              "t": 507.5566506385803,
+              "r": 503.5034866333008,
+              "b": 611.8593220710754,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A process conducted by the DMA or any other entity authorised by it, using the Technical Inspection methods stipulated in Article (3) hereof, to ensure that the structure and hull of a Vessel are free from any defects that may compromise its ability to navigate the Waters of the Emirate; and to verify that the communication tools and Maritime Safety equipment on board the Vessel are in a good working condition.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.00077176094055,
+              "t": 621.431962966919,
+              "r": 145.0044002532959,
+              "b": 656.6014137268066,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Technical Inspection Certificate:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 194.02825450897217,
+              "t": 620.2732872962952,
+              "r": 501.5521774291992,
+              "b": 661.8135809898376,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A document issued by the DMA certifying that a Vessel meets the Technical Inspection standards and requirements stipulated in this Resolution and in the Manual.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.24526345729828,
+              "t": 681.5738697052002,
+              "r": 130.07912635803223,
+              "b": 694.2714471817017,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Manual:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 193.63411712646484,
+              "t": 679.5773663520813,
+              "r": 502.29554748535156,
+              "b": 737.3246741294861,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A document approved by the DMA and published on the Electronic System, which includes the standards, requirements, and specifications that a Vessel must meet to pass the Technical Inspection.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 8,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 90.40264844894409,
+                "t": 93.83699364960194,
+                "r": 124.91142439842224,
+                "b": 105.80323773622513,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Vessel:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 195.69946098327637,
+                "t": 93.85483422875404,
+                "r": 504.83617210388184,
+                "b": 132.9282058775425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A vessel of any type or structure operated on the Waters of the Emirate to transport persons or Goods for personal, commercial, sports, or tourism purposes.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.58544111251831,
+                "t": 150.78898286819458,
+                "r": 164.72058010101318,
+                "b": 163.68240237236023,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Visiting Vessel:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 195.23510265350342,
+                "t": 151.69513607025146,
+                "r": 503.3848648071289,
+                "b": 208.70318412780762,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Any of the foreign Vessels, of all types and sizes, that navigate the Waters of the Emirate for the purpose of tourism, maintenance, bunkering, obtaining supplies, or participation in maritime exhibitions; or for any other purpose.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.39459300041199,
+                "t": 223.4655808210373,
+                "r": 170.8315258026123,
+                "b": 236.52734220027924,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Maritime Safety:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 194.07500648498535,
+                "t": 221.53067278862,
+                "r": 503.6261501312256,
+                "b": 315.1527020931244,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A set of rules, measures, procedures, and methods that ensures the safety of lives and property within the Waters of the Emirate by regulating navigation routes and their safe operation; and ensuring that Vessels are provided with personal, professional, and first aid equipment; rescue and survival equipment; and fire detection and fire-fighting equipment.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 89.94200944900513,
+                "t": 328.7375843524933,
+                "r": 153.73999643325806,
+                "b": 357.3975713253021,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Classification Society:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 193.36343669891357,
+                "t": 328.59506249427795,
+                "r": 502.6480407714844,
+                "b": 447.4444069862366,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Any local or international entity authorised and accredited by the competent entities to establish the technical specifications and standards required for the inspection and classification of Vessels; and to issue certificates confirming that Vessels are designed, built, and maintained as per the relevant mandatory conditions and requirements, and that they have passed their operational and efficiency tests in line with maritime navigation rules with a view to ensuring Maritime Safety.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.18673050403595,
+                "t": 460.95308446884155,
+                "r": 124.90509223937988,
+                "b": 473.60021924972534,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Permit:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 193.47514057159424,
+                "t": 461.19123888015747,
+                "r": 501.7709732055664,
+                "b": 488.2802023887634,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A document issued by the DMA authorising a Vessel to navigate within the Waters of the Emirate.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.02855515480042,
+                "t": 505.34621000289917,
+                "r": 147.53340816497803,
+                "b": 531.6948323249817,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Technical Inspection:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 194.94472217559814,
+                "t": 507.5566506385803,
+                "r": 503.5034866333008,
+                "b": 611.8593220710754,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A process conducted by the DMA or any other entity authorised by it, using the Technical Inspection methods stipulated in Article (3) hereof, to ensure that the structure and hull of a Vessel are free from any defects that may compromise its ability to navigate the Waters of the Emirate; and to verify that the communication tools and Maritime Safety equipment on board the Vessel are in a good working condition.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.00077176094055,
+                "t": 621.431962966919,
+                "r": 145.0044002532959,
+                "b": 656.6014137268066,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Technical Inspection Certificate:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 194.02825450897217,
+                "t": 620.2732872962952,
+                "r": 501.5521774291992,
+                "b": 661.8135809898376,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A document issued by the DMA certifying that a Vessel meets the Technical Inspection standards and requirements stipulated in this Resolution and in the Manual.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.24526345729828,
+                "t": 681.5738697052002,
+                "r": 130.07912635803223,
+                "b": 694.2714471817017,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Manual:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 193.63411712646484,
+                "t": 679.5773663520813,
+                "r": 502.29554748535156,
+                "b": 737.3246741294861,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A document approved by the DMA and published on the Electronic System, which includes the standards, requirements, and specifications that a Vessel must meet to pass the Technical Inspection.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 91.01753398255215,
+            "t": 749.0351950167477,
+            "r": 505.2340572485188,
+            "b": 620.6206850435161,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": null,
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 91.824,
+              "t": 94.8943999999999,
+              "r": 127.54943999999999,
+              "b": 105.08823919999986,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Owner:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 195.05,
+              "t": 94.8943999999999,
+              "r": 502.42047999999994,
+              "b": 120.32823919999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A natural or legal person who owns a Vessel, or his legal representative.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 91.824,
+              "t": 137.37439999999992,
+              "r": 177.58272,
+              "b": 147.56823919999988,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Marine Inspector:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 195.05,
+              "t": 137.37439999999992,
+              "r": 502.44775999999996,
+              "b": 162.9282391999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A DMA employee, or any other natural person, authorised by the DMA to inspect Vessels.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 91.824,
+              "t": 179.97439999999995,
+              "r": 181.27008,
+              "b": 190.1682391999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Electronic System:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 195.05,
+              "t": 179.97439999999995,
+              "r": 502.49368000000004,
+              "b": 220.64823919999992,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "The electronic platform of, and the smart applications adopted by, the DMA, which are used to process Vessel inspection, registration, and licensing applications.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 91.824,
+                "t": 94.8943999999999,
+                "r": 127.54943999999999,
+                "b": 105.08823919999986,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Owner:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 195.05,
+                "t": 94.8943999999999,
+                "r": 502.42047999999994,
+                "b": 120.32823919999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A natural or legal person who owns a Vessel, or his legal representative.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 91.824,
+                "t": 137.37439999999992,
+                "r": 177.58272,
+                "b": 147.56823919999988,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Marine Inspector:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 195.05,
+                "t": 137.37439999999992,
+                "r": 502.44775999999996,
+                "b": 162.9282391999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A DMA employee, or any other natural person, authorised by the DMA to inspect Vessels.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 91.824,
+                "t": 179.97439999999995,
+                "r": 181.27008,
+                "b": 190.1682391999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Electronic System:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 195.05,
+                "t": 179.97439999999995,
+                "r": 502.49368000000004,
+                "b": 220.64823919999992,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "The electronic platform of, and the smart applications adopted by, the DMA, which are used to process Vessel inspection, registration, and licensing applications.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 7
+    },
+    "8": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 8
+    }
+  }
+}

@@ -1,0 +1,5031 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (353) of 2008",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 17819065837653105327,
+    "filename": "Administrative Resolution No. (353) of 2008.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/tables/0"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/16"
+      },
+      {
+        "cref": "#/texts/17"
+      },
+      {
+        "cref": "#/texts/18"
+      },
+      {
+        "cref": "#/texts/19"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/21"
+      },
+      {
+        "cref": "#/texts/22"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/29"
+      },
+      {
+        "cref": "#/texts/30"
+      },
+      {
+        "cref": "#/texts/31"
+      },
+      {
+        "cref": "#/texts/32"
+      },
+      {
+        "cref": "#/texts/33"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/37"
+      },
+      {
+        "cref": "#/texts/38"
+      },
+      {
+        "cref": "#/texts/39"
+      },
+      {
+        "cref": "#/groups/4"
+      },
+      {
+        "cref": "#/texts/44"
+      },
+      {
+        "cref": "#/groups/5"
+      },
+      {
+        "cref": "#/texts/50"
+      },
+      {
+        "cref": "#/groups/6"
+      },
+      {
+        "cref": "#/texts/58"
+      },
+      {
+        "cref": "#/texts/59"
+      },
+      {
+        "cref": "#/texts/60"
+      },
+      {
+        "cref": "#/texts/61"
+      },
+      {
+        "cref": "#/groups/7"
+      },
+      {
+        "cref": "#/texts/69"
+      },
+      {
+        "cref": "#/texts/70"
+      },
+      {
+        "cref": "#/groups/8"
+      },
+      {
+        "cref": "#/texts/74"
+      },
+      {
+        "cref": "#/texts/75"
+      },
+      {
+        "cref": "#/texts/76"
+      },
+      {
+        "cref": "#/groups/9"
+      },
+      {
+        "cref": "#/texts/79"
+      },
+      {
+        "cref": "#/texts/80"
+      },
+      {
+        "cref": "#/texts/81"
+      },
+      {
+        "cref": "#/groups/10"
+      },
+      {
+        "cref": "#/texts/85"
+      },
+      {
+        "cref": "#/texts/86"
+      },
+      {
+        "cref": "#/texts/87"
+      },
+      {
+        "cref": "#/texts/88"
+      },
+      {
+        "cref": "#/texts/89"
+      },
+      {
+        "cref": "#/texts/90"
+      },
+      {
+        "cref": "#/texts/91"
+      },
+      {
+        "cref": "#/texts/92"
+      },
+      {
+        "cref": "#/groups/11"
+      },
+      {
+        "cref": "#/texts/97"
+      },
+      {
+        "cref": "#/texts/98"
+      },
+      {
+        "cref": "#/texts/99"
+      },
+      {
+        "cref": "#/groups/12"
+      },
+      {
+        "cref": "#/texts/107"
+      },
+      {
+        "cref": "#/texts/108"
+      },
+      {
+        "cref": "#/texts/109"
+      },
+      {
+        "cref": "#/texts/110"
+      },
+      {
+        "cref": "#/texts/111"
+      },
+      {
+        "cref": "#/texts/112"
+      },
+      {
+        "cref": "#/texts/113"
+      },
+      {
+        "cref": "#/texts/114"
+      },
+      {
+        "cref": "#/texts/115"
+      },
+      {
+        "cref": "#/texts/116"
+      },
+      {
+        "cref": "#/texts/117"
+      },
+      {
+        "cref": "#/groups/13"
+      },
+      {
+        "cref": "#/texts/120"
+      },
+      {
+        "cref": "#/texts/121"
+      },
+      {
+        "cref": "#/groups/14"
+      },
+      {
+        "cref": "#/texts/124"
+      },
+      {
+        "cref": "#/texts/125"
+      },
+      {
+        "cref": "#/texts/126"
+      },
+      {
+        "cref": "#/texts/127"
+      },
+      {
+        "cref": "#/texts/128"
+      },
+      {
+        "cref": "#/texts/129"
+      },
+      {
+        "cref": "#/texts/130"
+      },
+      {
+        "cref": "#/texts/131"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/10"
+        },
+        {
+          "cref": "#/texts/11"
+        },
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        },
+        {
+          "cref": "#/texts/14"
+        },
+        {
+          "cref": "#/texts/15"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/20"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/23"
+        },
+        {
+          "cref": "#/texts/24"
+        },
+        {
+          "cref": "#/texts/25"
+        },
+        {
+          "cref": "#/texts/26"
+        },
+        {
+          "cref": "#/texts/27"
+        },
+        {
+          "cref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/34"
+        },
+        {
+          "cref": "#/texts/35"
+        },
+        {
+          "cref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/40"
+        },
+        {
+          "cref": "#/texts/41"
+        },
+        {
+          "cref": "#/texts/42"
+        },
+        {
+          "cref": "#/texts/43"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/45"
+        },
+        {
+          "cref": "#/texts/46"
+        },
+        {
+          "cref": "#/texts/47"
+        },
+        {
+          "cref": "#/texts/48"
+        },
+        {
+          "cref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/51"
+        },
+        {
+          "cref": "#/texts/52"
+        },
+        {
+          "cref": "#/texts/53"
+        },
+        {
+          "cref": "#/texts/54"
+        },
+        {
+          "cref": "#/texts/55"
+        },
+        {
+          "cref": "#/texts/56"
+        },
+        {
+          "cref": "#/texts/57"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/62"
+        },
+        {
+          "cref": "#/texts/63"
+        },
+        {
+          "cref": "#/texts/64"
+        },
+        {
+          "cref": "#/texts/65"
+        },
+        {
+          "cref": "#/texts/66"
+        },
+        {
+          "cref": "#/texts/67"
+        },
+        {
+          "cref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/71"
+        },
+        {
+          "cref": "#/texts/72"
+        },
+        {
+          "cref": "#/texts/73"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/77"
+        },
+        {
+          "cref": "#/texts/78"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/82"
+        },
+        {
+          "cref": "#/texts/83"
+        },
+        {
+          "cref": "#/texts/84"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/93"
+        },
+        {
+          "cref": "#/texts/94"
+        },
+        {
+          "cref": "#/texts/95"
+        },
+        {
+          "cref": "#/texts/96"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/100"
+        },
+        {
+          "cref": "#/texts/101"
+        },
+        {
+          "cref": "#/texts/102"
+        },
+        {
+          "cref": "#/texts/103"
+        },
+        {
+          "cref": "#/texts/104"
+        },
+        {
+          "cref": "#/texts/105"
+        },
+        {
+          "cref": "#/texts/106"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/118"
+        },
+        {
+          "cref": "#/texts/119"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/122"
+        },
+        {
+          "cref": "#/texts/123"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 86.184,
+            "t": 747.6971199999999,
+            "r": 509.30775999999963,
+            "b": 712.4750329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            158
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai 1",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai 1",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 246.41,
+            "t": 709.77712,
+            "r": 348.7728800000003,
+            "b": 699.8750329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "ـــــــــــــــــــــــــــــــــــــــــــــــ",
+      "text": "ـــــــــــــــــــــــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 671.73712,
+            "r": 502.24912,
+            "b": 661.8350329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "After perusal of Law No. (17) of 2005 Establishing the Roads and Transport Authority,",
+      "text": "After perusal of Law No. (17) of 2005 Establishing the Roads and Transport Authority,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 653.01712,
+            "r": 499.8613599999999,
+            "b": 643.1150329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai, and",
+      "text": "Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai, and",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 634.41712,
+            "r": 510.4623999999999,
+            "b": 599.1950329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            182
+          ]
+        }
+      ],
+      "orig": "Executive Council Resolution No. (8) of 2006 Establishing the Agencies Affiliated with the Roads and Transport Authority and Approving the RTA Organisational and Corporate Structure,",
+      "text": "Executive Council Resolution No. (8) of 2006 Establishing the Agencies Affiliated with the Roads and Transport Authority and Approving the RTA Organisational and Corporate Structure,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 577.86712,
+            "r": 322.80895999999984,
+            "b": 567.9650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "We do hereby issue the following Resolution:",
+      "text": "We do hereby issue the following Resolution:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 272.33,
+            "t": 539.9471199999999,
+            "r": 323.1471199999999,
+            "b": 530.0450329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (1)",
+      "text": "Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 514.50712,
+            "r": 510.39351999999985,
+            "b": 479.28503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "The words and expressions which occur in this Bylaw shall have the same meanings provided under Article (2) of the Regulation. The following words and expressions shall have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "text": "The words and expressions which occur in this Bylaw shall have the same meanings provided under Article (2) of the Regulation. The following words and expressions shall have the meaning indicated opposite each of them unless the context implies otherwise:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 272.33,
+            "t": 375.52712,
+            "r": 323.1471199999999,
+            "b": 365.6250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (2)",
+      "text": "Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 350.08712,
+            "r": 510.51183999999995,
+            "b": 314.8650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            178
+          ]
+        }
+      ],
+      "orig": "An application for a school bus driver's licence shall be submitted using the form prescribed by the Agency for such purpose by an applicant who meets the following requirements:",
+      "text": "An application for a school bus driver's licence shall be submitted using the form prescribed by the Agency for such purpose by an applicant who meets the following requirements:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 103.1,
+            "t": 299.44712000000004,
+            "r": 310.07912,
+            "b": 289.54503292817674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "1. Must hold a heavy bus driver's licence;",
+      "text": "Must hold a heavy bus driver's licence;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 103.1,
+            "t": 280.84712,
+            "r": 510.3752799999997,
+            "b": 258.2250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "2. Must pass the necessary training and school bus driving tests prescribed by the Agency;",
+      "text": "Must pass the necessary training and school bus driving tests prescribed by the Agency;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 103.1,
+            "t": 249.52711999999997,
+            "r": 370.6387999999998,
+            "b": 239.62503292817678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "3. Must not be less than twenty-five (25) years of age;",
+      "text": "Must not be less than twenty-five (25) years of age;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 103.1,
+            "t": 230.89711999999997,
+            "r": 487.48912,
+            "b": 220.99503292817678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "4. Must be of good conduct and repute and have no prior criminal convictions;",
+      "text": "Must be of good conduct and repute and have no prior criminal convictions;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 103.1,
+            "t": 212.17711999999995,
+            "r": 446.56912,
+            "b": 202.27503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "5. Must submit a black-points report issued by the competent entities;",
+      "text": "Must submit a black-points report issued by the competent entities;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 103.1,
+            "t": 193.57712000000004,
+            "r": 510.40912,
+            "b": 170.95503292817682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "6. Must submit a certificate proving that the applicant is free of infectious diseases; and",
+      "text": "Must submit a certificate proving that the applicant is free of infectious diseases; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 130.77200000000005,
+            "r": 354.26599999999996,
+            "b": 122.69964640883984,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2014 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2014 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 113.82799999999997,
+            "r": 487.41600000000017,
+            "b": 84.19812596685085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict the Arabic text shall prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict the Arabic text shall prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 85.104,
+            "t": 77.63711999999998,
+            "r": 502.46843999999993,
+            "b": 61.18581745856352,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            156
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.25,
+            "t": 59.15711999999996,
+            "r": 318.34024,
+            "b": 51.94581745856351,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 1 of 7",
+      "text": "Page 1 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 747.5771199999999,
+            "r": 291.0888799999999,
+            "b": 737.6750329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "7. Must be fluent in Arabic or English.",
+      "text": "Must be fluent in Arabic or English.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 272.33,
+            "t": 703.77712,
+            "r": 323.1471199999999,
+            "b": 693.8750329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (3)",
+      "text": "Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 85.104,
+            "t": 678.3371199999999,
+            "r": 510.568,
+            "b": 655.8350329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "An application for authorisation to operate a school bus shall be submitted to the Agency along with the following documents:",
+      "text": "An application for authorisation to operate a school bus shall be submitted to the Agency along with the following documents:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 640.41712,
+            "r": 510.3733599999998,
+            "b": 617.7950329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "1. A copy of the bus registration document issued by the Licensing Agency of the Authority;",
+      "text": "A copy of the bus registration document issued by the Licensing Agency of the Authority;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 609.0971199999999,
+            "r": 453.2346399999998,
+            "b": 599.1950329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "2. A copy of the insurance policy which must cover all bus passengers;",
+      "text": "A copy of the insurance policy which must cover all bus passengers;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 590.49712,
+            "r": 510.4535199999998,
+            "b": 567.8450329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            115
+          ]
+        }
+      ],
+      "orig": "3. A report from the Licensing Agency certifying that the bus and its equipment meets the technical specifications;",
+      "text": "A report from the Licensing Agency certifying that the bus and its equipment meets the technical specifications;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 559.14712,
+            "r": 510.35943999999955,
+            "b": 536.5250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            113
+          ]
+        }
+      ],
+      "orig": "4. A copy of the bus purchase invoice if the bus is new, or copy of the bus lease agreement if the bus is rented;",
+      "text": "A copy of the bus purchase invoice if the bus is new, or copy of the bus lease agreement if the bus is rented;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 527.8271199999999,
+            "r": 510.4407999999999,
+            "b": 505.32503292817677,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            94
+          ]
+        }
+      ],
+      "orig": "5. A copy of the bus specifications issued by the manufacturing company if the bus is new; and",
+      "text": "A copy of the bus specifications issued by the manufacturing company if the bus is new; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 496.50712000000004,
+            "r": 510.28167999999965,
+            "b": 474.0050329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            100
+          ]
+        }
+      ],
+      "orig": "6. Technical test results from the Licensing Agency or any other entity accredited by the Authority.",
+      "text": "Technical test results from the Licensing Agency or any other entity accredited by the Authority.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 272.33,
+            "t": 440.10712,
+            "r": 323.1471199999999,
+            "b": 430.20503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (4)",
+      "text": "Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 85.104,
+            "t": 414.66712,
+            "r": 510.4664799999996,
+            "b": 379.4250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "Both the school bus driver's authorisation and the authorisation to operate a school bus shall be valid for one year only and must be renewed no later than thirty (30) days after the expiry of such period.",
+      "text": "Both the school bus driver's authorisation and the authorisation to operate a school bus shall be valid for one year only and must be renewed no later than thirty (30) days after the expiry of such period.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 272.33,
+            "t": 351.52712,
+            "r": 323.18631999999997,
+            "b": 341.6250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (5)",
+      "text": "Article (5)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 85.104,
+            "t": 326.08712,
+            "r": 510.60976,
+            "b": 290.8650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "In addition to any other technical specifications that the Agency deems must be met by the bus and its equipment, the following technical specifications must be met in the school bus and its equipment:",
+      "text": "In addition to any other technical specifications that the Agency deems must be met by the bus and its equipment, the following technical specifications must be met in the school bus and its equipment:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 103.1,
+            "t": 275.44712000000004,
+            "r": 368.78632,
+            "b": 265.54503292817674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "A- Specifications of the Bus External Appearance:",
+      "text": "A- Specifications of the Bus External Appearance:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 121.1,
+            "t": 250.12712,
+            "r": 510.52912,
+            "b": 227.62503292817678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            152
+          ]
+        }
+      ],
+      "orig": "1. The colour of the school bus must be yellow grade RAL 1018 Zinkgelb GL841 without any other overlapping colour, and no other bus may use such colour;",
+      "text": "The colour of the school bus must be yellow grade RAL 1018 Zinkgelb GL841 without any other overlapping colour, and no other bus may use such colour;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 121.1,
+            "t": 218.89711999999997,
+            "r": 510.5300799999999,
+            "b": 170.95503292817682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            306
+          ]
+        }
+      ],
+      "orig": "2. The following words must be written in black and in both Arabic and حافلة مدرسية English: \" School Bus\" in font size of no less than eight (8) inches (twenty centimetres (20 cm)) between the top warning lights or as high as possible on the front and rear side of the bus, and on the middle of bus sides;",
+      "text": "The following words must be written in black and in both Arabic and حافلة مدرسية English: \" School Bus\" in font size of no less than eight (8) inches (twenty centimetres (20 cm)) between the top warning lights or as high as possible on the front and rear side of the bus, and on the middle of bus sides;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 121.1,
+            "t": 162.25712,
+            "r": 510.42111999999986,
+            "b": 127.03503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            173
+          ]
+        }
+      ],
+      "orig": "3. The area of the name of the school, the operating company or of any other third party may not be greater than one thousand, five hundred square centimetres (1,500 cm 2 );",
+      "text": "The area of the name of the school, the operating company or of any other third party may not be greater than one thousand, five hundred square centimetres (1,500 cm 2 );",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 85.104,
+            "t": 116.59172000000001,
+            "r": 229.1084400000004,
+            "b": 109.66927999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "____________________________________",
+      "text": "____________________________________",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 85.104,
+            "t": 98.11572000000001,
+            "r": 497.3288799999994,
+            "b": 82.07327999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 279.53,
+            "t": 75.19572000000005,
+            "r": 315.84999999999997,
+            "b": 68.27328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 2 of 7",
+      "text": "Page 2 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 747.5771199999999,
+            "r": 510.4839999999999,
+            "b": 699.7550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "4. The bus must be equipped with an electronic stopping arm on the external side directly behind the driver's door on which the word \"STOP\" shall be written. The arm, must include two red flashing lights emitting light as the bus stops, and must automatically extend when the bus comes to a stop;",
+      "text": "The bus must be equipped with an electronic stopping arm on the external side directly behind the driver's door on which the word \"STOP\" shall be written. The arm, must include two red flashing lights emitting light as the bus stops, and must automatically extend when the bus comes to a stop;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 690.9371199999999,
+            "r": 460.62951999999973,
+            "b": 681.0350329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "5. The bus must be equipped with a flashing light system as follows:",
+      "text": "The bus must be equipped with a flashing light system as follows:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 157.1,
+            "t": 671.61712,
+            "r": 510.60976,
+            "b": 648.9950329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            94
+          ]
+        }
+      ],
+      "orig": "· A red double flasher at the uppermost part of the bus placed at the front and rear ends; and",
+      "text": "A red double flasher at the uppermost part of the bus placed at the front and rear ends; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": false,
+      "marker": "·"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 157.1,
+            "t": 639.5771199999999,
+            "r": 510.3798399999999,
+            "b": 616.9550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "· A yellow double flasher at the bottom of the bus placed at the front and rear ends.",
+      "text": "A yellow double flasher at the bottom of the bus placed at the front and rear ends.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": false,
+      "marker": "·"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 139.1,
+            "t": 608.25712,
+            "r": 386.29912,
+            "b": 598.3550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "All flashers must start flashing when the bus stops;",
+      "text": "All flashers must start flashing when the bus stops;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 589.65712,
+            "r": 510.4280799999997,
+            "b": 567.0050329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "6. In every bus, the school bus sign must be placed on the right hand side of the front end and on the left hand side of the rear end;",
+      "text": "In every bus, the school bus sign must be placed on the right hand side of the front end and on the left hand side of the rear end;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 558.3071199999999,
+            "r": 510.41248,
+            "b": 523.0850329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            192
+          ]
+        }
+      ],
+      "orig": "7. Windows must have 50% tint or be fitted with blinds. It is prohibited for windows to be opened from any side other than the top and they may not extend further than ten centimetres (10 cm);",
+      "text": "Windows must have 50% tint or be fitted with blinds. It is prohibited for windows to be opened from any side other than the top and they may not extend further than ten centimetres (10 cm);",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 514.38712,
+            "r": 479.20912,
+            "b": 504.4850329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "8. There may not be any bars on the windows from the inside or outside;",
+      "text": "There may not be any bars on the windows from the inside or outside;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 495.66712,
+            "r": 510.3205599999996,
+            "b": 473.16503292817674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            130
+          ]
+        }
+      ],
+      "orig": "9. The bus number shall be placed on the uppermost right hand side of the front end and on the left hand side of the rear end; and",
+      "text": "The bus number shall be placed on the uppermost right hand side of the front end and on the left hand side of the rear end; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 464.34712,
+            "r": 510.37095999999957,
+            "b": 441.84503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "10. There must be a mirror system which exposes all directions surrounding the bus.",
+      "text": "There must be a mirror system which exposes all directions surrounding the bus.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 103.1,
+            "t": 420.42712,
+            "r": 332.78632,
+            "b": 410.52503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "B- Specifications of Bus Seats and Interior:",
+      "text": "B- Specifications of Bus Seats and Interior:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 395.08712,
+            "r": 510.4237599999999,
+            "b": 372.58503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            128
+          ]
+        }
+      ],
+      "orig": "1. The number of seats specified by the manufacturing company must be complied with and no additional folding seats may be used;",
+      "text": "The number of seats specified by the manufacturing company must be complied with and no additional folding seats may be used;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 363.88712000000004,
+            "r": 510.4585599999999,
+            "b": 341.26503292817677,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "2. Side hand rests, ashtrays, arms and any other solid equipment must be removed from the backside of seats;",
+      "text": "Side hand rests, ashtrays, arms and any other solid equipment must be removed from the backside of seats;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 332.56712,
+            "r": 510.3939999999998,
+            "b": 297.1050329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "3. The bus must be equipped with an air conditioning system which cools the temperature within a range of 21 ±3℃ (twenty-one plus or minus three degrees Celsius);",
+      "text": "The bus must be equipped with an air conditioning system which cools the temperature within a range of 21 ±3℃ (twenty-one plus or minus three degrees Celsius);",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 288.2871200000001,
+            "r": 510.4479999999999,
+            "b": 240.4650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            231
+          ]
+        }
+      ],
+      "orig": "4. Space must be allocated for bags which must not obstruct the movement of students. The bags must be secured so that they do not fall down on students in cases of sudden stops, accidents, or due to the normal movement of the bus;",
+      "text": "Space must be allocated for bags which must not obstruct the movement of students. The bags must be secured so that they do not fall down on students in cases of sudden stops, accidents, or due to the normal movement of the bus;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 231.73712,
+            "r": 510.4105599999999,
+            "b": 209.1150329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "5. A side bar must be available on both sides of the bus doors to assist passengers boarding the bus;",
+      "text": "A side bar must be available on both sides of the bus doors to assist passengers boarding the bus;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 200.41711999999995,
+            "r": 510.4292799999999,
+            "b": 177.91503292817686,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "6. The aisle floor must be covered with a non-flammable and non-slippery rubber layer; and",
+      "text": "The aisle floor must be covered with a non-flammable and non-slippery rubber layer; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 121.1,
+            "t": 169.09712000000002,
+            "r": 510.2840799999997,
+            "b": 146.5950329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "7. Opening and closing the doors must be controlled by the driver, preferably automatically.",
+      "text": "Opening and closing the doors must be controlled by the driver, preferably automatically.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 85.104,
+            "t": 116.59172000000001,
+            "r": 231.9240000000003,
+            "b": 109.66927999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "____________________________________",
+      "text": "____________________________________",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 85.104,
+            "t": 98.11572000000001,
+            "r": 497.3288799999994,
+            "b": 82.07327999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 279.53,
+            "t": 75.19572000000005,
+            "r": 315.84999999999997,
+            "b": 68.27328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 7",
+      "text": "Page 3 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 103.1,
+            "t": 747.5771199999999,
+            "r": 329.66632,
+            "b": 737.6750329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "C- Specifications of Bus Safety Standards:",
+      "text": "C- Specifications of Bus Safety Standards:",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 722.25712,
+            "r": 510.3459999999997,
+            "b": 699.7550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "1. The bus maximum speed may not exceed eighty kilometres per hour (80 km/h);",
+      "text": "The bus maximum speed may not exceed eighty kilometres per hour (80 km/h);",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 690.9371199999999,
+            "r": 510.2497599999999,
+            "b": 668.4350329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "2. The bus must contain a first aid kit which is appropriate to the number of seats;",
+      "text": "The bus must contain a first aid kit which is appropriate to the number of seats;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 659.73712,
+            "r": 510.4911999999999,
+            "b": 611.7950329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "3. The bus must contain a fire extinguisher with a capacity of six kilograms (6 kg) intended for extinguishing all classes of fire. The fire extinguisher shall be placed in a dedicated space close to the driver's seat, and there must be a sign indicating its location;",
+      "text": "The bus must contain a fire extinguisher with a capacity of six kilograms (6 kg) intended for extinguishing all classes of fire. The fire extinguisher shall be placed in a dedicated space close to the driver's seat, and there must be a sign indicating its location;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 603.0971199999999,
+            "r": 510.3599199999999,
+            "b": 593.1950329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "4. The bus must be less than fifteen (15) years old as of its manufacturing date;",
+      "text": "The bus must be less than fifteen (15) years old as of its manufacturing date;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 584.4671199999999,
+            "r": 510.49936,
+            "b": 536.5250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            275
+          ]
+        }
+      ],
+      "orig": "5. The bus must be equipped with emergency exits appropriate to the number of passengers, and there must be clear signs indicating the location of the exits. No obstructions which would impede the exit of passengers from such exits in emergencies may be placed in front them;",
+      "text": "The bus must be equipped with emergency exits appropriate to the number of passengers, and there must be clear signs indicating the location of the exits. No obstructions which would impede the exit of passengers from such exits in emergencies may be placed in front them;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 527.8271199999999,
+            "r": 510.41632,
+            "b": 492.6050329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            196
+          ]
+        }
+      ],
+      "orig": "6. The bus must be equipped with 2-point seat belts for all seats which are exposed at the front such as front seats, middle seat of the last row, and a 3point seat belt for the driver's seat; and",
+      "text": "The bus must be equipped with 2-point seat belts for all seats which are exposed at the front such as front seats, middle seat of the last row, and a 3point seat belt for the driver's seat; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 121.1,
+            "t": 483.90712,
+            "r": 510.1967199999998,
+            "b": 461.28503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "7. There must be no sharp edges anywhere on the exterior or interior areas of the bus.",
+      "text": "There must be no sharp edges anywhere on the exterior or interior areas of the bus.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 272.33,
+            "t": 440.10712,
+            "r": 323.1471199999999,
+            "b": 430.20503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (6)",
+      "text": "Article (6)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 85.104,
+            "t": 414.66712,
+            "r": 510.47679999999986,
+            "b": 392.02503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            136
+          ]
+        }
+      ],
+      "orig": "In addition to the above standards, all new buses manufactured after this Regulation comes into force must meet the following standards:",
+      "text": "In addition to the above standards, all new buses manufactured after this Regulation comes into force must meet the following standards:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 103.1,
+            "t": 376.60712,
+            "r": 510.51135999999997,
+            "b": 316.18503292817684,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            363
+          ]
+        }
+      ],
+      "orig": "1. All seats must be equipped with backs which are at least seventy-one centimetres (71 cm) high. Space between the seats may not be less than sixty-four centimetres (64 cm). Seat width must not be less than forty centimetres (40 cm) for single seats, ninety centimetres (90 cm) for double seats, and one hundred and fifteen centimetres (115 cm) for triple seats;",
+      "text": "All seats must be equipped with backs which are at least seventy-one centimetres (71 cm) high. Space between the seats may not be less than sixty-four centimetres (64 cm). Seat width must not be less than forty centimetres (40 cm) for single seats, ninety centimetres (90 cm) for double seats, and one hundred and fifteen centimetres (115 cm) for triple seats;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 103.1,
+            "t": 307.36712,
+            "r": 510.2394399999998,
+            "b": 284.8650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "2. All seats must be padded in all sides and made of shock-absorbing and fireproof pads;",
+      "text": "All seats must be padded in all sides and made of shock-absorbing and fireproof pads;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 103.1,
+            "t": 276.16711999999995,
+            "r": 510.40000000000003,
+            "b": 253.54503292817674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            166
+          ]
+        }
+      ],
+      "orig": "3. In addition to roof exits (hatches), emergency exits must be secured on the right hand side, left hand side, and at the rear end. These must be as indicated below:",
+      "text": "In addition to roof exits (hatches), emergency exits must be secured on the right hand side, left hand side, and at the rear end. These must be as indicated below:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 139.1,
+            "t": 244.84712000000002,
+            "r": 510.4585599999999,
+            "b": 222.19503292817683,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            120
+          ]
+        }
+      ],
+      "orig": "a. One (1) exit at each side and one (1) roof exit for buses that accommodate sixteen (16) to forty-two (42) passengers;",
+      "text": "a. One (1) exit at each side and one (1) roof exit for buses that accommodate sixteen (16) to forty-two (42) passengers;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 139.1,
+            "t": 213.49712,
+            "r": 510.52576,
+            "b": 190.99503292817678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "b. Two (2) exits at each side and one (1) roof exit for buses that accommodate forty-three (43) to seventy-eight (78) passengers; or",
+      "text": "b. Two (2) exits at each side and one (1) roof exit for buses that accommodate forty-three (43) to seventy-eight (78) passengers; or",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 139.1,
+            "t": 182.17711999999995,
+            "r": 510.40288,
+            "b": 159.67503292817685,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            123
+          ]
+        }
+      ],
+      "orig": "c. Three (3) exits at each side and two (2) roof exits for busses that accommodate more than seventy-eight (78) passengers;",
+      "text": "c. Three (3) exits at each side and two (2) roof exits for busses that accommodate more than seventy-eight (78) passengers;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 103.1,
+            "t": 150.85712,
+            "r": 357.15639999999996,
+            "b": 140.95503292817682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "4. External mirrors must be automatically operable;",
+      "text": "External mirrors must be automatically operable;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 103.1,
+            "t": 132.25712,
+            "r": 436.6138399999997,
+            "b": 122.3550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "5. Buses must be equipped with an anti-lock braking system (ABS);",
+      "text": "Buses must be equipped with an anti-lock braking system (ABS);",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 85.104,
+            "t": 116.59172000000001,
+            "r": 229.1084400000004,
+            "b": 109.66927999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "____________________________________",
+      "text": "____________________________________",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 85.104,
+            "t": 98.11572000000001,
+            "r": 497.3288799999994,
+            "b": 82.07327999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 279.53,
+            "t": 75.19572000000005,
+            "r": 315.84999999999997,
+            "b": 68.27328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 4 of 7",
+      "text": "Page 4 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 747.5771199999999,
+            "r": 510.48351999999994,
+            "b": 725.0750329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            122
+          ]
+        }
+      ],
+      "orig": "6. Buses must be equipped with an electronic fire extinguishing system for the interior of the bus and for the bus engine;",
+      "text": "Buses must be equipped with an electronic fire extinguishing system for the interior of the bus and for the bus engine;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 716.25712,
+            "r": 510.48591999999996,
+            "b": 681.0350329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            227
+          ]
+        }
+      ],
+      "orig": "7. The aisle may not be less than forty centimetres (40 cm) wide for buses which accommodate a maximum of sixteen (16) passengers, and fifty centimetres (50 cm) for buses which accommodate more than sixteen (16) passengers; and",
+      "text": "The aisle may not be less than forty centimetres (40 cm) wide for buses which accommodate a maximum of sixteen (16) passengers, and fifty centimetres (50 cm) for buses which accommodate more than sixteen (16) passengers; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 672.3371199999999,
+            "r": 510.4816,
+            "b": 649.8350329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            127
+          ]
+        }
+      ],
+      "orig": "8. The bus doors must be opened and closed automatically by the driver only, and must also be equipped with electronic sensors.",
+      "text": "The bus doors must be opened and closed automatically by the driver only, and must also be equipped with electronic sensors.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 272.33,
+            "t": 615.8171199999999,
+            "r": 323.18631999999997,
+            "b": 605.9150329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (7)",
+      "text": "Article (7)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 85.104,
+            "t": 590.49712,
+            "r": 510.53632,
+            "b": 555.2450329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            199
+          ]
+        }
+      ],
+      "orig": "In addition to the above specifications, nursery school buses must be equipped with 3point seat belts for all seats and child safety seat anchorage system (known as Universal Anchorage System (UAS)).",
+      "text": "In addition to the above specifications, nursery school buses must be equipped with 3point seat belts for all seats and child safety seat anchorage system (known as Universal Anchorage System (UAS)).",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 272.33,
+            "t": 527.3471199999999,
+            "r": 323.1471199999999,
+            "b": 517.4450329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (8)",
+      "text": "Article (8)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 85.104,
+            "t": 501.90712,
+            "r": 510.53679999999997,
+            "b": 441.3650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            359
+          ]
+        }
+      ],
+      "orig": "The competent administration shall issue a manual containing the technical specifications and equipment which must be met in the bus, the requirements which must be met by the driver, the obligations of the operating entity and the driver, the responsibilities of students, their parents and the school management, and procedures for obtaining authorisations.",
+      "text": "The competent administration shall issue a manual containing the technical specifications and equipment which must be met in the bus, the requirements which must be met by the driver, the obligations of the operating entity and the driver, the responsibilities of students, their parents and the school management, and procedures for obtaining authorisations.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 272.33,
+            "t": 413.46712,
+            "r": 323.1471199999999,
+            "b": 403.5650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Article (9)",
+      "text": "Article (9)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 85.104,
+            "t": 388.00712000000004,
+            "r": 510.59824,
+            "b": 365.5050329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            151
+          ]
+        }
+      ],
+      "orig": "All public and private vehicles and buses come to a complete stop if they come upon a school bus which has stopped and extended its automatic stop arm.",
+      "text": "All public and private vehicles and buses come to a complete stop if they come upon a school bus which has stopped and extended its automatic stop arm.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 269.21,
+            "t": 337.48712,
+            "r": 326.1322399999999,
+            "b": 327.5850329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (10)",
+      "text": "Article (10)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 85.104,
+            "t": 312.16711999999995,
+            "r": 495.64912,
+            "b": 302.26503292817677,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "Schools and school bus operating entities must comply with the following conditions:",
+      "text": "Schools and school bus operating entities must comply with the following conditions:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 286.84712,
+            "r": 510.60976,
+            "b": 239.02503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            266
+          ]
+        }
+      ],
+      "orig": "1. A Qualified person must be appointed from the operating entity to directly supervise the bus, and provide the Agency, the school and parents with the person's name and telephone number. The person must receive training in the area of school transport supervision;",
+      "text": "A Qualified person must be appointed from the operating entity to directly supervise the bus, and provide the Agency, the school and parents with the person's name and telephone number. The person must receive training in the area of school transport supervision;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 230.17711999999995,
+            "r": 510.35487999999987,
+            "b": 194.95503292817682,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            194
+          ]
+        }
+      ],
+      "orig": "2. Responsibility for determining bus routes shall rest with the immediate supervisor of the operating entity, and the school head teacher must take part in determining and approving the routes;",
+      "text": "Responsibility for determining bus routes shall rest with the immediate supervisor of the operating entity, and the school head teacher must take part in determining and approving the routes;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 186.25712,
+            "r": 510.2825599999995,
+            "b": 151.03503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "3. Student's seats must be determined at the beginning of the school year. The immediate supervisor, in cooperation with the school head teacher and the driver, must ensure that each student is allocated one seat throughout the school year;",
+      "text": "Student's seats must be determined at the beginning of the school year. The immediate supervisor, in cooperation with the school head teacher and the driver, must ensure that each student is allocated one seat throughout the school year;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 103.1,
+            "t": 142.33712000000003,
+            "r": 510.48927999999995,
+            "b": 119.71503292817681,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            133
+          ]
+        }
+      ],
+      "orig": "4. During the entire journey, a means of communication between the driver and the immediate supervisor of the buses must be provided;",
+      "text": "During the entire journey, a means of communication between the driver and the immediate supervisor of the buses must be provided;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 85.104,
+            "t": 116.59172000000001,
+            "r": 229.1084400000004,
+            "b": 109.66927999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "____________________________________",
+      "text": "____________________________________",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 85.104,
+            "t": 98.11572000000001,
+            "r": 497.3288799999994,
+            "b": 82.07327999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 279.53,
+            "t": 75.19572000000005,
+            "r": 315.84999999999997,
+            "b": 68.27328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 5 of 7",
+      "text": "Page 5 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 747.5771199999999,
+            "r": 510.4767999999999,
+            "b": 712.3550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "5. Back seats must be allocated for female students, and front seats for male students. Female students must not mix with male students in the same bus, and shall preferably be transported in separate buses if possible;",
+      "text": "Back seats must be allocated for female students, and front seats for male students. Female students must not mix with male students in the same bus, and shall preferably be transported in separate buses if possible;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 703.65712,
+            "r": 510.45351999999974,
+            "b": 681.0350329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            133
+          ]
+        }
+      ],
+      "orig": "6. Each school must appoint at least one bus attendant for each bus that is boarded by students whose age is below twelve (12) years;",
+      "text": "Each school must appoint at least one bus attendant for each bus that is boarded by students whose age is below twelve (12) years;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 672.3371199999999,
+            "r": 510.4537599999999,
+            "b": 649.8350329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            121
+          ]
+        }
+      ],
+      "orig": "7. The school must send male and female bus attendants to take training sessions which are to be organised by the Agency;",
+      "text": "The school must send male and female bus attendants to take training sessions which are to be organised by the Agency;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 641.01712,
+            "r": 510.4746399999996,
+            "b": 605.7950329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            199
+          ]
+        }
+      ],
+      "orig": "8. Buses must undergo periodic maintenance no less than every ten thousand kilometres (10,000 km), and the relevant supporting documents must be submitted to the inspector of the Agency upon request;",
+      "text": "Buses must undergo periodic maintenance no less than every ten thousand kilometres (10,000 km), and the relevant supporting documents must be submitted to the inspector of the Agency upon request;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 597.0971199999999,
+            "r": 510.18327999999985,
+            "b": 574.5650329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            142
+          ]
+        }
+      ],
+      "orig": "9. Drivers must be provided with a uniform. Cleanliness and hygiene of overall appearance, and proper conduct before students must be ensured;",
+      "text": "Drivers must be provided with a uniform. Cleanliness and hygiene of overall appearance, and proper conduct before students must be ensured;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 565.74712,
+            "r": 510.58047999999997,
+            "b": 530.5250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "10. School buses may transport passengers who are not students provided that the حافلة مدرسية words \" School Bus\" are removed or covered. The school bus sign must also be covered; and",
+      "text": "School buses may transport passengers who are not students provided that the حافلة مدرسية words \" School Bus\" are removed or covered. The school bus sign must also be covered; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 103.1,
+            "t": 521.8271199999999,
+            "r": 510.43456,
+            "b": 448.6850329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            389
+          ]
+        }
+      ],
+      "orig": "11. No bus repair or maintenance work may be made, and no equipment or parts of any kind whatsoever may be left in, the school campus or beside school walls or in school surroundings. The Agency must, upon request, be provided with supporting documents such as invoices or maintenance contracts concluded with authorised maintenance workshops which indicate places where repairs were made.",
+      "text": "No bus repair or maintenance work may be made, and no equipment or parts of any kind whatsoever may be left in, the school campus or beside school walls or in school surroundings. The Agency must, upon request, be provided with supporting documents such as invoices or maintenance contracts concluded with authorised maintenance workshops which indicate places where repairs were made.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 269.21,
+            "t": 414.78712,
+            "r": 326.1322399999999,
+            "b": 404.88503292817677,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (11)",
+      "text": "Article (11)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 85.104,
+            "t": 389.32712000000004,
+            "r": 510.2212799999993,
+            "b": 366.70503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            141
+          ]
+        }
+      ],
+      "orig": "The operating companies which own buses, be it a school or any other entity, shall be responsible for obtaining bus operating authorisations.",
+      "text": "The operating companies which own buses, be it a school or any other entity, shall be responsible for obtaining bus operating authorisations.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 287.21,
+            "t": 338.80712,
+            "r": 344.18631999999997,
+            "b": 328.90503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (12)",
+      "text": "Article (12)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 85.104,
+            "t": 313.36712,
+            "r": 510.53247999999996,
+            "b": 290.8650329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            163
+          ]
+        }
+      ],
+      "orig": "The Agency shall, at any time and for any reasons it deems appropriate, inspect school buses to verify compliance with licensing requirements and safety standards.",
+      "text": "The Agency shall, at any time and for any reasons it deems appropriate, inspect school buses to verify compliance with licensing requirements and safety standards.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 269.21,
+            "t": 262.96712,
+            "r": 326.1322399999999,
+            "b": 253.06503292817683,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (13)",
+      "text": "Article (13)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 85.104,
+            "t": 237.52711999999997,
+            "r": 510.46623999999997,
+            "b": 202.27503292817676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            204
+          ]
+        }
+      ],
+      "orig": "If any bus is sold, the selling party shall be responsible for removing all signs indicating that the vehicle is a school bus such as the yellow colour, labels, school pictures and the automatic stop arm.",
+      "text": "If any bus is sold, the selling party shall be responsible for removing all signs indicating that the vehicle is a school bus such as the yellow colour, labels, school pictures and the automatic stop arm.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 269.21,
+            "t": 174.37712,
+            "r": 326.1322399999999,
+            "b": 164.4750329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (14)",
+      "text": "Article (14)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 85.104,
+            "t": 148.93711999999994,
+            "r": 486.16912,
+            "b": 139.03503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "The school bus driver must abide by and comply with the following responsibilities:",
+      "text": "The school bus driver must abide by and comply with the following responsibilities:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 85.104,
+            "t": 116.59172000000001,
+            "r": 229.1084400000004,
+            "b": 109.66927999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "____________________________________",
+      "text": "____________________________________",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 85.104,
+            "t": 98.11572000000001,
+            "r": 497.3288799999994,
+            "b": 82.07327999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 279.53,
+            "t": 75.19572000000005,
+            "r": 315.84999999999997,
+            "b": 68.27328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 6 of 7",
+      "text": "Page 6 of 7",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 103.1,
+            "t": 747.5771199999999,
+            "r": 253.8812,
+            "b": 737.6750329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "1. To keep the bus clean; and",
+      "text": "To keep the bus clean; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 103.1,
+            "t": 728.97712,
+            "r": 510.46047999999996,
+            "b": 706.3550329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            95
+          ]
+        }
+      ],
+      "orig": "2. To arrive on time or earlier and, in the event of delay, to inform the immediate supervisor.",
+      "text": "To arrive on time or earlier and, in the event of delay, to inform the immediate supervisor.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 269.21,
+            "t": 672.4571199999999,
+            "r": 326.1322399999999,
+            "b": 662.5550329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (15)",
+      "text": "Article (15)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 85.104,
+            "t": 647.01712,
+            "r": 510.22719999999987,
+            "b": 624.5150329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "Any authorisation issued by the Authority may be suspended or revoked in the following cases:",
+      "text": "Any authorisation issued by the Authority may be suspended or revoked in the following cases:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 103.1,
+            "t": 609.0971199999999,
+            "r": 510.2072799999997,
+            "b": 586.5950329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "1. Repeated complaints filed against the driver, where the driver was found guilty of the act committed; and",
+      "text": "Repeated complaints filed against the driver, where the driver was found guilty of the act committed; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 103.1,
+            "t": 577.74712,
+            "r": 510.5000799999999,
+            "b": 555.2450329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            143
+          ]
+        }
+      ],
+      "orig": "2. Repeated failure by operating entities to comply with the requirements and provisions laid down in the Regulation or its Implementing Bylaw.",
+      "text": "Repeated failure by operating entities to comply with the requirements and provisions laid down in the Regulation or its Implementing Bylaw.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 269.21,
+            "t": 521.3471199999999,
+            "r": 326.1322399999999,
+            "b": 511.4450329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (16)",
+      "text": "Article (16)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 85.104,
+            "t": 495.90712,
+            "r": 510.48976,
+            "b": 473.28503292817675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            106
+          ]
+        }
+      ],
+      "orig": "The Agency CEO may issue any instructions required for the implementation of the provisions of this Bylaw.",
+      "text": "The Agency CEO may issue any instructions required for the implementation of the provisions of this Bylaw.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 269.21,
+            "t": 445.38712000000004,
+            "r": 326.1322399999999,
+            "b": 435.4850329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Article (17)",
+      "text": "Article (17)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 85.104,
+            "t": 419.94712000000004,
+            "r": 510.5130399999997,
+            "b": 397.4250329281768,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            103
+          ]
+        }
+      ],
+      "orig": "This Bylaw shall come into force as of 1 September 2008 and shall be published in the Official Gazette.",
+      "text": "This Bylaw shall come into force as of 1 September 2008 and shall be published in the Official Gazette.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 85.104,
+            "t": 356.80712,
+            "r": 291.22927999999985,
+            "b": 321.5850329281767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "Matar al-Tayer Chairman of the Board of Directors and Chief Executive Officer",
+      "text": "Matar al-Tayer Chairman of the Board of Directors and Chief Executive Officer",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 85.104,
+            "t": 116.59172000000001,
+            "r": 229.1084400000004,
+            "b": 109.66927999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "____________________________________",
+      "text": "____________________________________",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 85.104,
+            "t": 98.11572000000001,
+            "r": 497.3288799999994,
+            "b": 82.07327999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "text": "Administrative Resolution No. (353) of 2008 Issuing the Implementing Bylaw of Regulation No. (2) of 2008 Concerning School Transport in the Emirate of Dubai.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 279.53,
+            "t": 75.19572000000005,
+            "r": 315.84999999999997,
+            "b": 68.27328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 7 of 7",
+      "text": "Page 7 of 7",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 89.61709504965968,
+            "t": 465.76040000788674,
+            "r": 505.8663611269958,
+            "b": 401.8768523604513,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": null,
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 90.504,
+              "t": 377.81287999999995,
+              "r": 157.04863999999998,
+              "b": 387.7149670718232,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Agency CEO",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 186.41,
+              "t": 377.93287999999995,
+              "r": 454.84911999999997,
+              "b": 387.8349670718232,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Chief Executive Officer of the Public Transport Agency.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 90.504,
+              "t": 403.13287999999994,
+              "r": 128.4816,
+              "b": 413.0349670718232,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Manual",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 186.41,
+              "t": 403.25287999999995,
+              "r": 505.0816,
+              "b": 438.4749670718232,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "A manual containing all the specifications, conditions and requirements which must be met by the bus, driver, school, and bus operating entity.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 90.504,
+                "t": 377.81287999999995,
+                "r": 157.04863999999998,
+                "b": 387.7149670718232,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Agency CEO",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 186.41,
+                "t": 377.93287999999995,
+                "r": 454.84911999999997,
+                "b": 387.8349670718232,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Chief Executive Officer of the Public Transport Agency.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 90.504,
+                "t": 403.13287999999994,
+                "r": 128.4816,
+                "b": 413.0349670718232,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Manual",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 186.41,
+                "t": 403.25287999999995,
+                "r": 505.0816,
+                "b": 438.4749670718232,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "A manual containing all the specifications, conditions and requirements which must be met by the bus, driver, school, and bus operating entity.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 7
+    }
+  }
+}

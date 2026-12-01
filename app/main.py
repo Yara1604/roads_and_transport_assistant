@@ -16,6 +16,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 
 from app.config import CHECKPOINT_DB_PATH
 from app.config import DEFAULT_CHROMA_DIR
+from app.config import EMBEDDINGS_MODEL_DIR
 from app.schemas import IngestRequest, SearchRequest, ChatRequest, ResumeRequest
 from app.graph import create_graph
 from app.ingestion import chunk_documents, load_documents
@@ -95,7 +96,7 @@ def ingest(request: IngestRequest):
         )
 
     embeddings = HuggingFaceEmbeddings(
-        model_name="sentence-transformers/all-mpnet-base-v2",
+        model_name=EMBEDDINGS_MODEL_DIR,
         model_kwargs={"device": "cpu"},
         encode_kwargs={"normalize_embeddings": True, "batch_size": 8},
     )
@@ -142,12 +143,19 @@ def chat(request: ChatRequest):
     _require_index()
     state = app.state.graph.invoke(
         {
-            "question": request.message,
-            "search_mode": request.mode,
-            "filters": request.filters,
-            "candidate_k": max(request.top_k * 3, 10),
-            "top_k": request.top_k,
-            "messages": [HumanMessage(content=request.message)],
+        "user_query": request.message,
+        "resolved_query": request.message,
+        "search_mode": request.mode,
+        "filters": request.filters,
+        "candidate_k": max(request.top_k * 3, 10),
+        "top_k_reranked": request.top_k,
+        "clarification_questions_asked": 0,
+        "lexical_results": [],
+        "semantic_results": [],
+        "initial_results": [],
+        "reranked_results": [],
+        "answer": None,
+        "messages": [HumanMessage(content=request.message)],
         },
         config={"configurable": {"thread_id": request.thread_id}},
     )

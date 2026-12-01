@@ -3,11 +3,16 @@ import json
 import re
 from pathlib import Path
 
-from docling.document_converter import DocumentConverter
+from docling.document_converter import DocumentConverter, PdfFormatOption
 from docling.chunking import HybridChunker
 from docling_core.types import DoclingDocument
 from langchain_core.documents import Document
 import pandas as pd
+
+from docling.datamodel.base_models import InputFormat
+from docling.datamodel.pipeline_options import PdfPipelineOptions
+
+from app.config import DOCLING_MODELS_DIR
 
 
 def load_documents(
@@ -70,6 +75,8 @@ def load_documents(
                 + ", ".join(unlisted_pdfs)
             )
 
+    pdf_options = PdfPipelineOptions(artifacts_path= DOCLING_MODELS_DIR)
+
     documents = []
 
     processed_dir = Path(processed_folder) if processed_folder else Path(source_folder).parent.parent / "processed"
@@ -101,7 +108,8 @@ def load_documents(
                 doc = DoclingDocument.model_validate(doc_dict)
             else:
                 if converter is None:
-                    converter = DocumentConverter()
+                    converter = DocumentConverter(
+                        format_options= {InputFormat.PDF: PdfFormatOption(pipeline_options=pdf_options)})
 
                 doc = converter.convert(pdf_path).document
                 with processed_path.open("w", encoding="utf-8") as f:

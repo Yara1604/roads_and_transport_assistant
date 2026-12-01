@@ -1,0 +1,4909 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.11.0",
+  "name": "Administrative Resolution No. (939) of 2025 Issuing the Operation of Autonomous Vehicles",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 4348732498555384046,
+    "filename": "Administrative Resolution No. (939) of 2025 Issuing the Operation of Autonomous Vehicles.pdf",
+    "uri": null
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "parent": null,
+    "children": [],
+    "content_layer": "furniture",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "parent": null,
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      },
+      {
+        "cref": "#/texts/13"
+      },
+      {
+        "cref": "#/texts/14"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/17"
+      },
+      {
+        "cref": "#/texts/18"
+      },
+      {
+        "cref": "#/texts/19"
+      },
+      {
+        "cref": "#/texts/20"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/texts/28"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/34"
+      },
+      {
+        "cref": "#/texts/35"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/38"
+      },
+      {
+        "cref": "#/texts/39"
+      },
+      {
+        "cref": "#/groups/4"
+      },
+      {
+        "cref": "#/texts/43"
+      },
+      {
+        "cref": "#/texts/44"
+      },
+      {
+        "cref": "#/texts/45"
+      },
+      {
+        "cref": "#/texts/46"
+      },
+      {
+        "cref": "#/groups/5"
+      },
+      {
+        "cref": "#/texts/50"
+      },
+      {
+        "cref": "#/texts/51"
+      },
+      {
+        "cref": "#/texts/52"
+      },
+      {
+        "cref": "#/groups/6"
+      },
+      {
+        "cref": "#/texts/56"
+      },
+      {
+        "cref": "#/texts/57"
+      },
+      {
+        "cref": "#/groups/7"
+      },
+      {
+        "cref": "#/texts/63"
+      },
+      {
+        "cref": "#/texts/64"
+      },
+      {
+        "cref": "#/groups/8"
+      },
+      {
+        "cref": "#/texts/68"
+      },
+      {
+        "cref": "#/texts/69"
+      },
+      {
+        "cref": "#/texts/70"
+      },
+      {
+        "cref": "#/texts/71"
+      },
+      {
+        "cref": "#/texts/72"
+      },
+      {
+        "cref": "#/groups/9"
+      },
+      {
+        "cref": "#/texts/83"
+      },
+      {
+        "cref": "#/texts/84"
+      },
+      {
+        "cref": "#/groups/10"
+      },
+      {
+        "cref": "#/texts/87"
+      },
+      {
+        "cref": "#/texts/88"
+      },
+      {
+        "cref": "#/groups/11"
+      },
+      {
+        "cref": "#/texts/90"
+      },
+      {
+        "cref": "#/texts/91"
+      },
+      {
+        "cref": "#/groups/12"
+      },
+      {
+        "cref": "#/texts/98"
+      },
+      {
+        "cref": "#/groups/13"
+      },
+      {
+        "cref": "#/texts/104"
+      },
+      {
+        "cref": "#/texts/105"
+      },
+      {
+        "cref": "#/texts/106"
+      },
+      {
+        "cref": "#/texts/107"
+      },
+      {
+        "cref": "#/groups/14"
+      },
+      {
+        "cref": "#/texts/119"
+      },
+      {
+        "cref": "#/texts/120"
+      },
+      {
+        "cref": "#/texts/121"
+      },
+      {
+        "cref": "#/texts/122"
+      },
+      {
+        "cref": "#/groups/15"
+      },
+      {
+        "cref": "#/texts/126"
+      },
+      {
+        "cref": "#/texts/127"
+      },
+      {
+        "cref": "#/texts/128"
+      },
+      {
+        "cref": "#/texts/129"
+      },
+      {
+        "cref": "#/texts/130"
+      },
+      {
+        "cref": "#/texts/131"
+      },
+      {
+        "cref": "#/texts/132"
+      }
+    ],
+    "content_layer": "body",
+    "meta": null,
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/15"
+        },
+        {
+          "cref": "#/texts/16"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/21"
+        },
+        {
+          "cref": "#/texts/22"
+        },
+        {
+          "cref": "#/texts/23"
+        },
+        {
+          "cref": "#/texts/24"
+        },
+        {
+          "cref": "#/texts/25"
+        },
+        {
+          "cref": "#/texts/26"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/29"
+        },
+        {
+          "cref": "#/texts/30"
+        },
+        {
+          "cref": "#/texts/31"
+        },
+        {
+          "cref": "#/texts/32"
+        },
+        {
+          "cref": "#/texts/33"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/36"
+        },
+        {
+          "cref": "#/texts/37"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/40"
+        },
+        {
+          "cref": "#/texts/41"
+        },
+        {
+          "cref": "#/texts/42"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/47"
+        },
+        {
+          "cref": "#/texts/48"
+        },
+        {
+          "cref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/53"
+        },
+        {
+          "cref": "#/texts/54"
+        },
+        {
+          "cref": "#/texts/55"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/58"
+        },
+        {
+          "cref": "#/texts/59"
+        },
+        {
+          "cref": "#/texts/60"
+        },
+        {
+          "cref": "#/texts/61"
+        },
+        {
+          "cref": "#/texts/62"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/65"
+        },
+        {
+          "cref": "#/texts/66"
+        },
+        {
+          "cref": "#/texts/67"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/73"
+        },
+        {
+          "cref": "#/texts/74"
+        },
+        {
+          "cref": "#/texts/75"
+        },
+        {
+          "cref": "#/texts/76"
+        },
+        {
+          "cref": "#/texts/77"
+        },
+        {
+          "cref": "#/texts/78"
+        },
+        {
+          "cref": "#/texts/79"
+        },
+        {
+          "cref": "#/texts/80"
+        },
+        {
+          "cref": "#/texts/81"
+        },
+        {
+          "cref": "#/texts/82"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/85"
+        },
+        {
+          "cref": "#/texts/86"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/89"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/92"
+        },
+        {
+          "cref": "#/texts/93"
+        },
+        {
+          "cref": "#/texts/94"
+        },
+        {
+          "cref": "#/texts/95"
+        },
+        {
+          "cref": "#/texts/96"
+        },
+        {
+          "cref": "#/texts/97"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/99"
+        },
+        {
+          "cref": "#/texts/100"
+        },
+        {
+          "cref": "#/texts/101"
+        },
+        {
+          "cref": "#/texts/102"
+        },
+        {
+          "cref": "#/texts/103"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/108"
+        },
+        {
+          "cref": "#/texts/109"
+        },
+        {
+          "cref": "#/texts/110"
+        },
+        {
+          "cref": "#/texts/111"
+        },
+        {
+          "cref": "#/texts/112"
+        },
+        {
+          "cref": "#/texts/113"
+        },
+        {
+          "cref": "#/texts/114"
+        },
+        {
+          "cref": "#/texts/115"
+        },
+        {
+          "cref": "#/texts/116"
+        },
+        {
+          "cref": "#/texts/117"
+        },
+        {
+          "cref": "#/texts/118"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/15",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/123"
+        },
+        {
+          "cref": "#/texts/124"
+        },
+        {
+          "cref": "#/texts/125"
+        }
+      ],
+      "content_layer": "body",
+      "meta": null,
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 175.22,
+            "t": 761.4256,
+            "r": 420.0209600000001,
+            "b": 751.2317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025",
+      "text": "Administrative Resolution No. (939) of 2025",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 200.09,
+            "t": 740.1856,
+            "r": 395.1557599999998,
+            "b": 729.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Issuing the Implementing Bylaw of",
+      "text": "Issuing the Implementing Bylaw of",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 200.09,
+            "t": 718.9456,
+            "r": 395.29287999999997,
+            "b": 708.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Law No. (9) of 2023 Regulating the",
+      "text": "Law No. (9) of 2023 Regulating the",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 134.42,
+            "t": 698.4244,
+            "r": 460.89351999999997,
+            "b": 687.3917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Operation of Autonomous Vehicles in the Emirate of Dubai 1",
+      "text": "Operation of Autonomous Vehicles in the Emirate of Dubai 1",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 250.49,
+            "t": 676.3456,
+            "r": 344.9482400000003,
+            "b": 666.1517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "ــــــــــــــــــــــــــــــ",
+      "text": "ــــــــــــــــــــــــــــــ",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 639.0256,
+            "r": 463.1159999999999,
+            "b": 613.5917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "The Director General and Chairman of the Board of Executive Directors of the Roads and Transport Authority,",
+      "text": "The Director General and Chairman of the Board of Executive Directors of the Roads and Transport Authority,",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 596.5456,
+            "r": 151.05936000000003,
+            "b": 586.3517608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "After perusal of:",
+      "text": "After perusal of:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 575.2756,
+            "r": 388.25375999999994,
+            "b": 565.0817608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Federal Law by Decree No. (14) of 2024 Regulating Road Traffic;",
+      "text": "Federal Law by Decree No. (14) of 2024 Regulating Road Traffic;",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 553.9156,
+            "r": 523.1851999999998,
+            "b": 528.4817608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "Law No. (17) of 2005 Establishing the Roads and Transport Authority and its amendments; and",
+      "text": "Law No. (17) of 2005 Establishing the Roads and Transport Authority and its amendments; and",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 517.4356,
+            "r": 523.5931199999999,
+            "b": 507.2417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai,",
+      "text": "Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai,",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 490.1956,
+            "r": 261.8015999999999,
+            "b": 480.0017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Does hereby issue this Resolution.",
+      "text": "Does hereby issue this Resolution.",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 267.65,
+            "t": 456.8356,
+            "r": 327.90631999999994,
+            "b": 431.4017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Definitions Article (1)",
+      "text": "Definitions Article (1)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 408.3356,
+            "r": 523.3373599999996,
+            "b": 367.5417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            226
+          ]
+        }
+      ],
+      "orig": "The words and expressions mentioned in this Resolution will have the same meanings assigned to them in the above-mentioned Law No. (9) of 2023. The term \"Law\", wherever it appears in this Resolution, means Law No. (9) of 2023.",
+      "text": "The words and expressions mentioned in this Resolution will have the same meanings assigned to them in the above-mentioned Law No. (9) of 2023. The term \"Law\", wherever it appears in this Resolution, means Law No. (9) of 2023.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 170.54,
+            "t": 344.4956,
+            "r": 424.8816800000001,
+            "b": 319.0617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Categories and Types of Autonomous Vehicles Article (2)",
+      "text": "Categories and Types of Autonomous Vehicles Article (2)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 296.01560000000006,
+            "r": 470.43551999999994,
+            "b": 285.8217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "The categories and types of Autonomous Vehicles are hereby specified as follows:",
+      "text": "The categories and types of Autonomous Vehicles are hereby specified as follows:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 71.664,
+            "t": 274.77560000000005,
+            "r": 523.5331199999996,
+            "b": 233.98176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "1. Light Autonomous Vehicle: A Vehicle designed for the transport of persons or goods, with a seating capacity not exceeding thirteen (13) seats and a gross weight not exceeding three and a half (3.5) tonnes.",
+      "text": "Light Autonomous Vehicle: A Vehicle designed for the transport of persons or goods, with a seating capacity not exceeding thirteen (13) seats and a gross weight not exceeding three and a half (3.5) tonnes.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 71.664,
+            "t": 216.90559999999994,
+            "r": 523.4337599999999,
+            "b": 191.47176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            136
+          ]
+        }
+      ],
+      "orig": "2. Heavy Autonomous Vehicle: A Vehicle designed for the transport of goods, with a gross weight exceeding three and a half (3.5) tonnes.",
+      "text": "Heavy Autonomous Vehicle: A Vehicle designed for the transport of goods, with a gross weight exceeding three and a half (3.5) tonnes.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 131.82499999999993,
+            "r": 341.3580000000001,
+            "b": 123.51480500000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "©2025 The Supreme Legislation Committee in the Emirate of Dubai",
+      "text": "©2025 The Supreme Legislation Committee in the Emirate of Dubai",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 71.5489825065,
+            "t": 113.92999999999995,
+            "r": 525.4357704999998,
+            "b": 79.95880499999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "text": "1 Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "1 of 8",
+      "text": "1 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 767.4456,
+            "r": 523.4355999999999,
+            "b": 741.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "3. Autonomous Bus: A Vehicle designed for the transport of Passengers and classified into the following two types:",
+      "text": "Autonomous Bus: A Vehicle designed for the transport of Passengers and classified into the following two types:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 724.9456,
+            "r": 523.0260800000002,
+            "b": 699.3917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            142
+          ]
+        }
+      ],
+      "orig": "a. Light Public Bus: A Vehicle with a seating capacity of not less than fourteen (14) Passengers and not exceeding twenty-six (26) Passengers.",
+      "text": "Light Public Bus: A Vehicle with a seating capacity of not less than fourteen (14) Passengers and not exceeding twenty-six (26) Passengers.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 89.904,
+            "t": 682.3456,
+            "r": 523.46272,
+            "b": 656.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            95
+          ]
+        }
+      ],
+      "orig": "b. Heavy Public Bus: A Vehicle with a seating capacity of more than twenty-six (26) Passengers.",
+      "text": "Heavy Public Bus: A Vehicle with a seating capacity of more than twenty-six (26) Passengers.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 639.8656,
+            "r": 523.5337599999999,
+            "b": 614.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            145
+          ]
+        }
+      ],
+      "orig": "4. Light Equipment and Machinery: Equipment or machinery, wheeled or non-wheeled, with a kerb weight not exceeding seven and a half (7.5) tonnes.",
+      "text": "Light Equipment and Machinery: Equipment or machinery, wheeled or non-wheeled, with a kerb weight not exceeding seven and a half (7.5) tonnes.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 597.2656000000001,
+            "r": 523.42864,
+            "b": 571.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            141
+          ]
+        }
+      ],
+      "orig": "5. Heavy Equipment and Machinery: Equipment or machinery, wheeled or non-wheeled, with a kerb weight exceeding seven and a half (7.5) tonnes.",
+      "text": "Heavy Equipment and Machinery: Equipment or machinery, wheeled or non-wheeled, with a kerb weight exceeding seven and a half (7.5) tonnes.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 554.7556,
+            "r": 496.04512,
+            "b": 544.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "6. Autonomous Motorcycles: Motorcycles equipped with Autonomous Driving Systems.",
+      "text": "Autonomous Motorcycles: Motorcycles equipped with Autonomous Driving Systems.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 196.01,
+            "t": 521.3956000000001,
+            "r": 399.3888800000001,
+            "b": 495.9617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "Technical and Operational Standards Article (3)",
+      "text": "Technical and Operational Standards Article (3)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.024,
+            "t": 472.91560000000004,
+            "r": 504.76072000000005,
+            "b": 462.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "An Autonomous Vehicle must have the following certificates, systems, and specifications:",
+      "text": "An Autonomous Vehicle must have the following certificates, systems, and specifications:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 451.67560000000003,
+            "r": 523.51936,
+            "b": 365.0217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            505
+          ]
+        }
+      ],
+      "orig": "1. a certificate of compliance issued by the Competent Entity in the country of manufacture, covering all components of the Autonomous Vehicle, including its metal frame; autonomous driving functions; durability; propulsion and braking assemblies; technical systems and their components that ensure the integrated functioning of the Autonomous Vehicle's movement and its safe operation; and which demonstrates that it has undergone all required safety tests and has satisfied the standards of those tests;",
+      "text": "a certificate of compliance issued by the Competent Entity in the country of manufacture, covering all components of the Autonomous Vehicle, including its metal frame; autonomous driving functions; durability; propulsion and braking assemblies; technical systems and their components that ensure the integrated functioning of the Autonomous Vehicle's movement and its safe operation; and which demonstrates that it has undergone all required safety tests and has satisfied the standards of those tests;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 347.9756,
+            "r": 523.4458400000001,
+            "b": 291.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "2. a certificate issued by the manufacturer confirming that the Autonomous Vehicle, in its category and class, has undergone test runs on public Roads in the country of manufacture or any other country, in accordance with the technical requirements prescribed by the RTA; and has successfully passed those test runs;",
+      "text": "a certificate issued by the manufacturer confirming that the Autonomous Vehicle, in its category and class, has undergone test runs on public Roads in the country of manufacture or any other country, in accordance with the technical requirements prescribed by the RTA; and has successfully passed those test runs;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 274.89559999999994,
+            "r": 523.54864,
+            "b": 234.22176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            210
+          ]
+        }
+      ],
+      "orig": "3. a certificate of conformity for the Autonomous Vehicle, in its category and class, issued by the Competent Entity in the UAE, and confirming compliance with the applicable UAE or Gulf Standard Specification;",
+      "text": "a certificate of conformity for the Autonomous Vehicle, in its category and class, issued by the Competent Entity in the UAE, and confirming compliance with the applicable UAE or Gulf Standard Specification;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 217.02560000000005,
+            "r": 523.5251199999999,
+            "b": 161.11176080000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            308
+          ]
+        }
+      ],
+      "orig": "4. proof that the Autonomous Vehicle has undergone operational test runs in the Emirate, demonstrating the Vehicle's performance under the prevailing climatic conditions, providing the RTA with the resulting test data, and confirming that all observations recorded during those test runs have been addressed;",
+      "text": "proof that the Autonomous Vehicle has undergone operational test runs in the Emirate, demonstrating the Vehicle's performance under the prevailing climatic conditions, providing the RTA with the resulting test data, and confirming that all observations recorded during those test runs have been addressed;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 71.664,
+            "t": 143.9456,
+            "r": 523.3454400000003,
+            "b": 118.51176080000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "5. proof that the construction and design of the Autonomous Vehicle comply with the operational safety requirements for its designated Activity;",
+      "text": "proof that the construction and design of the Autonomous Vehicle comply with the operational safety requirements for its designated Activity;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "2 of 8",
+      "text": "2 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 767.4456,
+            "r": 523.59856,
+            "b": 726.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            212
+          ]
+        }
+      ],
+      "orig": "6. proof that the Autonomous Vehicle is programmed for compliance with applicable legislation, including all rules and controls relating to its operation, movement on Roads, and use of public car-park spaces; and",
+      "text": "proof that the Autonomous Vehicle is programmed for compliance with applicable legislation, including all rules and controls relating to its operation, movement on Roads, and use of public car-park spaces; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 709.5856,
+            "r": 523.5205600000002,
+            "b": 623.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            468
+          ]
+        }
+      ],
+      "orig": "7. a system for determining the permitted speeds, the authorised traffic lanes, and the districts and Roads on which the Autonomous Vehicle may operate, in accordance with its automation level and technical capabilities. This system must include criteria for assessing Road readiness and digital infrastructure, the requirements for communication and interaction with traffic management systems, and the safe-operation controls. The system must be approved by the RTA.",
+      "text": "a system for determining the permitted speeds, the authorised traffic lanes, and the districts and Roads on which the Autonomous Vehicle may operate, in accordance with its automation level and technical capabilities. This system must include criteria for assessing Road readiness and digital infrastructure, the requirements for communication and interaction with traffic management systems, and the safe-operation controls. The system must be approved by the RTA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 214.25,
+            "t": 600.0256,
+            "r": 381.20488000000006,
+            "b": 574.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Security and Safety Standards Article (4)",
+      "text": "Security and Safety Standards Article (4)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 551.3956000000001,
+            "r": 523.39304,
+            "b": 525.9617608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            173
+          ]
+        }
+      ],
+      "orig": "Without prejudice to the technical specifications adopted by the Competent Entity in the UAE, an Autonomous Vehicle must satisfy the following security and safety standards:",
+      "text": "Without prejudice to the technical specifications adopted by the Competent Entity in the UAE, an Autonomous Vehicle must satisfy the following security and safety standards:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 514.9156,
+            "r": 523.4874400000003,
+            "b": 489.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            130
+          ]
+        }
+      ],
+      "orig": "1. a system for communication with the Operator in the event of an emergency, including any malfunction of the Autonomous Vehicle;",
+      "text": "a system for communication with the Operator in the event of an emergency, including any malfunction of the Autonomous Vehicle;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 472.3156,
+            "r": 466.63567999999964,
+            "b": 462.1217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "2. a system for alerting the Operator to respond to Passenger emergencies; and",
+      "text": "a system for alerting the Operator to respond to Passenger emergencies; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 445.0756,
+            "r": 523.20192,
+            "b": 419.6417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            148
+          ]
+        }
+      ],
+      "orig": "3. any additional safety and security requirements specified in the operational and technical manual approved by the RTA for the Autonomous Vehicle.",
+      "text": "any additional safety and security requirements specified in the operational and technical manual approved by the RTA for the Autonomous Vehicle.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 175.58,
+            "t": 396.5756,
+            "r": 419.86912000000007,
+            "b": 371.0217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            53
+          ]
+        }
+      ],
+      "orig": "Operator Performance Evaluation Standards Article (5)",
+      "text": "Operator Performance Evaluation Standards Article (5)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 347.9756,
+            "r": 523.47472,
+            "b": 307.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "An Operator, in accordance with the authorised Activity, must implement and meet the performance evaluation standards related to quality and to operational and technical efficiency and competence as published on the RTA's official website.",
+      "text": "An Operator, in accordance with the authorised Activity, must implement and meet the performance evaluation standards related to quality and to operational and technical efficiency and competence as published on the RTA's official website.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 176.78,
+            "t": 284.13559999999995,
+            "r": 418.67743999999993,
+            "b": 258.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Infrastructure Standards and Specifications Article (6)",
+      "text": "Infrastructure Standards and Specifications Article (6)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 235.65559999999994,
+            "r": 523.5272799999999,
+            "b": 210.1917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            145
+          ]
+        }
+      ],
+      "orig": "The infrastructure for operating Autonomous Vehicles must be prepared and equipped in accordance with the following standards and specifications:",
+      "text": "The infrastructure for operating Autonomous Vehicles must be prepared and equipped in accordance with the following standards and specifications:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 199.02560000000005,
+            "r": 523.53808,
+            "b": 173.59176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            113
+          ]
+        }
+      ],
+      "orig": "1. All prescribed Road safety elements applicable to all Road users must be incorporated into the infrastructure.",
+      "text": "All prescribed Road safety elements applicable to all Road users must be incorporated into the infrastructure.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 156.54560000000004,
+            "r": 523.49128,
+            "b": 115.75176079999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            216
+          ]
+        }
+      ],
+      "orig": "2. The infrastructure must be fit for use by various categories, classes, and types of Autonomous Vehicles permitted to operate on Roads, taking into account traffic volumes, and Road classification and speed limits.",
+      "text": "The infrastructure must be fit for use by various categories, classes, and types of Autonomous Vehicles permitted to operate on Roads, taking into account traffic volumes, and Road classification and speed limits.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "cref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 71.664,
+            "t": 98.70960000000002,
+            "r": 523.4116800000002,
+            "b": 73.27576080000006,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            172
+          ]
+        }
+      ],
+      "orig": "3. The electronic infrastructure must be capable of communicating with the Autonomous Vehicle to provide data on its operation, performance, interaction with Road Elements,",
+      "text": "The electronic infrastructure must be capable of communicating with the Autonomous Vehicle to provide data on its operation, performance, interaction with Road Elements,",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "3 of 8",
+      "text": "3 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.904,
+            "t": 767.4456,
+            "r": 523.5745599999999,
+            "b": 741.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            124
+          ]
+        }
+      ],
+      "orig": "distances travelled, travel times, and risk assessments, to ensure safe operation of the Autonomous Vehicle and Road safety.",
+      "text": "distances travelled, travel times, and risk assessments, to ensure safe operation of the Autonomous Vehicle and Road safety.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 724.9456,
+            "r": 523.5294400000001,
+            "b": 684.1517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            227
+          ]
+        }
+      ],
+      "orig": "4. The infrastructure must be fit for use, taking into account the technical capabilities and speeds of the Autonomous Vehicle and other operational factors relating to the safe operation of the Autonomous Vehicle on the Roads.",
+      "text": "The infrastructure must be fit for use, taking into account the technical capabilities and speeds of the Autonomous Vehicle and other operational factors relating to the safe operation of the Autonomous Vehicle on the Roads.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 667.1056,
+            "r": 523.27088,
+            "b": 641.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            128
+          ]
+        }
+      ],
+      "orig": "5. Information signs, road markings, traffic signals, and the locations and specifications of charging devices must be provided.",
+      "text": "Information signs, road markings, traffic signals, and the locations and specifications of charging devices must be provided.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "cref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 624.5056,
+            "r": 523.5171999999999,
+            "b": 583.8317608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "6. The infrastructure must be equipped to ensure the adaptability of Autonomous Vehicle technologies to any potential or anticipated changes to infrastructure specifications and Traffic Control Systems within the Emirate.",
+      "text": "The infrastructure must be equipped to ensure the adaptability of Autonomous Vehicle technologies to any potential or anticipated changes to infrastructure specifications and Traffic Control Systems within the Emirate.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 160.94,
+            "t": 560.7556,
+            "r": 434.4118400000001,
+            "b": 535.2017608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Requirements for Licensing Autonomous Vehicles Article (7)",
+      "text": "Requirements for Licensing Autonomous Vehicles Article (7)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 512.1555999999999,
+            "r": 523.2881600000001,
+            "b": 486.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "In addition to the requirements prescribed by the Law, for an Autonomous Vehicle to be licensed, it must:",
+      "text": "In addition to the requirements prescribed by the Law, for an Autonomous Vehicle to be licensed, it must:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 475.67560000000003,
+            "r": 460.36816,
+            "b": 465.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "1. fall within the categories and types specified in Article (2) of this Resolution;",
+      "text": "fall within the categories and types specified in Article (2) of this Resolution;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 448.3156,
+            "r": 523.55032,
+            "b": 422.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "2. comply with all the standards, requirements, and conditions set out in Articles (3) and (4) of this Resolution;",
+      "text": "comply with all the standards, requirements, and conditions set out in Articles (3) and (4) of this Resolution;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 405.8156,
+            "r": 523.5110400000003,
+            "b": 380.3817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "3. be covered by a comprehensive insurance policy issued by an insurance company licensed to operate in the UAE;",
+      "text": "be covered by a comprehensive insurance policy issued by an insurance company licensed to operate in the UAE;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 363.2156,
+            "r": 359.08408,
+            "b": 353.0217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "4. be operated by an Operator holding a valid Permit; and",
+      "text": "be operated by an Operator holding a valid Permit; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "cref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 335.9756,
+            "r": 523.4859999999998,
+            "b": 295.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "5. not have been modified, upgraded, or updated in respect of any features related to the Autonomous Driving System, operational design domain, or electronic applications without first obtaining the approval of the RTA.",
+      "text": "not have been modified, upgraded, or updated in respect of any features related to the Autonomous Driving System, operational design domain, or electronic applications without first obtaining the approval of the RTA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 211.25,
+            "t": 272.13559999999995,
+            "r": 384.2688799999998,
+            "b": 246.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Licence Renewal Requirements Article (8)",
+      "text": "Licence Renewal Requirements Article (8)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 223.62559999999996,
+            "r": 523.5004,
+            "b": 198.1917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            94
+          ]
+        }
+      ],
+      "orig": "For an Autonomous Vehicle licence to be renewed, the following requirements must be satisfied:",
+      "text": "For an Autonomous Vehicle licence to be renewed, the following requirements must be satisfied:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 187.02560000000005,
+            "r": 523.1467200000003,
+            "b": 161.59176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            154
+          ]
+        }
+      ],
+      "orig": "1. The Autonomous Vehicle must successfully pass the technical inspection conducted in accordance with the standards and requirements approved by the RTA.",
+      "text": "The Autonomous Vehicle must successfully pass the technical inspection conducted in accordance with the standards and requirements approved by the RTA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 144.54560000000004,
+            "r": 523.4764000000002,
+            "b": 119.11176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "2. The Autonomous Vehicle must be covered by a comprehensive insurance policy issued by an insurance company licensed to operate in the UAE.",
+      "text": "The Autonomous Vehicle must be covered by a comprehensive insurance policy issued by an insurance company licensed to operate in the UAE.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "cref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 71.664,
+            "t": 101.94960000000003,
+            "r": 295.86176000000006,
+            "b": 91.75576079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "3. The relevant Activity Permit must be valid.",
+      "text": "The relevant Activity Permit must be valid.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "4 of 8",
+      "text": "4 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 170.66,
+            "t": 767.4456,
+            "r": 424.62415999999996,
+            "b": 741.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "New Licence and Licence Renewal Procedures Article (9)",
+      "text": "New Licence and Licence Renewal Procedures Article (9)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 718.9456,
+            "r": 523.63984,
+            "b": 662.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "The same procedures adopted by the RTA for licensing Vehicles will apply to issuing and renewing Autonomous Vehicle licences, in addition to the requirements prescribed in the Autonomous Vehicle Licensing Procedures Manual approved by the RTA and published on its official website.",
+      "text": "The same procedures adopted by the RTA for licensing Vehicles will apply to issuing and renewing Autonomous Vehicle licences, in addition to the requirements prescribed in the Autonomous Vehicle Licensing Procedures Manual approved by the RTA and published on its official website.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 172.46,
+            "t": 639.8656,
+            "r": 422.9024000000002,
+            "b": 614.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Technical Inspection of Autonomous Vehicles Article (10)",
+      "text": "Technical Inspection of Autonomous Vehicles Article (10)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 591.2656000000001,
+            "r": 474.1530400000001,
+            "b": 581.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            82
+          ]
+        }
+      ],
+      "orig": "a. Autonomous Vehicles are subject to the following types of technical inspection:",
+      "text": "Autonomous Vehicles are subject to the following types of technical inspection:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 80.544,
+            "t": 563.9956,
+            "r": 248.11904000000015,
+            "b": 553.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "1. initial registration inspection;",
+      "text": "initial registration inspection;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 80.544,
+            "t": 536.7556,
+            "r": 260.62016000000006,
+            "b": 526.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "2. registration renewal inspection;",
+      "text": "registration renewal inspection;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 80.544,
+            "t": 509.3956,
+            "r": 279.8266400000001,
+            "b": 499.2017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "3. temporary travel/export inspection;",
+      "text": "temporary travel/export inspection;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 80.544,
+            "t": 482.1556,
+            "r": 369.21680000000015,
+            "b": 471.9617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "4. possession and temporary suspension inspection; and",
+      "text": "possession and temporary suspension inspection; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 80.544,
+            "t": 454.91560000000004,
+            "r": 189.12416000000002,
+            "b": 444.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "5. recall inspection.",
+      "text": "recall inspection.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 427.67560000000003,
+            "r": 523.4987199999999,
+            "b": 386.8617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "b. The standards, controls, conditions, and schedules applicable to the inspections specified in paragraph (a) of this Article will be prescribed in the manuals approved by the RTA and published on its official website.",
+      "text": "The standards, controls, conditions, and schedules applicable to the inspections specified in paragraph (a) of this Article will be prescribed in the manuals approved by the RTA and published on its official website.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 369.8156,
+            "r": 523.54672,
+            "b": 344.3817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "c. Technical inspections of Autonomous Vehicles will be conducted periodically once or as often as required.",
+      "text": "Technical inspections of Autonomous Vehicles will be conducted periodically once or as often as required.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "c."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 327.2156,
+            "r": 523.5191199999999,
+            "b": 301.7817607999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            149
+          ]
+        }
+      ],
+      "orig": "d. Reports on the inspection of Autonomous Vehicles' systems and technical components will be submitted within the time frames prescribed by the RTA.",
+      "text": "Reports on the inspection of Autonomous Vehicles' systems and technical components will be submitted within the time frames prescribed by the RTA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "d."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "cref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 284.7356000000001,
+            "r": 523.4722400000002,
+            "b": 259.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            130
+          ]
+        }
+      ],
+      "orig": "e. The RTA may delegate the responsibility of conducting the technical inspections of Autonomous Vehicles to any qualified entity.",
+      "text": "The RTA may delegate the responsibility of conducting the technical inspections of Autonomous Vehicles to any qualified entity.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "e."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 204.53,
+            "t": 236.13559999999995,
+            "r": 391.02872,
+            "b": 210.67176080000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "Requirements for Issuing Permits Article (11)",
+      "text": "Requirements for Issuing Permits Article (11)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 187.62559999999996,
+            "r": 302.5997600000001,
+            "b": 177.4317608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "A Permit will be issued subject to the following:",
+      "text": "A Permit will be issued subject to the following:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 71.664,
+            "t": 166.38559999999995,
+            "r": 523.4295999999999,
+            "b": 140.83176079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "1. The Permit applicant must have a commercial licence issued by the competent commercial licensing authority in the Emirate.",
+      "text": "The Permit applicant must have a commercial licence issued by the competent commercial licensing authority in the Emirate.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "cref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 71.664,
+            "t": 123.78560000000004,
+            "r": 523.6220800000001,
+            "b": 83.11576079999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "2. The Permit applicant must submit proof of authorisation from the Competent Entities to conduct the Activity, where such authorisation is required under the legislation enforceable by these entities.",
+      "text": "The Permit applicant must submit proof of authorisation from the Competent Entities to conduct the Activity, where such authorisation is required under the legislation enforceable by these entities.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "5 of 8",
+      "text": "5 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "cref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 767.4456,
+            "r": 523.54384,
+            "b": 711.3917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "3. The Permit applicant must, in the cases specified by the RTA, provide an undertaking to provide premises for conducting the Activity and car-park spaces for Autonomous Vehicles that comply with the controls and standards applicable to the Activity the applicant intends to carry out.",
+      "text": "The Permit applicant must, in the cases specified by the RTA, provide an undertaking to provide premises for conducting the Activity and car-park spaces for Autonomous Vehicles that comply with the controls and standards applicable to the Activity the applicant intends to carry out.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 212.21,
+            "t": 688.3456,
+            "r": 383.37415999999996,
+            "b": 662.9117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Procedures for Issuing Permits Article (12)",
+      "text": "Procedures for Issuing Permits Article (12)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 639.8656,
+            "r": 341.57664000000017,
+            "b": 629.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "In issuing a Permit, the following procedures will apply:",
+      "text": "In issuing a Permit, the following procedures will apply:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 618.5056,
+            "r": 523.4679199999999,
+            "b": 577.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            182
+          ]
+        }
+      ],
+      "orig": "1. The Permit application will be submitted to the RTA, together with the supporting documents required for its issuance, through the channels and on the forms prescribed by the RTA.",
+      "text": "The Permit application will be submitted to the RTA, together with the supporting documents required for its issuance, through the channels and on the forms prescribed by the RTA.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 560.7556,
+            "r": 479.96512,
+            "b": 550.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "2. The RTA will register the Permit application and notify the applicant accordingly.",
+      "text": "The RTA will register the Permit application and notify the applicant accordingly.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 533.3956000000001,
+            "r": 523.2910400000003,
+            "b": 507.9617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            135
+          ]
+        }
+      ],
+      "orig": "3. The RTA will consider the application from a technical perspective to verify that it meets all relevant conditions and requirements.",
+      "text": "The RTA will consider the application from a technical perspective to verify that it meets all relevant conditions and requirements.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 490.91560000000004,
+            "r": 523.3785599999998,
+            "b": 465.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            166
+          ]
+        }
+      ],
+      "orig": "4. Where the application meets the relevant conditions and requirements, the RTA will determine the same within ten (10) working days from the date of its submission.",
+      "text": "Where the application meets the relevant conditions and requirements, the RTA will determine the same within ten (10) working days from the date of its submission.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 448.3156,
+            "r": 523.36752,
+            "b": 422.8817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            118
+          ]
+        }
+      ],
+      "orig": "5. Where the application is rejected, the RTA will notify the applicant of its decision and the reasons for rejection.",
+      "text": "Where the application is rejected, the RTA will notify the applicant of its decision and the reasons for rejection.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "cref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 71.664,
+            "t": 405.8156,
+            "r": 523.3123200000001,
+            "b": 380.3817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "6. Where the application is approved, the RTA will require the Permit applicant to pay the prescribed fees.",
+      "text": "Where the application is approved, the RTA will require the Permit applicant to pay the prescribed fees.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 235.97,
+            "t": 357.2156,
+            "r": 359.30888000000004,
+            "b": 331.7817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Transfer of Ownership Article (13)",
+      "text": "Transfer of Ownership Article (13)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 308.7356000000001,
+            "r": 523.4576799999999,
+            "b": 283.3017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            133
+          ]
+        }
+      ],
+      "orig": "a. In transferring the ownership of an Autonomous Vehicle from one Operator to another, the following requirements must be satisfied:",
+      "text": "In transferring the ownership of an Autonomous Vehicle from one Operator to another, the following requirements must be satisfied:",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "a."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 80.544,
+            "t": 266.13559999999995,
+            "r": 523.4676800000001,
+            "b": 240.7017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            141
+          ]
+        }
+      ],
+      "orig": "1. The Autonomous Vehicle must pass the technical inspection prescribed by the RTA, in accordance with the relevant standards approved by it.",
+      "text": "The Autonomous Vehicle must pass the technical inspection prescribed by the RTA, in accordance with the relevant standards approved by it.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 80.544,
+            "t": 223.62559999999996,
+            "r": 523.1806399999999,
+            "b": 198.1917608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "2. The Activity of the Operator to whom the ownership of the Autonomous Vehicle is transferred must be similar to that of the Operator transferring the ownership.",
+      "text": "The Activity of the Operator to whom the ownership of the Autonomous Vehicle is transferred must be similar to that of the Operator transferring the ownership.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 80.544,
+            "t": 181.02560000000005,
+            "r": 523.4211999999999,
+            "b": 155.59176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            158
+          ]
+        }
+      ],
+      "orig": "3. The Operator to whom the ownership of the Autonomous Vehicle is transferred must undertake not to change its permitted use after the transfer of ownership.",
+      "text": "The Operator to whom the ownership of the Autonomous Vehicle is transferred must undertake not to change its permitted use after the transfer of ownership.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "cref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 138.54560000000004,
+            "r": 523.4550399999998,
+            "b": 113.11176079999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            151
+          ]
+        }
+      ],
+      "orig": "b. The same procedures approved by the RTA for the transfer of ownership of a Vehicle will apply to the transfer of ownership of an Autonomous Vehicle.",
+      "text": "The same procedures approved by the RTA for the transfer of ownership of a Vehicle will apply to the transfer of ownership of an Autonomous Vehicle.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "b."
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "6 of 8",
+      "text": "6 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 229.97,
+            "t": 767.4456,
+            "r": 365.4749600000001,
+            "b": 741.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Obligations of Operators Article (14)",
+      "text": "Obligations of Operators Article (14)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 718.9456,
+            "r": 416.17392,
+            "b": 708.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "In addition to the obligations prescribed in the Law, an Operator must:",
+      "text": "In addition to the obligations prescribed in the Law, an Operator must:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 697.5856,
+            "r": 523.0865600000003,
+            "b": 672.1517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "1. immediately notify the RTA of any emergency malfunctions in the Autonomous Vehicle's Autonomous Driving System;",
+      "text": "immediately notify the RTA of any emergency malfunctions in the Autonomous Vehicle's Autonomous Driving System;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 655.1056,
+            "r": 523.5279999999999,
+            "b": 614.3117608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            195
+          ]
+        }
+      ],
+      "orig": "2. take the necessary measures to manage mechanical failures, respond to emergency situations, and deal with any commands issued by the Autonomous Driving System that require direct intervention;",
+      "text": "take the necessary measures to manage mechanical failures, respond to emergency situations, and deal with any commands issued by the Autonomous Driving System that require direct intervention;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 597.2656000000001,
+            "r": 523.58608,
+            "b": 571.8017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            100
+          ]
+        }
+      ],
+      "orig": "3. fully comply with safety requirements and standards approved by the RTA and the Competent Entity;",
+      "text": "fully comply with safety requirements and standards approved by the RTA and the Competent Entity;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 554.7556,
+            "r": 523.4611199999998,
+            "b": 529.2017608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "4. operate the Autonomous Vehicle within the lanes and zones designated by the RTA, without deviating from those designated lanes and zones;",
+      "text": "operate the Autonomous Vehicle within the lanes and zones designated by the RTA, without deviating from those designated lanes and zones;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 512.1555999999999,
+            "r": 523.3896000000001,
+            "b": 486.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            167
+          ]
+        }
+      ],
+      "orig": "5. regain control of the Autonomous Vehicle without delay in the event of any loss of control or the occurrence of any malfunction that compromises its safe operation;",
+      "text": "regain control of the Autonomous Vehicle without delay in the event of any loss of control or the occurrence of any malfunction that compromises its safe operation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 469.67560000000003,
+            "r": 523.52208,
+            "b": 444.1217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "6. ensure the presence of an adult in the vehicle when children under the age of sixteen (16) are inside;",
+      "text": "ensure the presence of an adult in the vehicle when children under the age of sixteen (16) are inside;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 427.0756,
+            "r": 523.57984,
+            "b": 355.7817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            439
+          ]
+        }
+      ],
+      "orig": "7. repair the Autonomous Vehicle in the event of any malfunction or damage resulting from traffic accidents or any other cause at any maintenance workshop accredited by the Agent; and submit a report to the RTA detailing the repairs carried out and the cause of the damage or malfunction, where it relates to the Autonomous Driving System, together with a technical report certifying that the Autonomous Vehicle is fit to resume operation;",
+      "text": "repair the Autonomous Vehicle in the event of any malfunction or damage resulting from traffic accidents or any other cause at any maintenance workshop accredited by the Agent; and submit a report to the RTA detailing the repairs carried out and the cause of the damage or malfunction, where it relates to the Autonomous Driving System, together with a technical report certifying that the Autonomous Vehicle is fit to resume operation;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 338.73560000000003,
+            "r": 523.59856,
+            "b": 297.9417608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "8. not perform any modification, upgrade, or update of any aspect of the Autonomous Driving System, operational design domain, or electronic applications of an Autonomous Vehicle without first obtaining the relevant approval of the RTA;",
+      "text": "not perform any modification, upgrade, or update of any aspect of the Autonomous Driving System, operational design domain, or electronic applications of an Autonomous Vehicle without first obtaining the relevant approval of the RTA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 71.664,
+            "t": 280.89559999999994,
+            "r": 523.42384,
+            "b": 240.22176079999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            182
+          ]
+        }
+      ],
+      "orig": "9. comply with the protocols and procedures approved by the Competent Entity in all matters relating to accident scene management and the removal of Vehicles from the accident scene;",
+      "text": "comply with the protocols and procedures approved by the Competent Entity in all matters relating to accident scene management and the removal of Vehicles from the accident scene;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 65.664,
+            "t": 223.02560000000005,
+            "r": 523.5169599999999,
+            "b": 136.51176079999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            439
+          ]
+        }
+      ],
+      "orig": "10. provide an integrated electronic system for storing the operational data of the Autonomous Vehicle, including its movement and travel data, maintenance and repair records, accidents and malfunctions it has experienced, and any other data specified by the RTA. This data must be stored securely and may not be amended, deleted, or used for any purpose other than operational purposes without first obtaining the approval of the RTA; and",
+      "text": "provide an integrated electronic system for storing the operational data of the Autonomous Vehicle, including its movement and travel data, maintenance and repair records, accidents and malfunctions it has experienced, and any other data specified by the RTA. This data must be stored securely and may not be amended, deleted, or used for any purpose other than operational purposes without first obtaining the approval of the RTA; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "cref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 65.664,
+            "t": 119.4656,
+            "r": 523.64416,
+            "b": 78.79576080000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            226
+          ]
+        }
+      ],
+      "orig": "11. ensure the provision of timely and secure updates for the Autonomous Vehicle's software so as to maintain its operational readiness to ensure continued safe operation and compliance with the prescribed safety requirements.",
+      "text": "ensure the provision of timely and secure updates for the Autonomous Vehicle's software so as to maintain its operational readiness to ensure continued safe operation and compliance with the prescribed safety requirements.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "7 of 8",
+      "text": "7 of 8",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 238.37,
+            "t": 767.4456,
+            "r": 357.24088000000006,
+            "b": 741.9917608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Obligations of Agents Article (15)",
+      "text": "Obligations of Agents Article (15)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 72.024,
+            "t": 718.9456,
+            "r": 401.47968000000003,
+            "b": 708.7517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "In addition to the obligations prescribed in the Law, an Agent must:",
+      "text": "In addition to the obligations prescribed in the Law, an Agent must:",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 71.664,
+            "t": 697.5856,
+            "r": 523.5383200000001,
+            "b": 672.1517608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "1. not activate the Autonomous Driving System of an Autonomous Vehicle without first obtaining the approval of the RTA;",
+      "text": "not activate the Autonomous Driving System of an Autonomous Vehicle without first obtaining the approval of the RTA;",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 71.664,
+            "t": 655.1056,
+            "r": 523.3644799999998,
+            "b": 629.6717608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "2. deactivate the Autonomous Driving System immediately upon request by the RTA if a malfunction or any threat to public safety is detected; and",
+      "text": "deactivate the Autonomous Driving System immediately upon request by the RTA if a malfunction or any threat to public safety is detected; and",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "cref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 71.664,
+            "t": 612.5056,
+            "r": 523.4170399999998,
+            "b": 587.0717608000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            126
+          ]
+        }
+      ],
+      "orig": "3. provide periodic maintenance services to the Autonomous Vehicle to ensure its continued operational readiness and safe use.",
+      "text": "provide periodic maintenance services to the Autonomous Vehicle to ensure its continued operational readiness and safe use.",
+      "formatting": null,
+      "hyperlink": null,
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 208.37,
+            "t": 563.9956,
+            "r": 387.15463999999986,
+            "b": 538.5617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Publication and Commencement Article (16)",
+      "text": "Publication and Commencement Article (16)",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 72.024,
+            "t": 515.3956,
+            "r": 523.4164800000001,
+            "b": 489.9617608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "This Resolution will be published in the Official Gazette and will come into force on the day on which it is published.",
+      "text": "This Resolution will be published in the Official Gazette and will come into force on the day on which it is published.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 72.024,
+            "t": 460.91560000000004,
+            "r": 157.30799999999996,
+            "b": 450.7217608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Mattar Al Tayer",
+      "text": "Mattar Al Tayer",
+      "formatting": null,
+      "hyperlink": null,
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 72.024,
+            "t": 433.67560000000003,
+            "r": 439.49039999999985,
+            "b": 423.4817608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "Director General and Chairman of the Board of Executive Directors",
+      "text": "Director General and Chairman of the Board of Executive Directors",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": null,
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 72.024,
+            "t": 406.29560000000004,
+            "r": 242.0758399999999,
+            "b": 396.1017608,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        },
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 331.87,
+            "t": 341.8694,
+            "r": 523.31476,
+            "b": 312.87278419999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            30,
+            107
+          ]
+        }
+      ],
+      "orig": "Roads and Transport Authority Issued in Dubai on 10 November 2025 Corresponding to 19 Juma al-Ula 1447 A.H.",
+      "text": "Roads and Transport Authority Issued in Dubai on 10 November 2025 Corresponding to 19 Juma al-Ula 1447 A.H.",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 72.024,
+            "t": 65.21460000000002,
+            "r": 518.21824,
+            "b": 48.070825799999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "text": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai Page",
+      "formatting": null,
+      "hyperlink": null
+    },
+    {
+      "self_ref": "#/texts/132",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "meta": null,
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 287.33,
+            "t": 45.87059999999997,
+            "r": 308.03983999999997,
+            "b": 38.446825800000056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "8 of 8",
+      "text": "8 of 8",
+      "formatting": null,
+      "hyperlink": null
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 7
+    },
+    "8": {
+      "size": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "image": null,
+      "page_no": 8
+    }
+  }
+}
