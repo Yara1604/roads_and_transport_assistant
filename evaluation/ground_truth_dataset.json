@@ -1,0 +1,334 @@
+{
+  "schema_version": "2.0",
+  "source": "Dubai Legislation Portal",
+  "source_search_url": "https://dlp.dubai.gov.ae/en/Pages/LegislationSearch.aspx",
+  "requested_primary_category": "Roads and Transport",
+  "category_filter_verification": "NOT VERIFIED: public search interface was accessible but its exact Primary=Roads and Transport filter state could not be independently established. Entries are transport-related and should be cross-checked against the portal filter before treating this as a complete category-filtered corpus.",
+  "evaluation_unit": "article_or_subarticle",
+  "matching_guidance": "Do not score from document title alone. Match article evidence against retrieved chunk text and headings; articles may span chunks. These are gold provision labels, not gold chunk IDs. Manually map them to indexed chunk IDs before calculating strict Recall@K.",
+  "cases": [
+    {
+      "id": "A01",
+      "question": "What is the airport departure fee in Dubai?",
+      "content_type": "fee",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (13) of 2022",
+          "article": "1(a)",
+          "source_url": "https://dlp.dubai.gov.ae/en/Pages/LegislationSearch.aspx"
+        }
+      ],
+      "expected_evidence": [
+        "AED 75",
+        "departing through Dubai airports"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A02",
+      "question": "Which passengers are exempt from the Dubai airport departure fee?",
+      "content_type": "exemptions",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (13) of 2022",
+          "article": "1(b)",
+          "source_url": "https://dlp.dubai.gov.ae/en/Pages/LegislationSearch.aspx"
+        }
+      ],
+      "expected_evidence": [
+        "below two years",
+        "on-duty pilots and cabin crew",
+        "same flight number for transit",
+        "transfer within 24 hours with final destination outside UAE"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": "Exemption list crosses PDF page boundary."
+    },
+    {
+      "id": "A03",
+      "question": "Who collects the airport departure fee?",
+      "content_type": "responsibility",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (13) of 2022",
+          "article": "2",
+          "source_url": "https://dlp.dubai.gov.ae/en/Pages/LegislationSearch.aspx"
+        }
+      ],
+      "expected_evidence": [
+        "airlines operating in Dubai airports",
+        "collect upon issuing tickets",
+        "transfer proceeds to Dubai Airports Corporation"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A04",
+      "question": "Who can change the Dubai airports departure fee?",
+      "content_type": "authority",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (13) of 2022",
+          "article": "4",
+          "source_url": "https://dlp.dubai.gov.ae/en/Pages/LegislationSearch.aspx"
+        }
+      ],
+      "expected_evidence": [
+        "Chairman of the Executive Council",
+        "recommendation of Department of Finance"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A05",
+      "question": "What categories of autonomous vehicles are defined, and what are the bus seating thresholds?",
+      "content_type": "definitions_and_thresholds",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Administrative Resolution No. (939) of 2025",
+          "article": "2",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%28939%29%20of%202025%20Issuing%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "light autonomous vehicle up to 13 seats and 3.5 tonnes",
+        "light public bus 14 to 26 passengers",
+        "heavy public bus more than 26 passengers"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A06",
+      "question": "What technical evidence is required before an autonomous vehicle can operate?",
+      "content_type": "technical_requirements",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Administrative Resolution No. (939) of 2025",
+          "article": "3",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%28939%29%20of%202025%20Issuing%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "certificate of compliance",
+        "manufacturer test runs",
+        "UAE or Gulf conformity",
+        "local operational test runs"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A07",
+      "question": "What additional conditions must be met to license an autonomous vehicle?",
+      "content_type": "licensing_conditions",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Administrative Resolution No. (939) of 2025",
+          "article": "7",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%28939%29%20of%202025%20Issuing%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        },
+        {
+          "document_title_prefix": "Law No. (9) of 2023",
+          "article": "8",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2023/Law%20No.%20%289%29%20of%202023%20Regulating%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "comprehensive insurance",
+        "valid operator permit",
+        "RTA approval before modifying autonomous driving system"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": "Multi-document case: the 2023 Law and 2025 implementing bylaw both contain licensing requirements."
+    },
+    {
+      "id": "A08",
+      "question": "What is the process and time frame for applying for an autonomous vehicle activity permit?",
+      "content_type": "procedure_and_deadline",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Administrative Resolution No. (939) of 2025",
+          "article": "12",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%28939%29%20of%202025%20Issuing%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "application to RTA with documents",
+        "technical review",
+        "ten working days",
+        "notice of rejection reasons or payment of prescribed fees"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A09",
+      "question": "What inspections apply to autonomous vehicles?",
+      "content_type": "inspection_list",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Administrative Resolution No. (939) of 2025",
+          "article": "10",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%28939%29%20of%202025%20Issuing%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "initial registration",
+        "registration renewal",
+        "temporary travel/export",
+        "possession and temporary suspension",
+        "recall inspection"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A10",
+      "question": "What are the three operational phases for autonomous vehicles?",
+      "content_type": "phased_operation",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Executive Council Resolution No. (14) of 2026",
+          "article": "3",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Executive%20Council%20Resolution%20No.%20%2814%29%20of%202026%20Approving%20the%20Use%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "data and maps verification",
+        "safety operator on board",
+        "without safety operator on board"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A11",
+      "question": "Can an autonomous vehicle operate in phase three without a permit?",
+      "content_type": "prohibition",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Executive Council Resolution No. (14) of 2026",
+          "article": "6",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Executive%20Council%20Resolution%20No.%20%2814%29%20of%202026%20Approving%20the%20Use%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "must obtain relevant permit before operating in third phase"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A12",
+      "question": "When may a private owner activate autonomous driving?",
+      "content_type": "conditional_permission",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Executive Council Resolution No. (14) of 2026",
+          "article": "7",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Executive%20Council%20Resolution%20No.%20%2814%29%20of%202026%20Approving%20the%20Use%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "only during third phase",
+        "RTA approval",
+        "approved local agent at initial registration"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A13",
+      "question": "Can an autonomous vehicle drive on a road without an RTA licence?",
+      "content_type": "prohibition",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (9) of 2023",
+          "article": "6(a)",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2023/Law%20No.%20%289%29%20of%202023%20Regulating%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "no autonomous vehicle may travel on a road unless licensed by RTA"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A14",
+      "question": "Does driver assistance such as cruise control count as an autonomous vehicle?",
+      "content_type": "definition_exception",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (9) of 2023",
+          "article": "2",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2023/Law%20No.%20%289%29%20of%202023%20Regulating%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "driver assistance systems excluded",
+        "cruise control",
+        "automatic emergency braking"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A15",
+      "question": "Who has the power to designate roads and speed limits for autonomous vehicles?",
+      "content_type": "authority",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (9) of 2023",
+          "article": "5",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2023/Law%20No.%20%289%29%20of%202023%20Regulating%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "RTA",
+        "roads areas and routes",
+        "speed limits"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    },
+    {
+      "id": "A16",
+      "question": "Who can modify an autonomous vehicle driving system?",
+      "content_type": "modification_restriction",
+      "primary_category": "Roads and Transport",
+      "gold_provisions": [
+        {
+          "document_title_prefix": "Law No. (9) of 2023",
+          "article": "10",
+          "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2023/Law%20No.%20%289%29%20of%202023%20Regulating%20the%20Operation%20of%20Autonomous%20Vehicles.html"
+        }
+      ],
+      "expected_evidence": [
+        "maintenance and modification only through Agent",
+        "prior RTA approval for autonomous driving system modifications"
+      ],
+      "review_status": "article_verified_content; category_filter_not_independently_verified",
+      "notes": ""
+    }
+  ]
+}

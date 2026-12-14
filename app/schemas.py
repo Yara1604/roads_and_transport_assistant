@@ -38,7 +38,7 @@ class ResumeRequest(BaseModel):
 class DocumentExcerptToolInput(BaseModel):
     locator: str = Field(
         min_length=1,
-        description="Use chunk:<exact_chunk_id> or page:<page_number>.",
+        description="Use chunk:<exact_chunk_id>, copied from an evidence Locator.",
     )
 
 

@@ -5,6 +5,9 @@ from pathlib import Path
 
 from docling.document_converter import DocumentConverter, PdfFormatOption
 from docling.chunking import HybridChunker
+from transformers import AutoTokenizer
+from docling_core.transforms.chunker.tokenizer.huggingface import HuggingFaceTokenizer
+
 from docling_core.types import DoclingDocument
 from langchain_core.documents import Document
 import pandas as pd
@@ -141,7 +144,19 @@ def table_to_md(table, doc: DoclingDocument) -> str:
 
 def chunk_documents(documents: list[dict], max_tokens: int = 512) -> list[Document]:
 
-    chunker = HybridChunker(max_tokens=max_tokens, repeat_table_header=True)
+    tokenizer = AutoTokenizer.from_pretrained(
+    "sentence-transformers/all-MiniLM-L6-v2",
+    local_files_only=True
+    )
+
+    chunker = HybridChunker(
+        tokenizer=HuggingFaceTokenizer(
+            tokenizer=tokenizer,
+            max_tokens=max_tokens
+        ),
+        max_tokens=max_tokens,
+        repeat_table_header=True
+    )
 
     langchain_docs = []
 
